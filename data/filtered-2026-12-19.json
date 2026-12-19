@@ -1,0 +1,5688 @@
+{
+ "target_date": "2026-12-19",
+ "timezone": "Asia/Seoul",
+ "generated_at": "2026-12-20T05:02:50.382598+09:00",
+ "source_article_count": 1113,
+ "filtered_article_count": 373,
+ "dropped_by_reason": {
+  "제외 주제": 184,
+  "해외 사건": 94,
+  "스포츠/연예 섹션": 90,
+  "사건성 부족": 372
+ },
+ "truncated_keywords": [],
+ "articles": [
+  {
+   "title": "평택 창고 사고로 고립됐던 2명 사망",
+   "description": "폭발·화재 위험에 구조 지체돼 경기 평택시 위험물 보관 창고에서 대형 철제 선반이 무너져 고립됐던 작업자 2명이 18일 숨진 채 발견됐다. 사고 발생 약 21시간 만이다. 경기도소방재난본부 등에 따르면 지난 17일 오후...",
+   "link": "https://n.news.naver.com/mnews/article/023/0004016303?sid=102",
+   "originallink": "https://www.chosun.com/national/national_general/2026/12/19/LCSMR3CJA5AZRCYPGOJ4I2KM7Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "pubDate": "2026-12-19T00:37:00+09:00",
+   "matched_keywords": [
+    "창고화재",
+    "대형화재",
+    "붕괴사고",
+    "건물붕괴",
+    "지게차사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기",
+    "평택",
+    "평택시"
+   ],
+   "casualty_hints": {
+    "dead": 2
+   }
+  },
+  {
+   "title": "평택 ‘선반붕괴’ 창고 고립… 작업자 2명 숨진 채 발견",
+   "description": "경기 평택시 위험물 보관 창고에서 철제 선반이 무너져 고립됐던 작업자 2명이 사고 발생 21시간 만에 모두 숨진 채 발견됐다. 경기남부경찰청 중대재해수사팀은 업체의 안전 관리 실태와 사고 원인을 수사하기로 했다....",
+   "link": "https://n.news.naver.com/mnews/article/020/0003770920?sid=102",
+   "originallink": "https://www.donga.com/news/Society/article/all/20261218/135228734/2",
+   "pubDate": "2026-12-19T01:42:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "건물붕괴",
+    "중대재해",
+    "지게차사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기",
+    "평택",
+    "평택시"
+   ]
+  },
+  {
+   "title": "대전 궁동 다가구 주택서 불...1명 경상",
+   "description": "18일 오후 11시56분쯤 대전시 유성구 궁동의 한 4층짜리 다가구 주택 3층에서 불이 났다. 대전소방본부에... 소방서 추산 1700여만 원의 재산피해를 낸 후 41분 만에 꺼졌다. 소방당국은 정확한 화재 원인을 조사 중이다.",
+   "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725219",
+   "originallink": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725219",
+   "pubDate": "2026-12-19T07:00:00+09:00",
+   "matched_keywords": [
+    "주택화재"
+   ],
+   "event_score": 5,
+   "regions": [
+    "다가구",
+    "대전",
+    "대전시",
+    "유성구"
+   ],
+   "casualty_hints": {
+    "injured": 1
+   }
+  },
+  {
+   "title": "강원 보행자 사망 4명 중 1명, 오후 6~8시에 집중",
+   "description": "강원 지역 보행자 교통사고 사망자 4명 중 1명꼴로 오후 6~8시에 사고를 당한 것으로 나타났다. 19일 강원경찰청에 따르면 최근 3년간(2024년~2026년 11월 말) 도내 보행자 교통사고로 총 120명이 숨지고 2862명이 다쳤다....",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354005?sid=102",
+   "originallink": "https://www.news1.kr/local/kangwon/6392018",
+   "pubDate": "2026-12-19T07:10:00+09:00",
+   "matched_keywords": [
+    "교통사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "강원"
+   ],
+   "casualty_hints": {
+    "dead": 120,
+    "injured": 2862
+   }
+  },
+  {
+   "title": "대전 다가구주택 불로 1명 화상…22명 대피",
+   "description": "논산서는 농장 화재로 염소 10마리 죽어 18일 오후 11시 56분께 대전시 유성구 궁동 4층 규모 다가구주택 3층에서 불이 나 1명이 1∼2도 화상을 입고 병원에서 치료받고 있다. 불이 나자 주민 22명이 대피하기도 했다....",
+   "link": "https://n.news.naver.com/mnews/article/001/0016508658?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219014500063?input=1195m",
+   "pubDate": "2026-12-19T07:12:00+09:00",
+   "matched_keywords": [
+    "주택화재"
+   ],
+   "event_score": 5,
+   "regions": [
+    "논산",
+    "대전",
+    "대전시",
+    "유성구"
+   ],
+   "casualty_hints": {
+    "evacuated": 22
+   }
+  },
+  {
+   "title": "대전 유성구 다가구주택에서 불‥1명 부상·22명 자력 대피",
+   "description": "다가구주택 3층에서 불이 나 40여 분 만에 꺼졌습니다. 이 불로 20대 여성이 다쳐 병원으로 옮겨졌고, 주민 22명이 스스로 대피했습니다. 소방당국은 집 안에서 불이 시작된 것으로 보고 정확한 화재 원인과 피해...",
+   "link": "https://n.news.naver.com/mnews/article/214/0001543190?sid=102",
+   "originallink": "https://imnews.imbc.com/news/2026/society/article/10001736_36918.html",
+   "pubDate": "2026-12-19T07:26:00+09:00",
+   "matched_keywords": [
+    "주택화재"
+   ],
+   "event_score": 5,
+   "regions": [
+    "대전",
+    "유성구"
+   ],
+   "casualty_hints": {
+    "injured": 1
+   }
+  },
+  {
+   "title": "대전 다가구주택서 1명 화상…논산 농장 불로 염소 10마리 폐사",
+   "description": "다가구주택 3층에서 불이 났다. 이 불로 1명이 1-2도 화상을 입어 병원에서 치료받고 있으며, 주민 22명이 대피했다.. 소방당국은 장비 22대와 인력 74명을 투입해 30여 분 만에 불을 껐다. 정확한 화재 원인과 피해...",
+   "link": "https://n.news.naver.com/mnews/article/656/0000195960?sid=102",
+   "originallink": "https://www.daejonilbo.com/news/articleView.html?idxno=2321731",
+   "pubDate": "2026-12-19T08:18:00+09:00",
+   "matched_keywords": [
+    "주택화재"
+   ],
+   "event_score": 5,
+   "regions": [
+    "논산",
+    "대전"
+   ],
+   "casualty_hints": {
+    "evacuated": 22
+   }
+  },
+  {
+   "title": "생후 17개월 딸에 분유만 하루 두세 차례 먹여… '영양결핍 사망' 친부,...",
+   "description": "사망 당일인 지난 10월 28일 저녁 아이가 숨을 쉬지 않는 것을 확인하고도 신고가 늦어진 이유에 대해서는 “심폐소생술을 한 후 아버지에게 전화해서 사망 사실을 알렸다”며 “정신이 없었다”고 말했다. A씨는 아내가...",
+   "link": "https://www.ibabynews.com/news/articleView.html?idxno=158536",
+   "originallink": "https://www.ibabynews.com/news/articleView.html?idxno=158536",
+   "pubDate": "2026-12-19T08:40:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 5,
+   "regions": [
+    "영양"
+   ]
+  },
+  {
+   "title": "서울 서대문구 '담뱃불 화재' 20대 심정지 여성 끝내 사망",
+   "description": "A씨는 어제(18일) 중실화 등 혐의로 구속됐으며, 경찰 조사에서 \"담뱃불로 인해 실수로 불이 났다\"고 진술한 걸로 알려졌습니다. #화재 #서대문 #주택 #소방 #경찰 #구속 #담배",
+   "link": "https://n.news.naver.com/mnews/article/422/0000937888?sid=102",
+   "originallink": "http://www.yonhapnewstv.co.kr/news/AKR20261219104433OKt",
+   "pubDate": "2026-12-19T10:45:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 5,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "대전 숙박시설서 화재…30대 여성 심정지·5명 중상",
+   "description": "중상자 5명과 경상자 1명도 병원에서 치료받고 있다. 현장에서 구조되거나 대피한 인원은 모두 36명으로, 병원으로 이송된 7명을 제외한 29명은 귀가했다. 소방당국은 한때 관할 소방서의 인력과 장비를 총동원하는 대응...",
+   "link": "https://n.news.naver.com/mnews/article/119/0003168279?sid=102",
+   "originallink": "https://www.dailian.co.kr/news/view/1729392/?sc=Naver",
+   "pubDate": "2026-12-19T10:49:00+09:00",
+   "matched_keywords": [
+    "중상자",
+    "긴급재난문자"
+   ],
+   "event_score": 5,
+   "regions": [
+    "대전"
+   ],
+   "casualty_hints": {
+    "injured": 5
+   }
+  },
+  {
+   "title": "대전 6층 숙박시설서 불, 30대 여성 심정지·5명 중상",
+   "description": "46분쯤 재난 문자를 보내 인근 주민들에게 안전사고에 유의해 달라고 당부했다. 한성숙 국무총리는 이날 소방청에 “가용 소방력과 장비를 총동원해 마지막까지 인명구조에 최선을 다하고 긴급이송에도 만전을...",
+   "link": "https://n.news.naver.com/mnews/article/023/0004016351?sid=102",
+   "originallink": "https://www.chosun.com/national/incident/2026/12/19/G6OVJQLXMFAJRHES3JO7N4ASW4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "pubDate": "2026-12-19T10:59:00+09:00",
+   "matched_keywords": [
+    "긴급재난문자"
+   ],
+   "event_score": 5,
+   "regions": [
+    "대전"
+   ],
+   "casualty_hints": {
+    "injured": 5
+   }
+  },
+  {
+   "title": "대전서 6층 규모 숙박시설 불길…30대 여성 심정지·5명 중상",
+   "description": "소방 당국에 따르면 이 불로 30대 여성 1명이 심정지 상태로 이송됐으며, 중상자 5명과 경상자 1명 등 모두 7명이 병원으로 옮겨져 치료를 받고 있습니다. 현장에서는 36명이 구조·대피한 것으로 파악됐고, 이 가운데 자력...",
+   "link": "https://n.news.naver.com/mnews/article/449/0000371282?sid=102",
+   "originallink": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000565259",
+   "pubDate": "2026-12-19T11:00:00+09:00",
+   "matched_keywords": [
+    "중상자"
+   ],
+   "event_score": 5,
+   "regions": [
+    "대전"
+   ],
+   "casualty_hints": {
+    "injured": 5
+   }
+  },
+  {
+   "title": "익산 폐타이어 보관창고서 불…인명피해 없어",
+   "description": "19일 오전 10시 14분께 전북 익산시 오산면의 한 폐타이어 보관창고에서 불이 났다. 신고를 받고 출동한 소방당국은 장비와 인력을 투입해 40여 분만인 이날 오전 10시 52분께 큰 불길을 잡았다. 이 화재로 인명피해는...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354213?sid=102",
+   "originallink": "https://www.news1.kr/local/jeonbuk/6392341",
+   "pubDate": "2026-12-19T11:17:00+09:00",
+   "matched_keywords": [
+    "창고화재"
+   ],
+   "event_score": 5,
+   "regions": [
+    "오산",
+    "익산",
+    "익산시",
+    "전북"
+   ]
+  },
+  {
+   "title": "대전 대덕구 호텔 화재…36명 구조·심정지 1명·중상 5명",
+   "description": "당국은 환자를 긴급 1명, 응급 5명, 비응급 1명으로 나눴고, 자력으로 대피한 4명과 연기를 들이마신 25명까지... 대덕구청은 오전 9시 46분 무렵 인근 주민들을 상대로 재난문자를 띄워 안전에 유의하라고 알렸다. 경찰과...",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=853189",
+   "originallink": "https://www.jemin.com/news/articleView.html?idxno=853189",
+   "pubDate": "2026-12-19T11:50:00+09:00",
+   "matched_keywords": [
+    "긴급재난문자"
+   ],
+   "event_score": 5,
+   "regions": [
+    "대덕구",
+    "대전"
+   ]
+  },
+  {
+   "title": "대전 숙박시설 화재로 7명 부상…30대 여성 심정지",
+   "description": "화재 현장에서 구조된 30대 여성은 심정지 상태로 병원에 옮겨졌으며, 중상자 5명과 경상자 1명도 병원에서 치료받고 있다. 현장에서 구조되거나 대피한 인원은 모두 36명으로, 이 가운데 자력으로 대피했거나 가볍게...",
+   "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97122",
+   "originallink": "https://www.mediafine.co.kr/news/articleView.html?idxno=97122",
+   "pubDate": "2026-12-19T12:00:00+09:00",
+   "matched_keywords": [
+    "중상자"
+   ],
+   "event_score": 5,
+   "regions": [
+    "대전"
+   ],
+   "casualty_hints": {
+    "injured": 7
+   }
+  },
+  {
+   "title": "서울 서대문구 '담뱃불 화재' 20대 심정지 여성 사망",
+   "description": "최근 서울 서대문구의 한 빌라에서 담뱃불로 번진 화재 사고로 심정지 상태에 빠졌던 20대 여성 중 한 명이 끝내 숨졌다. 지난 16일 새벽 3시 반쯤 서울 서대문구 남가좌동의 한 빌라형 주택 2층에서 발생한 불은 담뱃불이...",
+   "link": "https://n.news.naver.com/mnews/article/448/0000658403?sid=102",
+   "originallink": "https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990024.html",
+   "pubDate": "2026-12-19T12:27:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 5,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "익산 폐타이어 창고 화재 35분만에 초진…인명피해 없어",
+   "description": "19일 오전 10시14분께 익산시 오산면의 폐타이어 저장 창고에서 불이 났다. 소방당국은 신고 접수 35분여만에 큰 불을 잡고 잔불 정리를 진행 중이다. 현재까지 발생한 인명피해는 없다. 익산시는 화재 이후...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014393935?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261219_0003915936",
+   "pubDate": "2026-12-19T12:32:00+09:00",
+   "matched_keywords": [
+    "창고화재"
+   ],
+   "event_score": 5,
+   "regions": [
+    "오산",
+    "익산",
+    "익산시"
+   ]
+  },
+  {
+   "title": "평택시, 청북읍 화학물질 보관창고 붕괴로 실종자 구조 지원",
+   "description": "매일일보 = 한철희 기자 | 평택시는 지난 17일 청북읍 어연리 화학물질 보관창고에서 발생한 선반 붕괴 사고로 1명이 숨진 가운데 남은 실종자 구조와 사고 수습을 지원하고 있다. 사고는 17일 오후 2시 12분께 청북읍...",
+   "link": "https://www.m-i.kr/news/articleView.html?idxno=2033090",
+   "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2033090",
+   "pubDate": "2026-12-19T12:32:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "유해화학물질"
+   ],
+   "event_score": 5,
+   "regions": [
+    "평택",
+    "평택시"
+   ]
+  },
+  {
+   "title": "대전 숙박시설 화재 7명 인명피해…6층 건물 스프링클러 설치 여부는",
+   "description": "특히 심정지 상태로 이송된 여성과 중상자 5명이 어느 층에서 발견됐는지, 대피 과정에서 어떤 상황이 발생했는지는 인명피해 경위를 규명하는 데 중요한 사항이다. 스프링클러와 자동화재탐지설비의 설치·작동 여부...",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304813",
+   "originallink": "https://www.topstarnews.net/news/articleView.html?idxno=16304813",
+   "pubDate": "2026-12-19T13:18:00+09:00",
+   "matched_keywords": [
+    "중상자"
+   ],
+   "event_score": 5,
+   "regions": [
+    "대전"
+   ]
+  },
+  {
+   "title": "서울 서대문구 '담뱃불 화재' 심정지 20대 끝내 숨져",
+   "description": "이 여성은 이송 당시 심폐소생술을 받고 맥박을 회복했으나 의식을 찾지 못한 상태였습니다. 함께 심정지로 이송된 다른 20대 여성도 호흡은 찾았으나 의식은 없는 것으로 전해졌습니다. 앞서 서울 서대문구 빌라...",
+   "link": "https://n.news.naver.com/mnews/article/422/0000937926?sid=102",
+   "originallink": "http://www.yonhapnewstv.co.kr/news/MYH20261219132244iHR",
+   "pubDate": "2026-12-19T13:23:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 5,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "대전 모텔서 전열기 발화 추정 화재…의식불명 1명 등 6명 중상",
+   "description": "중상자 등 7명은 대전과 청주의 병원 4곳으로 옮겨졌다. 가벼운 증상을 보인 투숙객들은 귀가하거나 인근 주민센터에 마련된 통합지원본부에서 조치를 받았다. 이번 화재는 2층의 한 빈 객실에서 발생한 것으로...",
+   "link": "https://www.kukinews.com/article/view/kuk202612190016?mtm_campaign=naver",
+   "originallink": "https://www.kukinews.com/article/view/kuk202612190016?mtm_campaign=naver",
+   "pubDate": "2026-12-19T13:32:00+09:00",
+   "matched_keywords": [
+    "중상자"
+   ],
+   "event_score": 5,
+   "regions": [
+    "대전",
+    "청주"
+   ],
+   "casualty_hints": {
+    "injured": 6
+   }
+  },
+  {
+   "title": "평택 창고 붕괴 사망자 2명 부검…사인 확정 보류",
+   "description": "무너진 선반과 적재물에 신체가 눌려 발생한 질식과 사고 당시 유출된 제4류 위험물에 의한 중독 등이... 경기남부경찰청 중대재해수사팀은 창고 내부 CCTV 영상 분석과 업체 관계자 조사 등을 통해 구체적인 붕괴 경위를...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016509048?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219042000061?input=1195m",
+   "pubDate": "2026-12-19T13:52:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "중대재해",
+    "질식사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기",
+    "평택"
+   ]
+  },
+  {
+   "title": "대전 다가구주택 화재 1명 화상…논산서 농장 화재 염소 10마리 소사",
+   "description": "지난 18일 오후 11시 56분 대전시 유성구 궁동 4층 규모 다가구주택 3층에서 불이 나 30분 만에 진화됐다. 이... 이 불로 염소 10마리가 불탔다. 경찰과 소방 당국은 목격자 등을 상대로 정확한 화재 원인을 조사하고 있다.",
+   "link": "https://n.news.naver.com/mnews/article/448/0000658417?sid=102",
+   "originallink": "https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990041.html",
+   "pubDate": "2026-12-19T13:59:00+09:00",
+   "matched_keywords": [
+    "주택화재"
+   ],
+   "event_score": 5,
+   "regions": [
+    "논산",
+    "대전",
+    "대전시",
+    "유성구"
+   ]
+  },
+  {
+   "title": "국과수, 평택 창고 붕괴 사망자들 부검 “압착성 질식·화학물질 영향 ...",
+   "description": "[속보]평택 위험물 창고 붕괴사고, 고립자 2명 모두 숨진 채 발견 경기 평택시 위험물 보관 창고의 선반 붕괴 사고로 고립된 작업자 두 명이 18일 숨진 채 발견됐다.소방청과 평택시 등에 따르면 당국은 이날... https...",
+   "link": "https://n.news.naver.com/mnews/article/032/0003489971?sid=102",
+   "originallink": "https://www.khan.co.kr/article/202612191408001",
+   "pubDate": "2026-12-19T14:08:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "중대재해",
+    "질식사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기",
+    "평택",
+    "평택시"
+   ]
+  },
+  {
+   "title": "평택 창고 붕괴 사망자 부검…사인 판단 보류",
+   "description": "경기 평택 물류창고 선반 붕괴 사고 사망자 2명을 부검한 국립과학수사연구원이 정확한 사인에 대한 판단을 보류했습니다. 경찰에 따르면 국과수는 사망자 2명이 압착성 질식이나 화학물질의 복합적인 작용으로 숨졌을...",
+   "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547702",
+   "originallink": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547702",
+   "pubDate": "2026-12-19T14:16:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "질식사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기",
+    "평택"
+   ]
+  },
+  {
+   "title": "평택 창고 붕괴 사망자 2명 부검…압착성 질식·화학물질 영향 가능성",
+   "description": "경기 평택시의 위험물 보관창고 선반 붕괴 사고로 숨진 작업자 2명의 정확한 사인에 대해 국립과학수사원이 판단을 보류했습니다. 오늘(19일) 경찰에 따르면, 국과수는 부검을 진행한 후 사망자 2명이 압착성 질식이나...",
+   "link": "https://n.news.naver.com/mnews/article/057/0001983375?sid=102",
+   "originallink": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237233",
+   "pubDate": "2026-12-19T14:16:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "중대재해",
+    "질식사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기",
+    "평택"
+   ]
+  },
+  {
+   "title": "홍성 하천서 도시가스 누출…긴급 복구 중",
+   "description": "19일 오전 9시 30분께 충남 홍성군 홍성읍 홍주천년기념탑 인근 하천에서 도시가스가 누출돼 긴급 복구 작업이 진행 중이다. 홍성군에 따르면 이날 사고는 도시가스 공급 업체의 작업 도중 도시가스 배관의 피복 일부가...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354305?sid=102",
+   "originallink": "https://www.news1.kr/local/daejeon-chungnam/6392396",
+   "pubDate": "2026-12-19T14:23:00+09:00",
+   "matched_keywords": [
+    "가스누출"
+   ],
+   "event_score": 5,
+   "regions": [
+    "충남",
+    "홍성",
+    "홍성군"
+   ]
+  },
+  {
+   "title": "질식인가 중독인가…평택 창고 사망자 사인 결론 못 내",
+   "description": "수사를 맡은 경기남부경찰청 중대재해수사팀은 폐쇄회로(CC)TV 영상과 업체 관계자 진술을 토대로 선반이 무너진 경위를 들여다보고 있다. 선반을 제대로 설치하고 관리했는지, 정기 안전점검을 빠뜨리지 않았는지도...",
+   "link": "https://n.news.naver.com/mnews/article/018/0006428011?sid=102",
+   "originallink": "https://www.edaily.co.kr/News/Read?newsId=02118886645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "pubDate": "2026-12-19T14:26:00+09:00",
+   "matched_keywords": [
+    "중대재해",
+    "질식사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기",
+    "평택"
+   ]
+  },
+  {
+   "title": "대전 모텔서 큰불, 소방 대응 1단계…1명 심정지·31명 중경상",
+   "description": "경찰과 소방 당국은 오는 월요일쯤 합동 감식으로 정확한 화재 원인과 피해 규모를 밝힐 예정입니다.... 주변에 다른 숙박업소와 상가, 주유소까지 밀집해 있어 불길이 번지면 큰 피해가 우려되는 상황이었습니다....",
+   "link": "https://n.news.naver.com/mnews/article/437/0000526397?sid=102",
+   "originallink": "https://news.jtbc.co.kr/article/NB12333829?influxDiv=NAVER",
+   "pubDate": "2026-12-19T15:02:00+09:00",
+   "matched_keywords": [
+    "상가화재"
+   ],
+   "event_score": 5,
+   "regions": [
+    "대전"
+   ]
+  },
+  {
+   "title": "완도 방파제에서 24톤급 선박 화재‥인명피해 없어",
+   "description": "있던 24톤급 연안어선에서 불이 나 1시간 10여 분 만에 꺼졌습니다. 이 불로 인명피해는 발생하지 않았지만 갑판 위 시설물 등이 모두 불에 탔습니다. 소방당국은 정확한 화재 원인과 재산피해 규모를 조사할 예정입니다.",
+   "link": "https://n.news.naver.com/mnews/article/214/0001543220?sid=102",
+   "originallink": "https://imnews.imbc.com/news/2026/society/article/10001776_36918.html",
+   "pubDate": "2026-12-19T15:03:00+09:00",
+   "matched_keywords": [
+    "선박화재"
+   ],
+   "event_score": 5,
+   "regions": [
+    "완도"
+   ]
+  },
+  {
+   "title": "평택 창고 붕괴 사망자 2명 부검...사인 판단은 '보류'",
+   "description": "경기 평택시 위험물 보관창고에서 일어난 붕괴 사고로 숨진 사망자들에 대해 국립과학수사연구원이 정밀 부검에 나섭니다. 경기 평택경찰서는 최근 국과수로부터 사망자들이 잔해에 깔려 질식한 것인지, 유출된...",
+   "link": "https://n.news.naver.com/mnews/article/052/0002449154?sid=102",
+   "originallink": "https://www.ytn.co.kr/_ln/0103_202612191516330760",
+   "pubDate": "2026-12-19T15:16:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "질식사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기",
+    "평택",
+    "평택시"
+   ]
+  },
+  {
+   "title": "평택 위험물 창고 붕괴 사망자 부검…사인 판단 '보류'",
+   "description": "경기 평택시 위험물 보관 창고 붕괴 사고로 작업자 2명이 숨진 가운데 국립과학수사연구원이 이들의 정확한 사인에 대한 판단을 보류했다. 19일 경찰 등에 따르면 국과수는 사망자 2명에 대한 부검을 진행한 뒤 강한...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014394019?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261219_0003915988",
+   "pubDate": "2026-12-19T15:18:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "건물붕괴",
+    "중대재해",
+    "질식사고",
+    "지게차사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기",
+    "평택",
+    "평택시"
+   ]
+  },
+  {
+   "title": "평택 위험물 창고 붕괴 사망자 2명 부검…\"사인 판단 유보\"",
+   "description": "경기 평택시 위험물 보관창고 붕괴 사고로 숨진 작업자 2명을 부검한 국립과학수사연구원이 압착성 질식과 화학물질 중독 가능성을 제시하면서도 정확한 사인 판단은 유보했다. 19일 경기남부경찰청 수사전담팀에...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354377?sid=102",
+   "originallink": "https://www.news1.kr/local/gyeonggi/6392419",
+   "pubDate": "2026-12-19T15:32:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "질식사고",
+    "지게차사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기",
+    "평택",
+    "평택시"
+   ]
+  },
+  {
+   "title": "평택 위험물 창고 붕괴 사망자 2명 부검…국과수, 사인 규명 추가 검사",
+   "description": "경기남부경찰청 중대재해수사팀은 사고 당시 창고 내부 폐쇄회로(CC)TV 영상과 업체 관계자 진술 등을 토대로 붕괴 경위를 조사 중이다. 특히 철제 선반의 설치 및 유지·관리 실태를 비롯해 정기적인 안전점검이...",
+   "link": "https://n.news.naver.com/mnews/article/666/0000137405?sid=102",
+   "originallink": "https://www.kyeonggi.com/article/20261219580112",
+   "pubDate": "2026-12-19T15:35:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "중대재해",
+    "질식사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기",
+    "평택"
+   ]
+  },
+  {
+   "title": "평택 창고 붕괴 사망자 2명 부검…사망 원인 판단 보류",
+   "description": "▲ 사고 현장 평택 창고 무너짐 사고에서 숨진 작업자 2명에 대한 정확한 사인 판단이 보류됐습니다. 경찰에... 경기남부경찰청 중대재해수사팀은 창고 내부 CCTV 영상 분석과 업체 관계자 조사 등을 통해 구체적인 붕괴...",
+   "link": "https://n.news.naver.com/mnews/article/055/0001411701?sid=102",
+   "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900822&plink=ORI&cooper=NAVER",
+   "pubDate": "2026-12-19T15:43:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "중대재해",
+    "질식사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기",
+    "평택"
+   ]
+  },
+  {
+   "title": "평택 위험물 창고 붕괴 사망자 2명 부검…정확한 사인 판단 보류",
+   "description": "경기 평택시 위험물 보관창고 붕괴 사고로 숨진 작업자 2명을 부검한 국립과학수사연구원이 압착성 질식과 화학물질의 영향 가능성을 제시했으나 정확한 사인 판단은 보류했다. 19일 경찰에 따르면 국과수는 사망자...",
+   "link": "https://n.news.naver.com/mnews/article/658/0000164357?sid=102",
+   "originallink": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261219.99099006359",
+   "pubDate": "2026-12-19T16:20:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "중대재해",
+    "질식사고",
+    "지게차사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기",
+    "평택",
+    "평택시"
+   ]
+  },
+  {
+   "title": "[단독] 인천 덕적도서 배관 운반 작업 중 50대 심정지…현장서 숨져",
+   "description": "이후 닥터헬기를 타고 현장에 도착한 의료진은 심폐소생술 등 응급처치를 했으나 A씨는 끝내 숨졌다. 소방 관계자는 “닥터헬기 의사가 현장에서 응급처치를 하던 중 병원 이송 전 사망 판정을 내렸다”고 말했다.",
+   "link": "https://n.news.naver.com/mnews/article/666/0000137408?sid=102",
+   "originallink": "https://www.kyeonggi.com/article/20261219580122",
+   "pubDate": "2026-12-19T16:27:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 5,
+   "regions": [
+    "인천"
+   ]
+  },
+  {
+   "title": "익산 폐타이어 창고 화재…인명피해 없어(종합)",
+   "description": "보관물품과 가전제품까지 소실되며 소방서 추산 1470만원 상당의 재산피해를 냈다. 경찰은 보관창고 내 주거공간에서 최초 불꽃을 목격했다는 신고자 등을 대상으로 정확한 화재원인 조사 중이다.",
+   "link": "https://n.news.naver.com/mnews/article/003/0014394119?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261219_0003916024",
+   "pubDate": "2026-12-19T16:34:00+09:00",
+   "matched_keywords": [
+    "창고화재"
+   ],
+   "event_score": 5,
+   "regions": [
+    "익산"
+   ]
+  },
+  {
+   "title": "대전 모텔서 전열기 발화 추정 화재⋯6명 중상",
+   "description": "중상자 등 7명은 대전과 청주의 병원 4곳으로 옮겨졌다. 가벼운 증상의 투숙객들은 귀가하거나 인근 주민센터에 마련된 통합지원본부에서 조치를 받았다. 화재는 2층 한 빈 객실에서 발생한 것으로 알려졌다. 객실...",
+   "link": "https://n.news.naver.com/mnews/article/031/0001085492?sid=102",
+   "originallink": "http://www.inews24.com/view/2039297",
+   "pubDate": "2026-12-19T16:38:00+09:00",
+   "matched_keywords": [
+    "중상자"
+   ],
+   "event_score": 5,
+   "regions": [
+    "대전",
+    "청주"
+   ],
+   "casualty_hints": {
+    "injured": 6
+   }
+  },
+  {
+   "title": "인천 덕적도서 떨어진 배관에 맞은 50대 작업자 사망",
+   "description": "경찰은 현장에서 크레인으로 배관을 옮기다가 와이어가 끊어지거나 빠지면서 배관이 추락해 밑에 있던 A씨가 사고를 당한 것으로 보고 구체적인 사고 경위를 조사하고 있다. 경찰 관계자는 \"공사 관계자들을 상대로...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014394138?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261219_0003916037",
+   "pubDate": "2026-12-19T17:23:00+09:00",
+   "matched_keywords": [
+    "크레인사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "인천"
+   ]
+  },
+  {
+   "title": "천안논산고속도로 터널서 차 10대 추돌...2명 경상",
+   "description": "이 사고로 버스에 타고 있던 70대 여성 승객과 SUV 보조석에 타고 있던 30대 여성 등 2명이 허리통증 등을 호소해 병원으로 옮겨졌습니다. 공주시는 사고 수습 과정에서 극심한 정체가 빚어지자 국도 우회 등을 안내하는...",
+   "link": "https://n.news.naver.com/mnews/article/052/0002449199?sid=102",
+   "originallink": "https://www.ytn.co.kr/_ln/0115_202612191800229569",
+   "pubDate": "2026-12-19T18:00:00+09:00",
+   "matched_keywords": [
+    "버스사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "공주",
+    "논산",
+    "천안"
+   ],
+   "casualty_hints": {
+    "injured": 2
+   }
+  },
+  {
+   "title": "인천 공사 현장서 작업 중이던 배관 추락...1명 사망",
+   "description": "경찰 조사 결과, A 씨는 오늘(19일) 오전 11시쯤 인천 덕적면 공사 현장에서 작업 중 떨어지는 배관에 맞아 사고를 당한 것으로 확인됐습니다. 당시 크레인이 배관을 끌어 올리던 과정에서 배관이 떨어지며, A 씨의 가슴...",
+   "link": "https://n.news.naver.com/mnews/article/052/0002449198?sid=102",
+   "originallink": "https://www.ytn.co.kr/_ln/0103_202612191800160215",
+   "pubDate": "2026-12-19T18:00:00+09:00",
+   "matched_keywords": [
+    "크레인사고",
+    "심폐소생술"
+   ],
+   "event_score": 5,
+   "regions": [
+    "인천"
+   ],
+   "casualty_hints": {
+    "dead": 1
+   }
+  },
+  {
+   "title": "충남 홍성 하천서 도시가스 누출...긴급 복구 나서",
+   "description": "오늘(19일) 오전 9시 반쯤 충남 홍서군 홍주천년기념탑 인근 하천에서 도시가스가 누출됐습니다. 인명이나 재산 피해는 없었지만, 가스 냄새와 안전 우려로 인근 도로 2개 차로가 통제됐습니다. 홍성군은 가스 공급사인...",
+   "link": "https://n.news.naver.com/mnews/article/052/0002449205?sid=102",
+   "originallink": "https://www.ytn.co.kr/_ln/0115_202612191812340179",
+   "pubDate": "2026-12-19T18:12:00+09:00",
+   "matched_keywords": [
+    "가스누출",
+    "긴급재난문자"
+   ],
+   "event_score": 5,
+   "regions": [
+    "충남",
+    "홍서군",
+    "홍성"
+   ]
+  },
+  {
+   "title": "논산소방서, 생명 살리는 '4분의 기적' 심폐소생술 알린다",
+   "description": "논산소방서에서 안내하는 성인 심폐소생술 순서 안내 이미지(사진제공=논산소방서) 충남 논산소방서가 '4분의 기적'으로 불리는 심폐소생술의 올바른 방법과 중요성을 시민들에게 알렸다. 심정지가 발생하면 혈액과 산소...",
+   "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927819",
+   "originallink": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927819",
+   "pubDate": "2026-12-19T18:20:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 5,
+   "regions": [
+    "논산",
+    "충남"
+   ]
+  },
+  {
+   "title": "충남 당진서 승용차가 표지판 기둥 들이받아‥60대 운전자 사망",
+   "description": "이 사고로 승용차를 몰던 60대 남성이 심정지 상태로 병원으로 옮겨졌지만 숨졌습니다. 경찰은 음주운전 등 범죄 혐의점은 없는 것으로 보고 정확한 사고 경위를 조사하고 있습니다.",
+   "link": "https://n.news.naver.com/mnews/article/214/0001543236?sid=102",
+   "originallink": "https://imnews.imbc.com/news/2026/society/article/10001799_36918.html",
+   "pubDate": "2026-12-19T19:27:00+09:00",
+   "matched_keywords": [
+    "음주운전사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "당진",
+    "충남"
+   ]
+  },
+  {
+   "title": "경기 양주 건설공사 현장서 60대 노동자 추락사…중대재해법 조사",
+   "description": "중대산업재해는 ▲사망자가 1명 이상 발생한 경우 ▲동일한 사고로 6개월 이상 치료가 필요한 부상자가 2명 이상 발생한 경우 ▲동일한 유해요인으로 급성중독 등 직업성 질병자가 1년 이내에 3명 이상 발생한 경우를...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014394197?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261219_0003916072",
+   "pubDate": "2026-12-19T19:52:00+09:00",
+   "matched_keywords": [
+    "산업재해",
+    "중대재해"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기"
+   ]
+  },
+  {
+   "title": "\"불타는 배가 밀려온다\"…강풍 속 완도항 어선 전소",
+   "description": "강풍이 몰아치던 완도항서 정박 중이던 어선에 불이 나 선박이 전소되는 아찔한 사고가 발생했다. 불길이... 화재 직후 선박에서 시커먼 연기가 하늘을 뒤덮을 정도로 치솟았고, 현장에 강풍까지 불어닥치며 긴박한...",
+   "link": "https://n.news.naver.com/mnews/article/277/0005858633?sid=102",
+   "originallink": "https://view.asiae.co.kr/article/2026121916283793515",
+   "pubDate": "2026-12-19T20:04:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "선박화재",
+    "대형화재",
+    "선박사고",
+    "침몰사고",
+    "해상사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "완도"
+   ]
+  },
+  {
+   "title": "양주시 건설공사 현장서 60대 노동자 추락사",
+   "description": "중대산업재해는 사망자가 1명 이상 발생한 경우, 같은 사고로 6개월 이상 치료가 필요한 부상자가 2명 이상 발생한 경우, 같은 유해요인으로 급성중독 등 직업성 질환자가 1년 이내에 3명 이상 발생한 경우를 말한다.",
+   "link": "https://n.news.naver.com/mnews/article/032/0003489998?sid=102",
+   "originallink": "https://www.khan.co.kr/article/202612192023001",
+   "pubDate": "2026-12-19T20:23:00+09:00",
+   "matched_keywords": [
+    "산업재해",
+    "중대재해"
+   ],
+   "event_score": 5,
+   "regions": [
+    "양주시"
+   ]
+  },
+  {
+   "title": "대전 궁동 다가구 주택서 불…\"22명 대피·1명 화상\"",
+   "description": "다가구주택 3층에서 불이 나 30여 분만에 꺼졌습니다. 이 불로 거주민 22명이 대피했고 이 가운데 20대 여성 1명이 화상을 입어 병원으로 옮겨졌습니다. 소방당국은 정확한 화재 원인과 피해 규모를 조사하고...",
+   "link": "https://www.tjb.co.kr/news05/bodo/view/id/107444",
+   "originallink": "https://www.tjb.co.kr/news05/bodo/view/id/107444",
+   "pubDate": "2026-12-19T20:28:00+09:00",
+   "matched_keywords": [
+    "주택화재"
+   ],
+   "event_score": 5,
+   "regions": [
+    "다가구",
+    "대전"
+   ],
+   "casualty_hints": {
+    "evacuated": 22
+   }
+  },
+  {
+   "title": "대전 다가구주택 화재..1명 부상·20여 명 대피",
+   "description": "다가구주택 3층에서 불이 나 20대 주민 1명이 화상을 입어 병원으로 옮겨졌고, 주민 22명이 긴급 대피했습니다. 불은 40분 만에 꺼졌으며, 경찰과 소방당국은 집 안에서 처음 불이 시작된 것으로 보고 정확한 화재...",
+   "link": "https://tjmbc.co.kr/NewsArticle/879860",
+   "originallink": "https://tjmbc.co.kr/NewsArticle/879860",
+   "pubDate": "2026-12-19T20:40:00+09:00",
+   "matched_keywords": [
+    "주택화재"
+   ],
+   "event_score": 5,
+   "regions": [
+    "대전"
+   ],
+   "casualty_hints": {
+    "injured": 1,
+    "evacuated": 20
+   }
+  },
+  {
+   "title": "완도항에 정박 중인 선박서 불..인명피해 없어",
+   "description": "신고를 받고 출동한 완도해경은 인근 선박으로 불길이 번지는 것을 차단하고 선박 내 연료 유출에 대비해 오일 펜스 설치 작업을 했습니다. 해경은 정확한 화재 원인과 피해 규모를 조사하고 있습니다.",
+   "link": "https://kjmbc.co.kr/NewsArticle/1551024",
+   "originallink": "https://kjmbc.co.kr/NewsArticle/1551024",
+   "pubDate": "2026-12-19T20:40:00+09:00",
+   "matched_keywords": [
+    "선박화재"
+   ],
+   "event_score": 5,
+   "regions": [
+    "완도"
+   ]
+  },
+  {
+   "title": "양주시 남면 건설 현장서 60대 작업자 추락 사망",
+   "description": "19일 오전 10시 35분께 경기 양주시 남면의 한 건설 현장에서 추락 사고가 발생해 60대 남성 A 씨가 숨졌다. 심정지 상태로 발견된 A 씨는 신고를 받고 출동한 구급대에 의해 병원으로 옮겨졌으나 회복하지 못했다. 목수인...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354521?sid=102",
+   "originallink": "https://www.news1.kr/local/gyeonggi/6392539",
+   "pubDate": "2026-12-19T21:32:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기",
+    "양주시"
+   ]
+  },
+  {
+   "title": "경기 양주 일성건설 현장서 60대 목수 지하 2층으로 추락사…중대재해법...",
+   "description": "중대산업재해는 △사망자가 1명 이상 발생한 경우 △동일한 사고로 6개월 이상 치료가 필요한 부상자가 2명 이상 발생한 경우 △동일한 유해요인으로 급성중독 등 직업성 질병자가 1년 이내에 3명 이상 발생한 경우를...",
+   "link": "https://n.news.naver.com/mnews/article/014/0005621708?sid=102",
+   "originallink": "https://www.fnnews.com/news/202612192142108656",
+   "pubDate": "2026-12-19T21:44:00+09:00",
+   "matched_keywords": [
+    "산업재해",
+    "중대재해"
+   ],
+   "event_score": 5,
+   "regions": [
+    "경기"
+   ]
+  },
+  {
+   "title": "충남 당진서 승용차가 표지판 기둥 들이받아… 60대 운전자 숨져",
+   "description": "당진시 신평면의 국도에서 승용차가 도로표지판 기둥을 들이받았습니다. 이 사고로 60대 남성 운전자가 심정지 상태로 병원으로 옮겨졌지만 숨졌습니다. 경찰은 음주운전 여부 등 정확한 사고 경위를 조사하고 있습니다.",
+   "link": "https://n.news.naver.com/mnews/article/056/0012316735?sid=102",
+   "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743429&ref=A",
+   "pubDate": "2026-12-19T22:33:00+09:00",
+   "matched_keywords": [
+    "음주운전사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "당진",
+    "당진시",
+    "충남"
+   ]
+  },
+  {
+   "title": "“사망자 193명, 확진자 15만명” 발칵…1100억 긴급 예산 투입하고 비상...",
+   "description": "13일 침수된 도로를 지나던 택시가 물에 잠겨 탑승자 2명이 숨졌다. 루케 장관은 당시 이 지역에 하루 동안 내린 비가 평소 1년 치 강수량에 맞먹는 수준이었다고 설명했다. 폭우와 홍수로 인한 재산 피해도 컸다. 주택...",
+   "link": "https://n.news.naver.com/mnews/article/081/0003710492?sid=104",
+   "originallink": "https://www.seoul.co.kr/news/international/topic-global/2026/12/17/20261217500296?wlog_tag3=naver",
+   "pubDate": "2026-12-19T23:02:00+09:00",
+   "matched_keywords": [
+    "주택침수",
+    "도로침수",
+    "가뭄",
+    "산불",
+    "주택화재",
+    "대형화재",
+    "방화",
+    "감염병",
+    "항공사고"
+   ],
+   "event_score": 5,
+   "regions": [
+    "예산"
+   ],
+   "casualty_hints": {
+    "dead": 2
+   }
+  },
+  {
+   "title": "보성군, 마을방송 가정용 수신기 1만5천대 보급 호응",
+   "description": "재난 정보 전달 보완…상시 신청·점검 지속 수신기는 기상특보와 재난 발생 상황, 긴급 대피 안내도 가정에 실시간으로 전달한다. 심야나 새벽에 옥외 방송을 듣거나 휴대전화 재난 문자를 확인하기 어려운...",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000094541",
+   "originallink": "https://www.jnilbo.com/news/articleView.html?idxno=90000094541",
+   "pubDate": "2026-12-19T00:00:00+09:00",
+   "matched_keywords": [
+    "긴급재난문자"
+   ],
+   "event_score": 4,
+   "regions": [
+    "대전",
+    "보성",
+    "보성군"
+   ]
+  },
+  {
+   "title": "인구 543명 텍사스 시골마을 “30조 발전소 들어온다” 들썩",
+   "description": "한국으로 따지면 아파트 서너동 주민이 사는 동네에 영광 한빛원전 6기를 다 합친 것(5.9GW)보다 발전용량이... 교통사고도 늘 수 있어 대비가 필요할 것으로 본다”고 했다. 한국에서 미국과 충분한 정보 공유가 되지...",
+   "link": "https://n.news.naver.com/mnews/article/023/0004016321?sid=104",
+   "originallink": "https://www.chosun.com/international/international_general/2026/12/19/OW27T6LAU5HYVIC4Q6F656S65U/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "pubDate": "2026-12-19T00:40:00+09:00",
+   "matched_keywords": [
+    "원전사고",
+    "교통사고"
+   ],
+   "event_score": 4,
+   "regions": [
+    "영광"
+   ]
+  },
+  {
+   "title": "세계 이주민의 날, 난민 고무보트 침몰 사고로 15명 익사",
+   "description": "사진제공/AFP통신 18일(현지시간) 이탈리아 시칠리아 남쪽의 람페두사섬의 칼라 프란체세 해변에 난민선 침몰 사고 희생자들의 시신이 담요로 덮여 있다. 세계 이주민의 날인 18일 밤 어둠 속에서 이탈리아 람페두사...",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786880",
+   "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3786880",
+   "pubDate": "2026-12-19T01:22:00+09:00",
+   "matched_keywords": [
+    "침몰사고"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "차도로 밀어 동료 사망케 하더니 빈소 와선…\"술 좀 적당히 먹지 쯧쯧\"",
+   "description": "동료들의 말을 믿고 교통사고로 아버지를 잃은 줄 알았던 유족들은 장례를 치르던 중 경찰로부터 단순 교통사고가 아닌 살인 사건으로 수사가 진행되고 있다는 연락을 받았다. 경찰서를 찾아 폐쇄회로(CC)TV 영상을...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009353866?sid=102",
+   "originallink": "https://www.news1.kr/society/general-society/6391287",
+   "pubDate": "2026-12-19T02:10:00+09:00",
+   "matched_keywords": [
+    "교통사고",
+    "항공사고"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "경상환자 향후치료비 제한…손보사 손해율 개선 촉각",
+   "description": "향후치료비는 교통사고 피해자가 치료를 완전히 마치지 않고 조기 합의할 때 앞으로 발생할 치료비를 어림잡아 미리 받던 보상금을 의미한다. 눈여겨볼 점은 향후치료비 보상 제한이 '8주룰(경상환자 8주 초과 치료...",
+   "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330596",
+   "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330596",
+   "pubDate": "2026-12-19T04:00:00+09:00",
+   "matched_keywords": [
+    "교통사고"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "경상북도 투자유치 12조 9,656억 원…구미는 AI센터 착공, 안동은 공장 ...",
+   "description": "같은 달 안동에서는 산불로 제조시설을 잃은 식품기업이 새 공장을 완공했다. 경상북도는 18일 두 사업을... 안동에서는 산불로 제조공장을 잃은 식품기업 제이오푸드가 다른 지역으로 옮기지 않고...",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=853062",
+   "originallink": "https://www.jemin.com/news/articleView.html?idxno=853062",
+   "pubDate": "2026-12-19T04:18:00+09:00",
+   "matched_keywords": [
+    "산불"
+   ],
+   "event_score": 4,
+   "regions": [
+    "구미",
+    "안동"
+   ]
+  },
+  {
+   "title": "\"사망 위자료, 8억 원 이상으로 높여야\"",
+   "description": "현재 교통사고 사망 사건의 위자료 기준액인 1억 원의 8배에 달하는 금액이다. 박 교수 연구팀은 적정 사망 위자료를 산출하기 위해 '통계적 생명가치(VSL)'를 활용했다. 사망 위험을 줄이기 위해 사람들이 지불할 의사가...",
+   "link": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231359",
+   "originallink": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231359",
+   "pubDate": "2026-12-19T04:30:00+09:00",
+   "matched_keywords": [
+    "교통사고"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "여대생 실종으로 드러난 연쇄살인…17년째 사형수 강호순 [뉴스속오늘]",
+   "description": "경찰이 CCTV 영상을 정밀 분석하는 과정에서 실종된 여대생이 탄 차량을 찾아낸 것이다. 경찰은 곧바로 차량... 강호순은 화재 발생 전 사실혼 관계였던 아내 명의로 보험 2건에 추가 가입하고 혼인신고를 서둘러 마친...",
+   "link": "https://n.news.naver.com/mnews/article/008/0005457554?sid=102",
+   "originallink": "https://www.mt.co.kr/society/2026/12/19/2026121712573849330",
+   "pubDate": "2026-12-19T06:00:00+09:00",
+   "matched_keywords": [
+    "차량화재",
+    "방화"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "대구지하철 참사 23년 만에…‘2·18 기념공원’ 이름 찾았다",
+   "description": "192명이 숨진 대구지하철 화재 참사 희생자를 추모하기 위해 조성된 대구시민안전테마파크에 ‘2·18... 시의회에서도 대형 참사를 기억하고 추모하기 위한 제도 마련에 나섰다. 김 의원은 지난 9월 2일 시의회 5분...",
+   "link": "https://n.news.naver.com/mnews/article/025/0003573701?sid=102",
+   "originallink": "https://www.joongang.co.kr/article/25488995",
+   "pubDate": "2026-12-19T06:00:00+09:00",
+   "matched_keywords": [
+    "대형화재",
+    "방화",
+    "폭발사고",
+    "가스폭발"
+   ],
+   "event_score": 4,
+   "regions": [
+    "대구"
+   ]
+  },
+  {
+   "title": "\"5년 차도 3만 원, 코앞 아파트는 반값\"…필라테스 무너진 진짜 이유",
+   "description": "24년간 국내 필라테스 교육 현장을 지켜온 업계 관계자 B씨는 최근 본지와 만나 \"지금의 붕괴는 갑작스러운 사고가 아니라 기준 없는 교육과 임금, 가격, 협회가 겹겹이 쌓여 터진 예고된 결과\"라고 진단했다. \"배워도...",
+   "link": "https://n.news.naver.com/mnews/article/079/0004221968?sid=103",
+   "originallink": "https://www.nocutnews.co.kr/news/6623733?utm_source=naver&utm_medium=article&utm_campaign=20261219060010",
+   "pubDate": "2026-12-19T06:01:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "매몰사고"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "130m 추락한 등산객, 랜턴 비추자 \"불빛 보여요\"…선자령 10시간의 사투",
+   "description": "허리까지 쌓인 눈과 몸을 가누기조차 힘든 강풍에 구조 작업은 난항을 겪었다. 곳곳에서 조난 신고가... 능선은 강풍에 취약하다. 김 팀장은 \"거리가 길지 않은 코스여서 쉽게 생각하고 접근하는 분들이 있는데 날씨가...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009353916?sid=102",
+   "originallink": "https://www.news1.kr/local/kangwon/6392165",
+   "pubDate": "2026-12-19T06:10:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "등산사고",
+    "조난"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "창고 붕괴 21시간 만에…‘고립 2명’ 숨진 채 발견",
+   "description": "작업자 2명이 고립된 위험물 보관 창고 현장입니다. 이들은 붕괴 21시간 만인 어제 오전 모두 숨진 채 발견됐습니다. [강전일/송탄소방서 화재예방과장 : \"예상되는 사고 지점을 중심으로 최단 거리의 통로 확보를 위해서...",
+   "link": "https://n.news.naver.com/mnews/article/056/0012316536?sid=102",
+   "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743185&ref=A",
+   "pubDate": "2026-12-19T07:18:00+09:00",
+   "matched_keywords": [
+    "창고화재",
+    "붕괴사고",
+    "지게차사고"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "missing": 2
+   }
+  },
+  {
+   "title": "경북도, 올해 투자유치 12조9656억원…기업 투자 현실화 성과",
+   "description": "특히 안동 제이오푸드㈜는 지난해 대형 산불로 공장이 전소되는 피해를 입었지만 지역 이전 대신 재투자를 선택했다. 100억원 이상을 투입해 기존보다 5배 큰 새 공장을 준공했다. 시군 부문에서는 포항시·안동시...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002739167?sid=102",
+   "originallink": "https://biz.heraldcorp.com/article/10974554?ref=naver",
+   "pubDate": "2026-12-19T07:59:00+09:00",
+   "matched_keywords": [
+    "산불"
+   ],
+   "event_score": 4,
+   "regions": [
+    "경북",
+    "안동",
+    "안동시",
+    "포항",
+    "포항시"
+   ]
+  },
+  {
+   "title": "영유아 질식 위험 있는 헝겊책 'Cobelae Busy Book', 오픈마켓서 판매차단",
+   "description": "치명적인 질식 위험이 있다”고 밝혔다. CPSC에 따르면 리콜 대상은 약 3,500개로, 2025년 10월부터 11월까지 아마존에서 약 26달러에 판매됐다. 신고된 사고·부상 사례는 없었다. CPSC는 소비자에게 제품 사용을...",
+   "link": "https://www.ibabynews.com/news/articleView.html?idxno=158534",
+   "originallink": "https://www.ibabynews.com/news/articleView.html?idxno=158534",
+   "pubDate": "2026-12-19T08:56:00+09:00",
+   "matched_keywords": [
+    "질식사고"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "[반려동물 건강이야기] 반짝이는 크리스마스 트리...고양이에게는 위험...",
+   "description": "크리스마스 조명에 연결된 전선을 고양이가 씹으면 감전이 발생할 수 있다. 전선은 보호 덮개 같은 것으로 감싸고 사용하지 않을 때는 전원을 차단해야 한다. 트리가 넘어지는 사고도 조심해야 한다. 높은 곳에 올라가기를...",
+   "link": "https://www.k-health.com/news/articleView.html?idxno=102963",
+   "originallink": "https://www.k-health.com/news/articleView.html?idxno=102963",
+   "pubDate": "2026-12-19T09:14:00+09:00",
+   "matched_keywords": [
+    "감전사고"
+   ],
+   "event_score": 4,
+   "regions": [
+    "고양"
+   ]
+  },
+  {
+   "title": "경기 시흥 아파트 불...한밤중 230여 명 대피 소동",
+   "description": "아파트 3층에서 불이 났습니다. 주민 223명이 스스로 몸을 피하고 8명이 소방 당국에 구조돼 크게 다친 사람은 없었습니다. 소방 당국은 외부로 개방된 필로티 공간의 천장에서 불이 시작된 것으로 보고 정확한 화재...",
+   "link": "https://n.news.naver.com/mnews/article/052/0002449052?sid=102",
+   "originallink": "https://www.ytn.co.kr/_ln/0103_202612190930194714",
+   "pubDate": "2026-12-19T09:30:00+09:00",
+   "matched_keywords": [
+    "아파트화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "경기",
+    "시흥"
+   ],
+   "casualty_hints": {
+    "evacuated": 230
+   }
+  },
+  {
+   "title": "서대문구 '담뱃불 화재' 심정지 20대 여성 끝내 사망",
+   "description": "16일 오전 3시 29분께 서대문구 남가좌동 빌라형 주택 2층에서 발생한 화재로 심정지 여성 2명 외에도 5명이 경상을 입었다. 경찰은 방 안에서 담배를 피우다 부주의로 불을 낸 혐의를 받는 20대 여성 A씨를 18일 구속했다....",
+   "link": "https://n.news.naver.com/mnews/article/001/0016508843?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219027400004?input=1195m",
+   "pubDate": "2026-12-19T09:56:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "injured": 5
+   }
+  },
+  {
+   "title": "전남광주안전체험학습장, 교원 특별연수…“안전은 체험하고 실천하는...",
+   "description": "주요 내용은 안전교육 지도 역량 강화를 위한 안전교육 강의, 교통안전, 선박·항공안전, 화재안전, 재난안전(심폐소생술 교육) 등 다양한 안전 분야의 이론 및 체험교육이다. 지역사회 생태환경 탐방을 통한...",
+   "link": "https://www.ibabynews.com/news/articleView.html?idxno=158526",
+   "originallink": "https://www.ibabynews.com/news/articleView.html?idxno=158526",
+   "pubDate": "2026-12-19T10:06:00+09:00",
+   "matched_keywords": [
+    "선박화재",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": [
+    "광주",
+    "전남"
+   ]
+  },
+  {
+   "title": "서대문구 빌라 화재로 심정지 이송된 20대 끝내 숨져",
+   "description": "서울 서대문구 빌라에서 발생한 담뱃불 화재로 병원에 이송됐던 20대 여성이 끝내 숨졌습니다. 오늘(19일)... 이들이 살던 서대문구 빌라형 주택에서 담배를 피우다 불을 낸 혐의를 받는 20대 여성 A 씨는 어제...",
+   "link": "https://n.news.naver.com/mnews/article/056/0012316587?sid=102",
+   "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743240&ref=A",
+   "pubDate": "2026-12-19T10:18:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "서대문구 빌라 '담뱃불' 화재 피해자 20대 여성 사망",
+   "description": "이 여성은 화재 당시 심정지 상태로 이송돼 심폐소생술을 받고 자발순환을 회복했지만 의식을 찾진 못했다. 아울러 심정지 상태로 이송됐던 또 다른 20대 여성도 맥박을 회복했지만 여전히 의식이 없는 것으로...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014393775?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261219_0003915888",
+   "pubDate": "2026-12-19T10:26:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "中서 11년 만에 메르스 발생…3명 확진·1명 사망",
+   "description": "중국 보건당국은 역학조사와 감염병 감시를 강화하고 있다. 19일 중국 관영 신화통신과 로이터통신 등에... 메르스는 메르스 코로나바이러스에 의해 발생하는 호흡기 감염병으로 발열과 기침, 호흡곤란 등의 증상이...",
+   "link": "https://n.news.naver.com/mnews/article/119/0003168275?sid=104",
+   "originallink": "https://www.dailian.co.kr/news/view/1729386/?sc=Naver",
+   "pubDate": "2026-12-19T10:29:00+09:00",
+   "matched_keywords": [
+    "감염병"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "dead": 1
+   }
+  },
+  {
+   "title": "서대문 '담뱃불 화재' 심정지 20대 여성 끝내 사망",
+   "description": "16일 오전 3시 29분께 서대문구 남가좌동 빌라형 주택 2층에서 발생한 화재로 심정지 여성 2명 외에도 5명이 경상을 입었다. 경찰은 방 안에서 담배를 피우다 부주의로 불을 낸 혐의를 받는 20대 여성 A씨를 18일 구속했다....",
+   "link": "https://n.news.naver.com/mnews/article/215/0001276786?sid=102",
+   "originallink": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190020&t=NN",
+   "pubDate": "2026-12-19T10:33:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "injured": 5
+   }
+  },
+  {
+   "title": "20대 담뱃불에 7명 중경상…심정지 20대 여성 끝내 숨져",
+   "description": "서울 서대문구 빌라에서 발생한 담뱃불 화재로 심정지 상태에 빠졌던 20대 여성이 끝내 숨졌습니다. 지난... 앞서 16일 오전 3시 29분쯤 서대문구 남가좌동 빌라형 주택 2층에서 난 불로 주민 등 7명이 중경상을...",
+   "link": "https://n.news.naver.com/mnews/article/057/0001983358?sid=102",
+   "originallink": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237207",
+   "pubDate": "2026-12-19T10:36:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "美 홍역 확산세 심상찮다…올해 확진 9210명·사망 22명",
+   "description": "백신 접종률이 낮은 지역을 중심으로 집단발병이 이어지면서 미국 보건당국의 감염병 관리에도 비상이... 홍역은 전염성이 매우 강한 바이러스성 감염병이다. 집단면역을 유지하고 지역사회 내 전파를 막기 위해서는...",
+   "link": "https://n.news.naver.com/mnews/article/119/0003168277?sid=104",
+   "originallink": "https://www.dailian.co.kr/news/view/1729389/?sc=Naver",
+   "pubDate": "2026-12-19T10:41:00+09:00",
+   "matched_keywords": [
+    "감염병",
+    "집단감염"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "주말 아침 대전 모텔 화재 '전열기 발화 추정'…소방 \"의식불명 1명 포함...",
+   "description": "대전의 한 숙박시설에서 화재가 발생해 심정지 상태 1명과 중상자 5명이 병원으로 이송됐습니다. 19일 오전 8시 28분쯤 대전시 대덕구 중리동의 지하 1층, 지상 6층 규모 숙박시설에서 불이 났습니다. 이 불로 30대 여성...",
+   "link": "https://n.news.naver.com/mnews/article/660/0000123958?sid=102",
+   "originallink": "https://www.ikbc.co.kr/article/view/kbc202612190014",
+   "pubDate": "2026-12-19T10:41:00+09:00",
+   "matched_keywords": [
+    "중상자"
+   ],
+   "event_score": 4,
+   "regions": [
+    "대덕구",
+    "대전",
+    "대전시"
+   ]
+  },
+  {
+   "title": "서대문구 빌라 '담뱃불 화재'로 20대 여성 사망…흡연자 구속",
+   "description": "지난 16일 새벽 화재가 발생해 2시간 19분 만에 불이 꺼진 서울 서대문구 남가좌동 주택에서 소방대원들이 정리 작업을 하고 있다. (사진=연합뉴스) 19일 경찰 등에 따르면 지난 16일 화재 현장에서 심정지 상태로 발견돼...",
+   "link": "https://n.news.naver.com/mnews/article/018/0006427952?sid=102",
+   "originallink": "https://www.edaily.co.kr/News/Read?newsId=01908966645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "pubDate": "2026-12-19T10:48:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "서대문구 '담뱃불 화재' 심정지 20대 여성 끝내 숨져 … 1명은 의식불명",
+   "description": "앞서 16일 오전 3시 29분께 서대문구 남가좌동 빌라형 주택 2층에서 불이 나 2시간 19분 만에 진화됐다. 이 화재로 심정지 여성 2명 외에 5명이 경상을 입었다. 경찰은 방 안에서 담배를 피우다 부주의로 불을 낸 혐의를...",
+   "link": "https://www.newdaily.co.kr/site/data/html/2026/12/19/2026121950019.html",
+   "originallink": "https://www.newdaily.co.kr/site/data/html/2026/12/19/2026121950019.html",
+   "pubDate": "2026-12-19T10:52:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "injured": 5
+   }
+  },
+  {
+   "title": "中 11년 만에 메르스 확진자 발생…3명 감명·1명 사망",
+   "description": "메르스는 2012년 사우디아라비아 등 중동 지역에서 처음 발견한 호흡기 감염병으로, 발열과 기침, 호흡곤란 등의 증상을 동반하며 심하면 폐렴이나 호흡부전으로 악화할 수 있다. 세계보건기구(WHO)에 따르면 첫 발견...",
+   "link": "https://n.news.naver.com/mnews/article/448/0000658400?sid=104",
+   "originallink": "https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990021.html",
+   "pubDate": "2026-12-19T10:59:00+09:00",
+   "matched_keywords": [
+    "감염병"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "dead": 1
+   }
+  },
+  {
+   "title": "담뱃불로 번진 서대문구 빌라 화재 심정지 20대 끝내 숨져",
+   "description": "앞서 지난 16일 오전 3시 29분쯤 남가좌동의 한 빌라형 주택 2층에서 불이 나 여성 2명이 심정지 상태에 빠지고 5명이 경상을 입었다. 경찰은 실내에서 담배를 피우던 중 부주의로 화재를 일으킨 혐의로 20대 여성 A씨를...",
+   "link": "https://n.news.naver.com/mnews/article/654/0000217999?sid=102",
+   "originallink": "https://www.kado.net/news/articleView.html?idxno=2092500",
+   "pubDate": "2026-12-19T11:01:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "injured": 5
+   }
+  },
+  {
+   "title": "[2보] 시흥 주상복합아파트 3층서 화재…주민 223명 대피·8명 구조",
+   "description": "국제뉴스/DB 경기도 시흥시 신천동의 주상복합아파트 3층에서 오늘(19일) 새벽 0시 반쯤 화재가 발생했다. 주민 223명은 스스로 대피했으며, 소방 당국은 8명을 구조했다. 크게 다친 사람은 없었다. 소방 당국은 외부에...",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787053",
+   "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3787053",
+   "pubDate": "2026-12-19T11:02:00+09:00",
+   "matched_keywords": [
+    "아파트화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "경기",
+    "시흥",
+    "시흥시"
+   ],
+   "casualty_hints": {
+    "evacuated": 223
+   }
+  },
+  {
+   "title": "서대문 대학가 빌라 ‘담뱃불 화재’… 심정지 20대 여성 끝내 숨져",
+   "description": "이 여성은 심폐 소생술을 받고 맥박을 회복했지만 의식을 되찾지 못했다. 함께 심정지 상태로 이송됐던 다른 20대 여성도 아직 의식이 없는 것으로 전해졌다. 불은 16일 오전 3시 29분쯤 서대문구 남가좌동 명지대...",
+   "link": "https://n.news.naver.com/mnews/article/023/0004016353?sid=102",
+   "originallink": "https://www.chosun.com/national/national_general/2026/12/19/AIKQ6G2YWRCCXL5CGNPZ66RNLY/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "pubDate": "2026-12-19T11:04:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "서대문구 빌라 담뱃불 화재로 20대 여성 숨져…피의자 혐의 변경",
+   "description": "이 여성은 심폐소생술을 통해 맥박을 회복했으나 끝내 의식을 되찾지 못했다. 함께 심정지 상태로 병원에 옮겨진 또 다른 20대 여성도 여전히 의식불명 상태인 것으로 알려졌다. 앞서 지난 16일 오전 3시 29분쯤 서대문구...",
+   "link": "https://n.news.naver.com/mnews/article/119/0003168285?sid=102",
+   "originallink": "https://www.dailian.co.kr/news/view/1729398/?sc=Naver",
+   "pubDate": "2026-12-19T11:14:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "서대문구 '담뱃불 화재' 심정지 20대 여성, 끝내 숨졌다",
+   "description": "이 여성은 화재 당시 심정지 상태로 병원에 이송된 뒤 심폐소생술을 받고 맥박을 되찾았지만 끝내 의식을 회복하지 못했다. 함께 심정지 상태로 이송됐던 또 다른 20대 여성은 호흡을 되찾았으나 여전히 의식불명...",
+   "link": "https://www.insight.co.kr/news/586779",
+   "originallink": "https://www.insight.co.kr/news/586779",
+   "pubDate": "2026-12-19T11:18:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "'담뱃불 화재' 심정지 20대 끝내 숨져… 다른 1명도 의식불명",
+   "description": "16일 새벽 3시 30분쯤 서대문구 남가좌동 빌라형 주택 2층에서 발생한 화재로 심정지 여성 2명 외에도 5명이 경상을 입었습니다. 경찰은 방 안에서 담배를 피우다 불을 낸 혐의를 받는 20대 여성 A씨를 18일 구속했습니다....",
+   "link": "https://n.news.naver.com/mnews/article/660/0000123960?sid=102",
+   "originallink": "https://www.ikbc.co.kr/article/view/kbc202612190015",
+   "pubDate": "2026-12-19T11:20:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "injured": 5
+   }
+  },
+  {
+   "title": "서대문구 빌라 '담뱃불 화재' 심정지 20대 여성 끝내 사망",
+   "description": "16일 오전 3시 29분께 서대문구 남가좌동 빌라형 주택 2층에서 발생한 화재로 심정지 여성 2명 외에도 5명이 경상을 입었다. 경찰은 방 안에서 담배를 피우다 부주의로 불을 낸 혐의를 받는 20대 여성 A씨를 18일 구속했다....",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=791034",
+   "originallink": "https://www.slist.kr/news/articleView.html?idxno=791034",
+   "pubDate": "2026-12-19T11:24:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "injured": 5
+   }
+  },
+  {
+   "title": "中서 11년만에 다시 ‘메르스’ 확진자 발생, 3명 중 1명 숨져",
+   "description": "메르스는 2012년 사우디아라비아 등 중동 지역에서 처음 발견한 호흡기 감염병이다. 발열기침호흡곤란 등 증상이 나타나며 심하면 폐렴이나 호흡부전으로 악화할 수 있다. 우리나라에서도 2015년 박근혜 정부에서...",
+   "link": "https://n.news.naver.com/mnews/article/020/0003770997?sid=104",
+   "originallink": "https://www.donga.com/news/Inter/article/all/20261219/135229965/1",
+   "pubDate": "2026-12-19T11:25:00+09:00",
+   "matched_keywords": [
+    "감염병"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "dead": 1
+   }
+  },
+  {
+   "title": "서대문구 ‘담뱃불 화재’ 심정지 20대 여성, 끝내 숨져",
+   "description": "앞서 16일 새벽 서대문구 남가좌동 빌라형 주택 2층에서 발생한 화재로 20대 여성 2명이 심정지 상태로 병원에 옮겨졌고, 5명이 경상을 입었다. 경찰은 실내에서 담배를 피우다 불을 낸 혐의를 받는 20대 여성 A 씨를 지난...",
+   "link": "https://n.news.naver.com/mnews/article/021/0002841192?sid=102",
+   "originallink": "https://www.munhwa.com/article/11639888?ref=naver",
+   "pubDate": "2026-12-19T11:29:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "injured": 5
+   }
+  },
+  {
+   "title": "대전 숙박 화재 잡았지만 1명 심정지…한준호 장관 “인명 수색 등 총동...",
+   "description": "다른 5명의 중상자가 있고 경상자 1명까지 각각 병원에서 치료받고 있다. 구조된 투숙객 36명 중 29명은 자력 대피했거나 가볍게 연기를 들이마신 29명은 귀가한 것으로 전해졌다. 소방당국은 화재 발생 후 관할 소방서와...",
+   "link": "https://n.news.naver.com/mnews/article/029/0003065264?sid=100",
+   "originallink": "https://www.dt.co.kr/article/12101402?ref=naver",
+   "pubDate": "2026-12-19T11:32:00+09:00",
+   "matched_keywords": [
+    "중상자"
+   ],
+   "event_score": 4,
+   "regions": [
+    "대전"
+   ]
+  },
+  {
+   "title": "[속보] 대전 숙박시설 화재 7명 병원 이송, 1명 심정지…총리·행안장관...",
+   "description": "이 불로 30대 여성 1명이 심정지 상태로 병원에 옮겨졌으며 중상자 5명과 경상자 1명도 병원에서 치료받고 있다. 화재 현장에서 구조된 인원은 모두 36명이다. 이 가운데 스스로 대피했거나 가볍게 연기를 흡입한 29명은...",
+   "link": "https://n.news.naver.com/mnews/article/654/0000218001?sid=102",
+   "originallink": "https://www.kado.net/news/articleView.html?idxno=2092507",
+   "pubDate": "2026-12-19T11:44:00+09:00",
+   "matched_keywords": [
+    "중상자"
+   ],
+   "event_score": 4,
+   "regions": [
+    "대전"
+   ]
+  },
+  {
+   "title": "\"실수로 담뱃불 안 꺼서\" 서대문 빌라 화재 심정지 20대 여성 끝내 사망",
+   "description": "안소연 권준언 기자 = 서울 서대문구 다세대주택에서 난 담뱃불 화재로 심정지 상태에 빠졌던 20대 여성 2명 중 1명이 끝내 숨졌다. 경찰은 불을 낸 혐의로 구속된 20대 여성에게 중과실치사상 혐의를 적용하기로 했다....",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354249?sid=102",
+   "originallink": "https://www.news1.kr/society/incident-accident/6392347",
+   "pubDate": "2026-12-19T11:50:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "늦은 밤 제주서 비·눈 시작해 확대…강원·경상권 많은 눈 예보",
+   "description": "또 같은 기간 경상권 해안에서는 강한 바람이 예상되며 점차 대부분 해상에서 풍랑특보가 확대될 것으로 내다봤다. 특히 남해상과 제주도를 중심으로는 낙뢰 가능성도 있겠고 동해안과 경남 남해안에선 너울이...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014393901?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261219_0003915922",
+   "pubDate": "2026-12-19T11:57:00+09:00",
+   "matched_keywords": [
+    "풍랑",
+    "낙뢰",
+    "폭설"
+   ],
+   "event_score": 4,
+   "regions": [
+    "강원",
+    "경남",
+    "남해",
+    "동해",
+    "제주"
+   ]
+  },
+  {
+   "title": "\"불빛 보여요\"…선자령서 130m 추락한 50대, 10시간 만에 구조",
+   "description": "폭설과 강풍으로 조난 신고가 잇따른 강원 평창 선자령에서 130여m 아래로 추락한 50대 등산객이 신고 약... 당시 현장에는 눈이 성인 남성 허리 높이까지 쌓였고 몸을 가누기 힘들 정도의 강풍이 불어 구조 작업이...",
+   "link": "https://n.news.naver.com/mnews/article/014/0005621674?sid=102",
+   "originallink": "https://www.fnnews.com/news/202612190840506196",
+   "pubDate": "2026-12-19T12:01:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "폭설",
+    "등산사고",
+    "조난"
+   ],
+   "event_score": 4,
+   "regions": [
+    "강원",
+    "평창"
+   ]
+  },
+  {
+   "title": "경부고속도로 서초나들목 차량 전복...졸음운전 여부 조사",
+   "description": "오늘(19일) 새벽 6시 40분쯤 경부고속도로 서초나들목 부근에서 승용차가 충격 흡수시설을 들이받고 뒤집혔습니다. 40대 운전자 A 씨를 포함해 다친 사람은 없는 것으로 파악됐습니다. 경찰은 A 씨가 음주 상태는...",
+   "link": "https://n.news.naver.com/mnews/article/052/0002449099?sid=102",
+   "originallink": "https://www.ytn.co.kr/_ln/0103_202612191202442013",
+   "pubDate": "2026-12-19T12:02:00+09:00",
+   "matched_keywords": [
+    "차량전복"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "담뱃불 화재로 심정지 빠진 20대 여성 끝내 사망",
+   "description": "서울 서대문구 다세대주택에서 난 담뱃불 화재로 심정지 상태에 빠졌던 20대 여성 2명 중 1명이 끝내 숨졌다. 경찰은 불을 낸 혐의로 구속된 20대 여성에게 중과실치사상 혐의를 적용하기로 했다. 19일 서울...",
+   "link": "https://n.news.naver.com/mnews/article/020/0003771002?sid=102",
+   "originallink": "https://www.donga.com/news/Society/article/all/20261219/135230006/1",
+   "pubDate": "2026-12-19T12:09:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "익산 폐타이어 저장창고 화재.. \"1,400만 원 재산 피해\"",
+   "description": "저장 창고에서 불이 나, 159.3㎡ 규모의 건물이 전소되고 폐타이어와 가재도구 다수가 소실되는 등 1,400만 원가량의 재산 피해를 낸 뒤 2시간 반 만에 꺼졌습니다. 경찰과 소방 당국은 정확한 화재 원인을 조사하고...",
+   "link": "https://n.news.naver.com/mnews/article/659/0000049705?sid=102",
+   "originallink": "http://www.jmbc.co.kr/news/view/70735",
+   "pubDate": "2026-12-19T12:15:00+09:00",
+   "matched_keywords": [
+    "창고화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "익산"
+   ]
+  },
+  {
+   "title": "빌라서 담배 피우다 '화재'…심정지로 이송된 20대 여성 끝내 숨져",
+   "description": "심폐소생술을 받고 맥박을 회복했으나 끝내 의식을 되찾지 못했다. 함께 심정지 상태로 병원에 이송됐던 또 다른 20대 여성도 맥박을 회복했으나 여전히 의식이 없는 것으로 전해졌다. 앞서 지난 16일 오전 3시29분쯤...",
+   "link": "https://n.news.naver.com/mnews/article/008/0005457623?sid=102",
+   "originallink": "https://www.mt.co.kr/society/2026/12/19/2026121911571530619",
+   "pubDate": "2026-12-19T12:36:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "서대문 빌라 ‘담뱃불’ 화재 사흘 만에 비극…20대 여성 끝내 숨져",
+   "description": "이 여성은 화재 당시 심정지 상태로 이송돼 심폐소생술을 받고 자발순환을 회복했지만, 끝내 의식을 찾지 못했습니다. 아울러 심정지 상태로 이송됐던 또 다른 20대 여성도 맥박은 회복했으나 여전히 의식이 없는 것으로...",
+   "link": "https://n.news.naver.com/mnews/article/449/0000371286?sid=102",
+   "originallink": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000565264",
+   "pubDate": "2026-12-19T12:40:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "美 홍역 관련 사망 22명으로 늘어…누적 확진 9210명",
+   "description": "집단발생으로 분류한다. 전국 누적 확진자에는 47개 관할 보건당국이 보고한 9,191명과 미국을 방문한 해외 방문객 19명이 포함됐다. 미국 리치먼드대의 캐스린 제이컵슨 역학자는 로이터에 보건당국이 모든 감염...",
+   "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632692",
+   "originallink": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632692",
+   "pubDate": "2026-12-19T12:42:00+09:00",
+   "matched_keywords": [
+    "집단감염"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "美총격사망 한국계 교사…재키량 사건 맞물려 아시아계 연대확산",
+   "description": "왼쪽 어깨에 총을 맞은 퀸은 현장에 도착한 경찰관들이 심폐소생술을 시행했지만 사건 발생 15분 만에 현장에서 숨졌다. 경찰은 당초 해당 요원이 총격 전에 경찰에 위협을 신고했다고 발표했으나, 정밀 수사 결과 그가...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016509027?sid=104",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219038700091?input=1195m",
+   "pubDate": "2026-12-19T12:53:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "경부고속도로 서울영업소 인근서 버스·승용차 추돌 사고…3개 차로 통...",
+   "description": "이 사고로 버스 운전자를 포함, 탑승객 등 14명이 자력으로 대피했으며 추돌한 승용차 탑승자 모두 사고 현장을 스스로 대피했다. 다만 사고 직후 1∼3차로 통행이 통제되면서 서울 방향으로 향하는 차량들이 정체를 빚고...",
+   "link": "https://n.news.naver.com/mnews/article/666/0000137392?sid=102",
+   "originallink": "https://www.kyeonggi.com/article/20261219580073",
+   "pubDate": "2026-12-19T12:58:00+09:00",
+   "matched_keywords": [
+    "버스사고"
+   ],
+   "event_score": 4,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "한순간 부주의가 참변으로…서대문구 담뱃불 화재, 20대 여성 숨졌다",
+   "description": "서울 서대문구의 한 다세대주택에서 발생한 담뱃불 화재로 심정지 상태에 빠졌던 20대 여성 2명 가운데 1명이 끝내 숨졌다. 경찰은 부주의로 불을 낸 혐의로 구속된 20대 여성에 대해 중과실치사상 혐의를 적용할...",
+   "link": "https://n.news.naver.com/mnews/article/011/0004694570?sid=102",
+   "originallink": "https://www.sedaily.com/article/20128738?ref=naver",
+   "pubDate": "2026-12-19T13:02:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "고속도로서 버스가 가드레일 들이받고 넘어져...1명 부상",
+   "description": "다행히 버스에 탄 승객이 없어 큰 인명피해로 이어지진 않았지만, 운전기사가 허리 통증을 호소해 병원으로 옮겨졌습니다. 경찰은 운전기사의 졸음운전으로 사고가 난 것으로 보고, 정확한 경위를 조사하고 있습니다.",
+   "link": "https://n.news.naver.com/mnews/article/052/0002449117?sid=102",
+   "originallink": "https://www.ytn.co.kr/_ln/0115_202612191303160593",
+   "pubDate": "2026-12-19T13:03:00+09:00",
+   "matched_keywords": [
+    "버스사고"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "injured": 1
+   }
+  },
+  {
+   "title": "홋카이도 규모 7.4 지진, 청사 천장 파손·열차 운행 차질…후발지진 주...",
+   "description": "홋카이도 규모 7.4 지진 피해 현장. (사진=연합뉴스) 일본 홋카이도 동쪽 해역에서 규모 7.4 지진이 발생해 건물과 철도에 피해가 났다. 홋카이도 지진 이후 일본 기상청은 후발지진 주의정보를 발령했다. 최대 진도 5강이...",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304818",
+   "originallink": "https://www.topstarnews.net/news/articleView.html?idxno=16304818",
+   "pubDate": "2026-12-19T13:28:00+09:00",
+   "matched_keywords": [
+    "지진"
+   ],
+   "event_score": 4,
+   "regions": [
+    "진도"
+   ]
+  },
+  {
+   "title": "서대문구 빌라 '담뱃불 화재' 20대 여성 1명 끝내 숨져…또다른 20대 여...",
+   "description": "이 여성은 화재 당시 심정지 상태로 병원에 이송돼 심폐소생술을 받고 맥박을 회복했으나 끝내 의식을 되찾지 못했다. 함께 심정지 상태로 이송됐던 또 다른 20대 여성도 호흡은 회복했으나 여전히 의식이 없는 것으로...",
+   "link": "https://n.news.naver.com/mnews/article/088/0001046750?sid=102",
+   "originallink": "https://www.imaeil.com/page/view/2026121913263597961",
+   "pubDate": "2026-12-19T13:28:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "서대문구 ‘담뱃불 화재’로 20대 여성 끝내 사망…다른 1명은 의식불명",
+   "description": "16일 오전 3시 29분께 서대문구 남가좌동 빌라형 주택 2층에서 발생한 화재로 심정지 여성 2명 외에도 5명이 경상을 입었다. 경찰은 방 안에서 담배를 피우다 부주의로 불을 낸 혐의를 받는 20대 여성 A씨를 18일 구속했다....",
+   "link": "https://n.news.naver.com/mnews/article/009/0005780072?sid=102",
+   "originallink": "https://www.mk.co.kr/article/12238346",
+   "pubDate": "2026-12-19T13:30:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "injured": 5
+   }
+  },
+  {
+   "title": "美 한국계 교사도 총격 사망…아시아계 분노 확산",
+   "description": "현장에 도착한 경찰관들이 퀸에게 심폐소생술을 했지만 사건 발생 15분만에 현장에서 숨졌다. 경찰은 당초 해당 요원이 총격 전 경찰에 위협을 신고했다고 발표했으나, 이후 그의 신고한 시점이 총격 이후였다고 정정...",
+   "link": "https://n.news.naver.com/mnews/article/469/0000972431?sid=104",
+   "originallink": "https://www.hankookilbo.com/news/article/A2026121913200003751?did=NA",
+   "pubDate": "2026-12-19T13:32:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "한국계 교사 총격 사망에 美 아시아계 연대…‘재키 량 사건’과 진상규...",
+   "description": "왼쪽 어깨에 총상을 입은 퀸은 경찰의 심폐소생술을 받았지만 오후 5시 52분 현장에서 숨졌다. 경찰은 요원을 구금해 임의 진술을 받은 뒤 사건 발생 약 8시간 만에 추가 수사를 전제로 석방했다고 밝혔다. 브룩 젠킨스...",
+   "link": "https://n.news.naver.com/mnews/article/018/0006427998?sid=104",
+   "originallink": "https://www.edaily.co.kr/News/Read?newsId=02076246645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "pubDate": "2026-12-19T13:38:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "우산 들자 권총 쏜 연방 요원… 美 한국계 교사 사망에 아시아계 ‘분노...",
+   "description": "왼쪽 어깨에 총을 맞은 퀸은 출동한 경찰관들로부터 심폐소생술을 받았으나, 사건 발생 15분 만에 현장에서 숨졌다. 당초 경찰은 요원이 총격 전에 위협을 신고했다고 밝혔지만, 수사 결과 911 신고 시점이 총격 이후였던...",
+   "link": "https://n.news.naver.com/mnews/article/029/0003065276?sid=104",
+   "originallink": "https://www.dt.co.kr/article/12101414?ref=naver",
+   "pubDate": "2026-12-19T13:47:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "“1명 사망” 11년 만에 ‘메르스’ 확진자 발생한 中…감염 경로는 비...",
+   "description": "메르스는 코로나바이러스의 일종인 메르스 코로나바이러스에 의해 발생하는 호흡기 감염병이다. 정확한 전파 경로는 아직 확인되지 않았으나 낙타 또는 확진자와의 접촉이 주요 전파 원인으로 꼽힌다. 발열을 동반한...",
+   "link": "https://n.news.naver.com/mnews/article/081/0003710478?sid=104",
+   "originallink": "https://www.seoul.co.kr/news/international/china/2026/12/19/20261219500020?wlog_tag3=naver",
+   "pubDate": "2026-12-19T13:49:00+09:00",
+   "matched_keywords": [
+    "감염병"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "dead": 1
+   }
+  },
+  {
+   "title": "밤사이 주상복합 아파트서 화재…주민 230명 긴급 대피",
+   "description": "19일 0시 30분쯤 경기 시흥시의 한 주상복합 아파트 3층에서 불이 났다. 불이 나자 주민 230명이 긴급... 장비 20대를 투입해 약 1시간 40분 만에 불을 모두 껐다. 경찰과 소방당국은 정확한 화재 원인을 조사하고 있다.",
+   "link": "https://n.news.naver.com/mnews/article/448/0000658416?sid=102",
+   "originallink": "https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990040.html",
+   "pubDate": "2026-12-19T13:58:00+09:00",
+   "matched_keywords": [
+    "아파트화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "경기",
+    "시흥"
+   ]
+  },
+  {
+   "title": "美총격사망 한국계 교사…재키량 사건 맞물려 연대 확산",
+   "description": "왼쪽 어깨에 총을 맞은 퀸은 현장에 도착한 경찰관들이 심폐소생술을 시행했지만 사건 발생 15분 만에 현장에서 숨졌습니다. 경찰은 당초 해당 요원이 총격 전에 경찰에 위협을 신고했다고 발표했으나, 정밀 수사 결과...",
+   "link": "https://n.news.naver.com/mnews/article/422/0000937936?sid=104",
+   "originallink": "http://www.yonhapnewstv.co.kr/news/AKR202612191404048x5",
+   "pubDate": "2026-12-19T14:04:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "홍성군 \"홍주천년기념탑 인근서 도시가스 누출\"",
+   "description": "군은 이날 오후 2시께 도시가스 누출 사실을 알리는 한편 20일 새벽 복구공사 완료 때까지 인근 접근 및 화기 사용을 금지해 달라고 당부하는 재난안전 문자를 발송했다. 군은 복구공사를 위해 현장 주변 일부 차로도...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016509052?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219042800063?input=1195m",
+   "pubDate": "2026-12-19T14:08:00+09:00",
+   "matched_keywords": [
+    "가스누출"
+   ],
+   "event_score": 4,
+   "regions": [
+    "홍성",
+    "홍성군"
+   ]
+  },
+  {
+   "title": "대전 대덕구 숙박시설서 화재 발생…6명 사상, 30대 심정지 상태로 이송",
+   "description": "현장에서 심정지 상태로 발견된 30대 1명이 병원으로 긴급 이송됐으며, 중상자 5명과 경상자 1명도 병원으로 옮겨져 치료를 받고 있는 것으로 전해졌다. 특히 다수의 투숙객이 머무를 수 있는 숙박시설에서 화재가...",
+   "link": "https://www.ngonews.kr/news/articleView.html?idxno=246557",
+   "originallink": "https://www.ngonews.kr/news/articleView.html?idxno=246557",
+   "pubDate": "2026-12-19T14:10:00+09:00",
+   "matched_keywords": [
+    "중상자"
+   ],
+   "event_score": 4,
+   "regions": [
+    "대덕구",
+    "대전"
+   ]
+  },
+  {
+   "title": "강변북로서 차량 단독 전복 사고…운전자 등 2명 경상",
+   "description": "오늘 오전 9시 15분쯤 서울 마포구 상암동 강변북로 서울 방향 월드컵대교와 성산대교 사이에서 차량 단독 전복 사고가 발생했습니다. SUV 차량이 중앙분리대를 들이받고 뒤집어지면서 운전자와 동승자 등 2명이 경상을...",
+   "link": "https://n.news.naver.com/mnews/article/055/0001411693?sid=102",
+   "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900773&plink=ORI&cooper=NAVER",
+   "pubDate": "2026-12-19T14:25:00+09:00",
+   "matched_keywords": [
+    "차량전복"
+   ],
+   "event_score": 4,
+   "regions": [
+    "마포구",
+    "서울"
+   ],
+   "casualty_hints": {
+    "injured": 2
+   }
+  },
+  {
+   "title": "서대문구 '담뱃불 화재' 의식불명 20대 여성 끝내 숨져",
+   "description": "앞서 지난 16일 오전 3시29분쯤 서대문구 남가좌동의 한 다세대주택 2층에서 화재가 발생했다. 이 불로 20대 여성 두 명이 심정지 상태에 빠졌고 주민 5명이 중경상을 입었다. 경찰은 화재 당일 경상을 입고 병원에서...",
+   "link": "https://n.news.naver.com/mnews/article/417/0001168514?sid=102",
+   "originallink": "https://www.sidae.com/article/2026121914364192736",
+   "pubDate": "2026-12-19T14:47:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "방화"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "여객선 파손 뱃길 끊긴 울릉도…대체선도 사흘째 운항 중단",
+   "description": "한편 지난 14일 포항 영일만항에서 정박 중 너울과 강풍으로 부두와 충돌해 선체 일부가 손상된 여객선 뉴씨다오펄호는 오는 31일 운항이 재개될 예정이다. 또 다른 여객선인 엘도라도 익스프레스호는 지난 9일부터 수리와...",
+   "link": "https://n.news.naver.com/mnews/article/422/0000937955?sid=103",
+   "originallink": "http://www.yonhapnewstv.co.kr/news/AKR20261219151432agr",
+   "pubDate": "2026-12-19T15:15:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑"
+   ],
+   "event_score": 4,
+   "regions": [
+    "포항"
+   ]
+  },
+  {
+   "title": "홍성읍 홍주천년기념탑 인근 하천서 도시가스 누출…긴급 복구 작업",
+   "description": "주민 안전 확보와 조속한 정상화를 위해 총력을 기울일 방침이다. 홍성군 관계자는 \"일부 가스 누출이 있었으나 도시가스 공급에는 차질이 없다\"며 \"이르면 오는 20일 새벽 복구 작업이 마무리될 것으로 예상한다\"고 밝혔다.",
+   "link": "https://n.news.naver.com/mnews/article/656/0000195977?sid=102",
+   "originallink": "https://www.daejonilbo.com/news/articleView.html?idxno=2321753",
+   "pubDate": "2026-12-19T15:15:00+09:00",
+   "matched_keywords": [
+    "가스누출"
+   ],
+   "event_score": 4,
+   "regions": [
+    "홍성",
+    "홍성군"
+   ]
+  },
+  {
+   "title": "서대문 빌라 '담뱃불 화재' 심정지 20대 끝내 숨져…혐의는 중과실치사...",
+   "description": "소방당국은 인력 84명과 차량 27대를 투입해 오전 5시 48분께 불을 껐다. 이 불로 7명이 다쳤고, 이 가운데 5명이 중상을 입었다. 거주자 여러 명이 연기를 피해 대피하거나 구조됐다. 화재 이후 건물의 불법 개조 정황도...",
+   "link": "https://www.gokorea.kr/news/articleView.html?idxno=889844",
+   "originallink": "https://www.gokorea.kr/news/articleView.html?idxno=889844",
+   "pubDate": "2026-12-19T15:36:00+09:00",
+   "matched_keywords": [
+    "차량화재"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "injured": 7
+   }
+  },
+  {
+   "title": "감염 경로는 오리무중…中 신장서 11년 만에 메르스 확진, 70대 사망",
+   "description": "메르스는 메르스 코로나바이러스(MERS-CoV)에 의해 발생하는 호흡기 감염병이다. 2012년 사우디아라비아 등 중동 지역에서 처음 확인됐으며 코로나19를 일으킨 바이러스와 같은 코로나바이러스 계열에 속한다. 주요 감염...",
+   "link": "https://n.news.naver.com/mnews/article/123/0002396550?sid=104",
+   "originallink": "http://www.joseilbo.com/news/news_read.php?uid=582212&class=42&grp=",
+   "pubDate": "2026-12-19T16:17:00+09:00",
+   "matched_keywords": [
+    "감염병"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "생명 구한 소방관 '전준현'·구조견 '단디'...강릉 구정면의 자랑",
+   "description": "전 소방장은 119 구조견 '단디'(벨지안 말리노이즈)의 핸들러로, 지난 10월 8일 인제군 북면 매봉산 일대 실종자 수색 현장에서 활약했다. 당시 실종됐던 60대 여성 A씨는 산에 오른 뒤 길을 잃어 5일간 연락이 끊긴...",
+   "link": "https://n.news.naver.com/mnews/article/654/0000218012?sid=102",
+   "originallink": "https://www.kado.net/news/articleView.html?idxno=2092518",
+   "pubDate": "2026-12-19T17:02:00+09:00",
+   "matched_keywords": [
+    "실종자수색"
+   ],
+   "event_score": 4,
+   "regions": [
+    "강릉",
+    "인제",
+    "인제군"
+   ]
+  },
+  {
+   "title": "덕적도 공사장서 와이어 끊겨 배관 낙하…50대 일용직 숨져",
+   "description": "덕적도 전경.(사진=인천광역시 옹진군) 19일 연합뉴스에 따르면 119에 사고 신고가 들어온 건 이날 오전 10시58분께다. 덕적도 체육시설 공사장에서 떨어진 배관에 50대 A씨가 맞아 다쳤다는 내용이었다. A씨는 사고 직후...",
+   "link": "https://n.news.naver.com/mnews/article/018/0006428040?sid=102",
+   "originallink": "https://www.edaily.co.kr/News/Read?newsId=02214006645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "pubDate": "2026-12-19T17:26:00+09:00",
+   "matched_keywords": [
+    "공사장사고"
+   ],
+   "event_score": 4,
+   "regions": [
+    "옹진군",
+    "인천"
+   ]
+  },
+  {
+   "title": "경부고속도로 곳곳 '쾅'...10대 추돌에 전복 사고도",
+   "description": "용접 과정에서 튄 불씨가 화재 원인으로 추정됩니다. 경기도 시흥시 신천동에서는 한밤중 아파트에 불이 나 230명 넘는 주민이 급히 몸을 피해야 했습니다. 경찰과 소방 당국은 필로티 공간 천장에서 불이 시작됐다는...",
+   "link": "https://n.news.naver.com/mnews/article/052/0002449207?sid=102",
+   "originallink": "https://www.ytn.co.kr/_ln/0103_202612191818015703",
+   "pubDate": "2026-12-19T18:18:00+09:00",
+   "matched_keywords": [
+    "아파트화재",
+    "차량화재",
+    "교통사고",
+    "차량전복"
+   ],
+   "event_score": 4,
+   "regions": [
+    "경기",
+    "시흥",
+    "시흥시"
+   ]
+  },
+  {
+   "title": "서울 신도림동 오피스텔 1층 상가서 불…50여명 대피",
+   "description": "현재까지 확인된 인명피해는 없다. 불은 상가 1층에 있는 한 식당에서 시작된 것으로 추정된다. 소방 당국은 인력 52명과 장비 16대를 투입해 진화에 나섰다. 당국은 정확한 화재 원인과 피해 규모를 파악 중이다.",
+   "link": "https://n.news.naver.com/mnews/article/001/0016509219?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219057600004?input=1195m",
+   "pubDate": "2026-12-19T19:01:00+09:00",
+   "matched_keywords": [
+    "상가화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "서울"
+   ],
+   "casualty_hints": {
+    "evacuated": 50
+   }
+  },
+  {
+   "title": "일성건설 양주 공사현장서 65세 노동자 추락사…중대재해법 수사",
+   "description": "노동부 의정부지청은 건설산재예방감독과와 중대재해수사과를 통해 즉시 사고 조사에 착수하고 작업중지 조치를 했다. 노동부는 정확한 사고 원인과 함께 산업안전보건법 및 중대재해처벌법 위반 여부를 수사하고...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002739298?sid=101",
+   "originallink": "https://biz.heraldcorp.com/article/10974842?ref=naver",
+   "pubDate": "2026-12-19T19:04:00+09:00",
+   "matched_keywords": [
+    "중대재해"
+   ],
+   "event_score": 4,
+   "regions": [
+    "의정부"
+   ]
+  },
+  {
+   "title": "서울 신도림동 오피스텔 1층 상가서 불…“냄새 많이 나”",
+   "description": "소방 당국에 따르면 이날 오후 5시 48분쯤 구로구 신도림동 한 오피스텔 건물 1층 상가에서 화재가 발생해 50여 명이 자력으로 대피했다. 현재까지 인명 피해는 확인되지 않았다. 소방 당국은 인력 52명과 장비 16대를...",
+   "link": "https://n.news.naver.com/mnews/article/025/0003573763?sid=102",
+   "originallink": "https://www.joongang.co.kr/article/25489059",
+   "pubDate": "2026-12-19T19:14:00+09:00",
+   "matched_keywords": [
+    "상가화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "구로구",
+    "서울"
+   ]
+  },
+  {
+   "title": "신도림동 오피스텔 1층 식당서 불…50여명 대피·인명피해 없어",
+   "description": "이 불로 50여 명이 스스로 대피했으며 인명피해는 없었다. 불은 상가 1층에 있는 식당 주방에서 시작된 것으로 파악됐다. 소방 당국은 정확한 화재 원인과 피해 규모를 조사하고 있다.",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354482?sid=102",
+   "originallink": "https://www.news1.kr/society/incident-accident/6392513",
+   "pubDate": "2026-12-19T19:14:00+09:00",
+   "matched_keywords": [
+    "상가화재"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "evacuated": 50
+   }
+  },
+  {
+   "title": "주말 전국서 사건·사고 속출…대전 숙박시설 화재·경부고속도로 10중...",
+   "description": "상가에서 화재가 발생해 50여명이 자력으로 대피했다. 소방 인력 52명과 장비 16대가 진화에 투입된 가운데 현재까지 인명피해는 확인되지 않았다. 경기 시흥시 신천동의 한 아파트에서는 한밤중 불이 나 주민 230명...",
+   "link": "https://www.etoday.co.kr/news/view/2662993",
+   "originallink": "https://www.etoday.co.kr/news/view/2662993",
+   "pubDate": "2026-12-19T19:24:00+09:00",
+   "matched_keywords": [
+    "아파트화재",
+    "상가화재",
+    "차량화재",
+    "교통사고",
+    "차량전복"
+   ],
+   "event_score": 4,
+   "regions": [
+    "경기",
+    "대전",
+    "시흥",
+    "시흥시"
+   ]
+  },
+  {
+   "title": "대전서 '전열기 추정' 모텔 화재…투숙객 2명 의식불명",
+   "description": "대전의 한 모텔에서 전열기에서 시작된 것으로 추정되는 화재가 발생했습니다. 투숙객 2명이 의식불명... 또 자정쯤엔 경기 시흥의 한 주상복합아파트 3층 천장에서 불이나 주민 230여명이 대피했습니다. TV조선...",
+   "link": "https://n.news.naver.com/mnews/article/448/0000658482?sid=102",
+   "originallink": "https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990109.html",
+   "pubDate": "2026-12-19T19:29:00+09:00",
+   "matched_keywords": [
+    "아파트화재",
+    "방화"
+   ],
+   "event_score": 4,
+   "regions": [
+    "경기",
+    "대전",
+    "시흥"
+   ],
+   "casualty_hints": {
+    "evacuated": 230
+   }
+  },
+  {
+   "title": "서울 신도림동 오피스텔 1층 상가서 불…50명 대피",
+   "description": "▲ 서울 신도림동 오피스텔 1층 상가 화재 오늘(19일) 오후 5시 48분쯤 서울 구로구 신도림동의 26층짜리 오피스텔 건물 1층 상가에서 불이 났습니다. 이 불로 50명이 자력 대피했고, 현재까지 확인된 인명피해는...",
+   "link": "https://n.news.naver.com/mnews/article/055/0001411721?sid=102",
+   "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900947&plink=ORI&cooper=NAVER",
+   "pubDate": "2026-12-19T19:35:00+09:00",
+   "matched_keywords": [
+    "상가화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "구로구",
+    "서울"
+   ],
+   "casualty_hints": {
+    "evacuated": 50
+   }
+  },
+  {
+   "title": "구로구 신도림동 오피스텔 1층서 화재…50명 대피",
+   "description": "이 불로 50명이 자력 대피했고 인명피해는 없는 것으로 파악됐다. 불은 상가 1층에 있는 식당 주방에서 시작된 것으로 알려졌다. 소방 당국은 정확한 화재 원인을 조사 중이다．",
+   "link": "https://n.news.naver.com/mnews/article/003/0014394189?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261219_0003916073",
+   "pubDate": "2026-12-19T19:37:00+09:00",
+   "matched_keywords": [
+    "상가화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "구로구"
+   ],
+   "casualty_hints": {
+    "evacuated": 50
+   }
+  },
+  {
+   "title": "서울 신도림동 오피스텔 상가서 불나 50여 명 대피…50분 만에 꺼져",
+   "description": "▲ 서울 신도림동 오피스텔 1층 상가 화재 오늘 오후 5시 48분쯤 서울 구로구 신도림동 660여세대 규모 오피스텔 건물 1층 상가에서 불이 났습니다. 이 불로 50여 명이 스스로 대피했고, 인명피해는 없었습니다. 소방...",
+   "link": "https://n.news.naver.com/mnews/article/055/0001411722?sid=102",
+   "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900951&plink=ORI&cooper=NAVER",
+   "pubDate": "2026-12-19T19:43:00+09:00",
+   "matched_keywords": [
+    "상가화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "구로구",
+    "서울"
+   ],
+   "casualty_hints": {
+    "evacuated": 50
+   }
+  },
+  {
+   "title": "경기 시흥 주상복합아파트 필로티서 불‥230여 명 대피",
+   "description": "오늘 새벽 0시 반쯤 경기 시흥시 신천동의 한 주상복합아파트 3층 필로티 천장에서 불이 나 약 2시간 만에 꺼졌습니다. 주민 230여 명이 대피해 다친 사람은 없었습니다. 소방 당국은 정확한 화재 원인을 조사하고 있습니다.",
+   "link": "https://n.news.naver.com/mnews/article/214/0001543240?sid=102",
+   "originallink": "https://imnews.imbc.com/news/2026/society/article/10001801_36918.html",
+   "pubDate": "2026-12-19T19:44:00+09:00",
+   "matched_keywords": [
+    "아파트화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "경기",
+    "시흥",
+    "시흥시"
+   ],
+   "casualty_hints": {
+    "evacuated": 230
+   }
+  },
+  {
+   "title": "서울 신도림동 오피스텔 상가서 불…50여명 대피",
+   "description": "불은 상가에 있는 한 식당에서 시작된 것으로 확인됐다. 화재로 인해 50여명이 대피했으며, 인명 피해는 없었다. 당국은 정확한 화재 원인과 피해 규모를 파악 중이다.",
+   "link": "https://n.news.naver.com/mnews/article/016/0002739304?sid=102",
+   "originallink": "https://biz.heraldcorp.com/article/10974854?ref=naver",
+   "pubDate": "2026-12-19T19:59:00+09:00",
+   "matched_keywords": [
+    "상가화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "서울"
+   ],
+   "casualty_hints": {
+    "evacuated": 50
+   }
+  },
+  {
+   "title": "루마니아 흑해 앞바다 상선 3척 드론 피격…선장 1명 실종·전투기 6대 ...",
+   "description": "당국은 구조정과 헬기를 동원해 수색을 이어가는 한편 화재가 번진 선박에 대한 진화 작업은 결국 중단했다고 밝혔다. 같은 날 저녁에도 술리나 운하 입구 인근에서 두 척이 몇 분 간격으로 연쇄 피격됐다. 토고 선적...",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=853313",
+   "originallink": "https://www.jemin.com/news/articleView.html?idxno=853313",
+   "pubDate": "2026-12-19T20:06:00+09:00",
+   "matched_keywords": [
+    "선박화재"
+   ],
+   "event_score": 4,
+   "regions": [],
+   "casualty_hints": {
+    "missing": 1
+   }
+  },
+  {
+   "title": "남원 한 주택서 불...6,800만 원 상당 재산피해",
+   "description": "30분께 남원시 신동면 한 주택에서 불이 나 55분여 만에 진화됐다. 이 불로 해당 주택과 이웃집 창고 등이 불에 타 소방서 추산 6,849만 원 상당의 재산피해가 발생했다. 소방당국은 현재 정확한 화재 원인을 조사 중이다.",
+   "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820314",
+   "originallink": "http://www.jeollailbo.com/news/articleView.html?idxno=820314",
+   "pubDate": "2026-12-19T20:28:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "창고화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "남원",
+    "남원시"
+   ]
+  },
+  {
+   "title": "익산 한 폐타이어 보관창고서 불...1400만 원 상당 재산피해",
+   "description": "이 불로 폐타이어와 창고 내부 주거공간 안의 가재도구 등이 불에 타 소방서 추산 1,470만 원 상당의 재산피해가 발생했다. 소방당국은 현재 정확한 화재 원인을 조사 중이다.",
+   "link": "http://www.jeollailbo.com/news/articleView.html?idxno=820313",
+   "originallink": "http://www.jeollailbo.com/news/articleView.html?idxno=820313",
+   "pubDate": "2026-12-19T20:28:00+09:00",
+   "matched_keywords": [
+    "창고화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "익산"
+   ]
+  },
+  {
+   "title": "홍성 홍주천년기념관 근처서 도시가스 누출…복구 작업 중",
+   "description": "오늘(19) 오전 9시 30분쯤 홍성 홍성읍 홍주 천년 기념관 근처 하천에서 도시 가스가 누출돼 긴급 복구 작업이 진행되고 있습니다. 홍성군은 도시가스 공급업체가 배관 작업을 하던 중 배관 피복이 손상돼 가스가 일부...",
+   "link": "https://www.tjb.co.kr/news05/bodo/view/id/107445",
+   "originallink": "https://www.tjb.co.kr/news05/bodo/view/id/107445",
+   "pubDate": "2026-12-19T20:28:00+09:00",
+   "matched_keywords": [
+    "가스누출"
+   ],
+   "event_score": 4,
+   "regions": [
+    "홍성"
+   ]
+  },
+  {
+   "title": "경기 양주 공사장서 60대 노동자 추락사…중대재해법 위반 여부 수사",
+   "description": "작업을 하던 중 지하 2층으로 떨어진 것으로 조사됐습니다. 고용노동부 의정부지청은 현장에 작업 중지 명령을 내리고 조사에 착수했습니다. 노동부는 산업안전보건법과 중대재해처벌법 위반 여부를 수사하고 있습니다.",
+   "link": "https://n.news.naver.com/mnews/article/056/0012316663?sid=102",
+   "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743328&ref=A",
+   "pubDate": "2026-12-19T20:39:00+09:00",
+   "matched_keywords": [
+    "중대재해",
+    "추락사고"
+   ],
+   "event_score": 4,
+   "regions": [
+    "경기",
+    "의정부"
+   ]
+  },
+  {
+   "title": "홍성에서 도시가스 누출..긴급 복구 나서",
+   "description": "홍성군은 도시가스 공급 업체의 작업 도중 배관 일부가 손상되면서 가스가 누출된 것으로 보고 있으며, 도시가스 공급에는 차질이 없고, 내일 새벽까지 복구를 마치겠다고 밝혔습니다.",
+   "link": "https://tjmbc.co.kr/NewsArticle/879861",
+   "originallink": "https://tjmbc.co.kr/NewsArticle/879861",
+   "pubDate": "2026-12-19T20:40:00+09:00",
+   "matched_keywords": [
+    "가스누출"
+   ],
+   "event_score": 4,
+   "regions": [
+    "홍성"
+   ]
+  },
+  {
+   "title": "신도림동 오피스텔 상가서 화재…50여명 대피·인명피해 없어",
+   "description": "서울 구로구 신도림동의 한 오피스텔 상가에서 불이 나 시민 50여명이 대피하는 소동이 벌어졌다. 19일 연합뉴스에 따르면 이날 오후 5시 48분께 신도림동에 위치한 660여 세대 규모의 오피스텔 건물 1층 식당에서 화재가...",
+   "link": "https://www.slist.kr/news/articleView.html?idxno=791071",
+   "originallink": "https://www.slist.kr/news/articleView.html?idxno=791071",
+   "pubDate": "2026-12-19T20:42:00+09:00",
+   "matched_keywords": [
+    "상가화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "구로구",
+    "서울"
+   ],
+   "casualty_hints": {
+    "evacuated": 50
+   }
+  },
+  {
+   "title": "양주 건설 현장서 60대 근로자 추락해 숨져",
+   "description": "19일 오전 10시35분 경기 양주시 남면의 한 건설 현장 지상층에서 작업하던 60대 남성 A씨가 지하 2층으로 추락했다. 이 사고로 A씨가 심정지 상태로 병원으로 이송됐으나 결국 숨졌다. A씨는 철근 배근 작업을 하던 중...",
+   "link": "https://n.news.naver.com/mnews/article/022/0004184311?sid=102",
+   "originallink": "https://www.segye.com/newsView/20261219506482?OutUrl=naver",
+   "pubDate": "2026-12-19T20:47:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 4,
+   "regions": [
+    "경기",
+    "양주시"
+   ]
+  },
+  {
+   "title": "[한 컷의 울림] “아빠 돌아와”… 매몰 광부 가족 애타는 기도",
+   "description": "13일(현지시간) 인도 동부 웨스트벵골주의 석탄 광산 폭발 사고로 최소 50명의 광부가 지하에 매몰된 지 이틀이 지난 15일 한 소녀가 광산 앞에서 가족의 귀환을 간절히 바라며 흐느끼고 있다. 이미 18구의 시신이 발견된...",
+   "link": "https://n.news.naver.com/mnews/article/022/0004184312?sid=104",
+   "originallink": "https://www.segye.com/newsView/20261217514742?OutUrl=naver",
+   "pubDate": "2026-12-19T21:02:00+09:00",
+   "matched_keywords": [
+    "폭발사고",
+    "가스폭발",
+    "매몰사고"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "양주 공사 현장 60대 노동자 추락사…중대재해법 위반 여부 조사",
+   "description": "중대산업재해는 사망자가 1명 이상 발생하거나 동일한 사고로 6개월 이상 치료가 필요한 부상자가 2명 이상 발생한 경우, 동일한 유해요인으로 급성중독 등 직업성 질병자가 1년 이내에 3명 이상 발생한 경우를 말한다.",
+   "link": "https://n.news.naver.com/mnews/article/025/0003573769?sid=102",
+   "originallink": "https://www.joongang.co.kr/article/25489065",
+   "pubDate": "2026-12-19T21:17:00+09:00",
+   "matched_keywords": [
+    "산업재해",
+    "중대재해"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "경상남도 ‘인공지능 활용’ CCTV 재난대응 체계",
+   "description": "이에 따라 인공지능이 CCTV 화면을 분석해 화재나 폭설, 침수, 산사태 같은 이상 징후를 관제요원에게 알려줍니다. 또, 현장 담당자에게는 CCTV 영상과 필요한 조치 사항을 전달합니다.",
+   "link": "https://n.news.naver.com/mnews/article/056/0012316694?sid=102",
+   "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743375&ref=A",
+   "pubDate": "2026-12-19T21:27:00+09:00",
+   "matched_keywords": [
+    "산사태",
+    "폭설"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "KK주식회사, 대구적십자사에 특별성금 4천만원 기탁",
+   "description": "성금은 재난 발생 시 이재민 구호와 질병·사고 등 갑작스러운 위기에 놓인 가정의 긴급지원 등 적십자... 감사드린다”며 “성금은 재난 이재민과 복지 사각지대 위기가정을 위해 소중히 사용하겠다”고 밝혔다.",
+   "link": "https://www.kbsm.net/news/view.php?idx=546633",
+   "originallink": "https://www.kbsm.net/news/view.php?idx=546633",
+   "pubDate": "2026-12-19T21:30:00+09:00",
+   "matched_keywords": [
+    "이재민"
+   ],
+   "event_score": 4,
+   "regions": [
+    "대구"
+   ]
+  },
+  {
+   "title": "한국계 교사, 美연방요원 총에 사망…아시아계 연대 확산",
+   "description": "왼쪽 어깨에 총을 맞은 퀸은 현장에 도착한 경찰관들의 심폐소생술에도 불구하고 사건 발생 15분 만에 현장에서 숨졌다. 경찰은 당초 해당 요원이 총격 전에 경찰에 위협을 신고했다고 발표했다. 하지만 정밀 수사 결과...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002739314?sid=104",
+   "originallink": "https://biz.heraldcorp.com/article/10974870?ref=naver",
+   "pubDate": "2026-12-19T21:32:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "[속보] 양주 건설 현장서 60대 근로자 지하로 추락해 숨져",
+   "description": "19일 오전 10시 35분쯤 경기 양주시 남면의 한 건설 현장 지상층에서 철근 배근 작업을 하던 60대 남성 A씨가 지하 2층으로 추락했다. 이 사고로 A씨가 심정지 상태로 병원으로 옮겨졌으나, 결국 숨졌다. 경찰과...",
+   "link": "https://n.news.naver.com/mnews/article/029/0003065295?sid=102",
+   "originallink": "https://www.dt.co.kr/article/12101435?ref=naver",
+   "pubDate": "2026-12-19T21:40:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 4,
+   "regions": [
+    "경기",
+    "양주시"
+   ]
+  },
+  {
+   "title": "양주 건설현장서 추락 사고…철근 작업하던 60대 숨져",
+   "description": "19일 오전 10시35분께 양주시 남면 소재 건설현장에서 60대 남성 A씨가 지상층에서 지하 2층 굴착부로 추락하는 사고가 발생했다. A씨는 심정지 상태로 병원에 옮겨졌으나 끝내 숨졌다. 사고 당시 A씨는 철근을 배치하는...",
+   "link": "https://n.news.naver.com/mnews/article/666/0000137427?sid=102",
+   "originallink": "https://www.kyeonggi.com/article/20261219580157",
+   "pubDate": "2026-12-19T22:06:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 4,
+   "regions": [
+    "양주시"
+   ]
+  },
+  {
+   "title": "서울 신도림 660여 세대 오피스텔 화재…건물 안 50여 명 자력 대피",
+   "description": "▲ 서울 신도림동 오피스텔 1층 상가 화재 [연합뉴스 제공] 서울 구로구 신도림동의 한 오피스텔에서 저녁 시간대 화재가 발생해 건물 안에 있던 50여 명이 대피했다. 19일 오후 5시 48분께 660여 세대 규모의 오피스텔 1층...",
+   "link": "https://idsn.co.kr/news/view/1065618813560901",
+   "originallink": "https://idsn.co.kr/news/view/1065618813560901",
+   "pubDate": "2026-12-19T22:16:00+09:00",
+   "matched_keywords": [
+    "상가화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "구로구",
+    "서울"
+   ],
+   "casualty_hints": {
+    "evacuated": 50
+   }
+  },
+  {
+   "title": "양주 건설 현장서 철근 작업 중 근로자 추락사…노동부 작업중지 명령",
+   "description": "사고 직후 고용노동부 의정부지청은 작업중지 명령을 내리고 건설산재예방감독과와 중대재해수사과를 통해 사고 조사에 나섰다. 경찰과 고용노동부는 현장 목격자 등을 상대로 사고 당시 작업 상황과 추락 경위를...",
+   "link": "https://idsn.co.kr/news/view/1065619002878806",
+   "originallink": "https://idsn.co.kr/news/view/1065619002878806",
+   "pubDate": "2026-12-19T22:20:00+09:00",
+   "matched_keywords": [
+    "중대재해"
+   ],
+   "event_score": 4,
+   "regions": [
+    "의정부"
+   ]
+  },
+  {
+   "title": "양주 건설 현장서 일하던 60대 남성, 지하로 추락해 숨져",
+   "description": "오늘(19일) 오전 10시 35분쯤 경기 양주시 남면의 한 건설 현장 지상층에서 작업하던 60대 남성 A 씨가 지하 2층으로 추락했습니다. 이 사고로 A 씨가 심정지 상태로 병원으로 이송됐으나 숨졌습니다. A 씨는 철근 배근...",
+   "link": "https://n.news.naver.com/mnews/article/055/0001411748?sid=102",
+   "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901004&plink=ORI&cooper=NAVER",
+   "pubDate": "2026-12-19T22:24:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 4,
+   "regions": [
+    "경기",
+    "양주시"
+   ]
+  },
+  {
+   "title": "주말 충청권 화재 잇따라…대전 숙박시설 등 인명·재산 피해 속출",
+   "description": "이날 오후 2시 2분쯤에는 충북 음성군 대소읍의 한 주택 가설건축물에서도 화재가 발생했다. 이 불로 약 2800만원 상당의 재산피해가 났다. 집주인은 스스로 대피했으며 연기 흡입 등 인명피해는 없는 것으로 파악됐다....",
+   "link": "https://n.news.naver.com/mnews/article/656/0000195998?sid=102",
+   "originallink": "https://www.daejonilbo.com/news/articleView.html?idxno=2321771",
+   "pubDate": "2026-12-19T23:06:00+09:00",
+   "matched_keywords": [
+    "주택화재"
+   ],
+   "event_score": 4,
+   "regions": [
+    "대전",
+    "음성군",
+    "충북"
+   ]
+  },
+  {
+   "title": "경상국립대, 안전한 교육환경 넘어 지역산업·미래인재 육성 선도",
+   "description": "가좌캠퍼스에서 화재 안전성과 교육 효율성을 높인 농장 실습동 개소식을 개최했다. 26년간 사용해 온 노후... 새 실습동에는 종합실습실과 사무실, 대형 농기계 보관창고를 비롯해 탈의실·샤워실 등 학생 편의시설을...",
+   "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91866",
+   "originallink": "https://www.industrynews.co.kr/news/articleView.html?idxno=91866",
+   "pubDate": "2026-12-19T23:28:00+09:00",
+   "matched_keywords": [
+    "창고화재",
+    "대형화재",
+    "산업재해",
+    "심폐소생술"
+   ],
+   "event_score": 4,
+   "regions": []
+  },
+  {
+   "title": "연탄 1억장, 세상 가장 추운 곳을 덥혔다",
+   "description": "최근 이상기후 때문에 폭염과 폭설이 빈발하고 여름철에는 홍수 등으로 반지하가 물에 잠기는 일이 계속 일어나지 않습니까? 이런 피해를 입으시는 분들을 지원하는 일을 2년 전부터 하고 있습니다.” -아무래도 연말에...",
+   "link": "https://n.news.naver.com/mnews/article/023/0004016262?sid=102",
+   "originallink": "https://www.chosun.com/national/weekend/2026/12/19/AFFIPHWBOFBJ3NOPWHLYN4OE4A/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "pubDate": "2026-12-19T00:32:00+09:00",
+   "matched_keywords": [
+    "폭설"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "코인베이스는 AI 에이전트에 계좌 여는데…대형 은행은 접근 막고 사고...",
+   "description": "반면 대형 은행들은 에이전트의 고객 계좌 접근을 막고 있어, 에이전트가 사고를 쳤을 때 누가 비용을... 에이전트 결제 시스템이 ‘시장 붕괴’로 이어질 수 있다는 경고도 내놨다. 애리조나주립대 로스쿨의...",
+   "link": "https://www.wikitree.co.kr/articles/1184547",
+   "originallink": "https://www.wikitree.co.kr/articles/1184547",
+   "pubDate": "2026-12-19T01:10:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "항공사고"
+   ],
+   "event_score": 3,
+   "regions": [
+    "나주"
+   ]
+  },
+  {
+   "title": "멀쩡하던 차가 영하 아침에 돌변하는 이유, 사고 부르는 4가지 순간",
+   "description": "한국도로교통공단 TAAS 통계(2024년 기준)에서도 전체 교통사고 19만3889건 중 교차로 운행방법 위반으로만 9735건(사망 31명·부상 1만3991명)이 집계됐다. 겨울철에는 살얼음이나 젖은 노면으로 제동 거리가 길어지고 두꺼운...",
+   "link": "https://n.news.naver.com/mnews/article/022/0004184201?sid=102",
+   "originallink": "https://www.segye.com/newsView/20261126510275?OutUrl=naver",
+   "pubDate": "2026-12-19T05:59:00+09:00",
+   "matched_keywords": [
+    "교통사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "삼성·TSMC '210조' 쏟아붓는 美 텍사스…반도체 거점 부상한 배경은?",
+   "description": "텍사스주는 다른 주에 비해 공장 건설에 유리한 넓은 산업용 부지가 많은데다, 지진 활동이 적어 정밀한 공정이 필요한 반도체 공장 입지로 유리한 측면이 있다. 또 이 주에는 삼성전자를 비롯해 AMD, 어플라이드...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014393524?sid=101",
+   "originallink": "https://www.newsis.com/view/NISX20261218_0003915422",
+   "pubDate": "2026-12-19T06:00:00+09:00",
+   "matched_keywords": [
+    "지진"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "나태준號 현대ENG, 건축 민병원·플랜트 이승동 선임…정상화 진용 구축",
+   "description": "앞서 현대엔지니어링은 지난해 2월 발생한 경기 안성 서울~세종고속도로 제9공구 교량 붕괴사고의 여파로 국토교통부의 영업정지 8개월 사전통지와 서울시의 영업정지 3개월 처분(집행정지 인용) 등을 받았다. 이에 따라...",
+   "link": "https://www.newspim.com/news/view/20261218000789",
+   "originallink": "https://www.newspim.com/news/view/20261218000789",
+   "pubDate": "2026-12-19T06:00:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "원전사고"
+   ],
+   "event_score": 3,
+   "regions": [
+    "경기",
+    "서울",
+    "세종",
+    "안성"
+   ]
+  },
+  {
+   "title": "서삼석 의원, '농기계 사고 방지법' 대표발의",
+   "description": "특히, 농로와 도로 주행 중 발생하는 전도·전복 및 교통사고가 절반 이상을 차지하는 만큼 농업기계 운행 과정에서의 안전성 확보가 시급한 실정이다. 농업인구의 고령화도 안전·편의장치 도입의 필요성을 높이고 있다....",
+   "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725205",
+   "originallink": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725205",
+   "pubDate": "2026-12-19T06:26:00+09:00",
+   "matched_keywords": [
+    "교통사고"
+   ],
+   "event_score": 3,
+   "regions": [
+    "고령"
+   ]
+  },
+  {
+   "title": "설계사 없이 앱에서 진단·가입… 플랫폼 보험 확대",
+   "description": "기존 삼성화재 다이렉트 홈페이지에서 팔던 주택화재플랜과 달리 누수 사고 보장을 강화한 것이 특징이다. 준공 10년 이내 아파트의 급배수시설 누출손해 가입금액은 기존 500만원에서 최대 1000만원으로 두 배 늘었다....",
+   "link": "https://it.chosun.com/news/articleView.html?idxno=3000000003759",
+   "originallink": "https://it.chosun.com/news/articleView.html?idxno=3000000003759",
+   "pubDate": "2026-12-19T06:30:00+09:00",
+   "matched_keywords": [
+    "아파트화재",
+    "주택화재"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "[자본의 오디세이](2) 페니키아 상인의 항해기-위험을 분산하는 리스크...",
+   "description": "기업의 공급망 역시 단일 국가나 특정 업체에만 의존할 경우, 예측 불가능한 지정학적 리스크나 자연재해가 발생했을 때 시스템 전체가 마비되는 치명적인 위험에 직면한다. 페니키아 상인들이 지중해의 맹주로 부상할 수...",
+   "link": "http://www.newsfc.co.kr/news/articleView.html?idxno=83294",
+   "originallink": "http://www.newsfc.co.kr/news/articleView.html?idxno=83294",
+   "pubDate": "2026-12-19T07:00:00+09:00",
+   "matched_keywords": [
+    "자연재해",
+    "선박사고",
+    "침몰사고",
+    "해상사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "[김남정의 해양 사이버보안 ③] 똑똑해지는 배, 넓어지는 공격면",
+   "description": "최근 미국 당국은 위험화물을 실은 선박을 노린 공격에 물리적 사고를 일으키려는 의도가 있었는지까지 조사하고 있다. AI가 배를 직접 움직이는 시대에는 해킹 한 번이 충돌이나 좌초로 끝날 수도 있다. 그렇다면...",
+   "link": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98194",
+   "originallink": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98194",
+   "pubDate": "2026-12-19T07:30:00+09:00",
+   "matched_keywords": [
+    "선박사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "130m 추락 등산객…10시간 만에 폭설 속 극적 구조",
+   "description": "강풍과 폭설이 몰아친 강원도 선자령에서는 하루에만 등산객 17명이 조난됐다 구조됐습니다. 윤나라... 선자령의 눈 내린 모습이 유명세를 타며 등산객들이 몰리고 있지만 강풍과 폭설에 사고도 잇따르고 있습니다....",
+   "link": "https://n.news.naver.com/mnews/article/055/0001411629?sid=102",
+   "originallink": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900344&plink=ORI&cooper=NAVER",
+   "pubDate": "2026-12-19T07:35:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "폭설",
+    "등산사고",
+    "조난"
+   ],
+   "event_score": 3,
+   "regions": [
+    "강원"
+   ]
+  },
+  {
+   "title": "[AI 10년 전 오늘] 계란 구매 제한에 품귀 현상까지…정부는 매몰·출하...",
+   "description": "고병원성 조류인플루엔자(AI)가 계속 확산되면서 시중 계란 재고가 급감해 도매업체와 대형매장에서 1인당 구매 수량을 제한하거나 조기 품절되는 품귀 현상이 빚어졌다. 이러한 수급난 속에서도 정부는 AI 확산...",
+   "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251165",
+   "originallink": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251165",
+   "pubDate": "2026-12-19T08:00:00+09:00",
+   "matched_keywords": [
+    "조류인플루엔자"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "가스공사, LNG 공급망 메탄 감축 논의…포집한 탄소로 도시가스 만드는...",
+   "description": "IEA는 메탄이 주로 가스 생산·처리 단계에서 설비 누출이나 대기 방출, 불완전한 소각 등으로 배출된다고 분석했다. 반면 이산화탄소가 가장 많이 발생하는 지점은...",
+   "link": "http://www.breaknews.com/1261817",
+   "originallink": "http://www.breaknews.com/1261817",
+   "pubDate": "2026-12-19T08:20:00+09:00",
+   "matched_keywords": [
+    "가스누출"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "눈길 제동거리 절반으로…겨울용 타이어의 위력",
+   "description": "행정안전부에 따르면 2021~2025년 5년간 국내에서 발생한 도로결빙 교통사고는 4620건으로, 81명이 숨지고 7400여명이 다쳤다. 특히 전체 사고의 42.2%인 1948건이 12월에 집중됐다. 올겨울은 평년보다 기온이 높고 강수량도...",
+   "link": "https://www.kbmaeil.com/article/20261219500025",
+   "originallink": "https://www.kbmaeil.com/article/20261219500025",
+   "pubDate": "2026-12-19T08:30:00+09:00",
+   "matched_keywords": [
+    "교통사고"
+   ],
+   "event_score": 3,
+   "regions": [],
+   "casualty_hints": {
+    "dead": 81
+   }
+  },
+  {
+   "title": "통화 중 과속하다 70대 쳐 죽게 한 20대 女...판사가 수사기관 '질책한'...",
+   "description": "그러다 횡단보도를 건너던 70대 여성을 치어 숨지게 했다.교통사고를 낸 20대 여성 운전자에게 법원이 내린 판결은 무죄였다. 재판부는 오히려 운전자의 잘못이 피해자의 사망으로 이어졌는지 제대로 수사하지도 않고...",
+   "link": "https://www.insight.co.kr/news/586764",
+   "originallink": "https://www.insight.co.kr/news/586764",
+   "pubDate": "2026-12-19T08:36:00+09:00",
+   "matched_keywords": [
+    "교통사고",
+    "사망사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "유엔 안보리, 임시 사무총장에 폴라드 사무차장 승인…65년 만에 대행체...",
+   "description": "스웨덴 출신의 다그 함마르셸드 2대 사무총장이 콩고 지역으로 평화 임무를 수행하던 중 비행기 추락 사고로 사망한 뒤, 미얀마 출신의 우 탄트가 후임자로 가장 많은 지지를 받으며 부상했다. 그는 그러나 소련이...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014393711?sid=104",
+   "originallink": "https://www.newsis.com/view/NISX20261219_0003915845",
+   "pubDate": "2026-12-19T08:41:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "겨울용 타이어, 눈길서 19m 먼저 선다",
+   "description": "도로결빙 사고 5년간 4620건…42%가 12월 행정안전부가 2021~2025년 도로결빙 교통사고를 분석한 결과 모두 4620건이 일어나 81명이 숨지고 7481명이 다쳤다. 전체의 42%인 1948건이 12월에 몰렸다. 연도별로는 2021년 1204건에서...",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095140",
+   "originallink": "https://www.jnilbo.com/news/articleView.html?idxno=90000095140",
+   "pubDate": "2026-12-19T08:49:00+09:00",
+   "matched_keywords": [
+    "교통사고"
+   ],
+   "event_score": 3,
+   "regions": [],
+   "casualty_hints": {
+    "dead": 81,
+    "injured": 7481
+   }
+  },
+  {
+   "title": "주말 내내 '동장군' 기승…일요일 강원·제주 등 폭설 가능성",
+   "description": "강풍과 높은 물결에도 대비가 필요하다. 이날 오후부터 제주에는 순간풍속 시속 55㎞ 안팎의 강풍이 불겠다. 20일에는 경상권해안과 제주에 순간풍속 시속 70㎞ 넘는 강한 바람이 불면서 강풍특보가 발표될 가능성이...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016508786?sid=103",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219023200530?input=1195m",
+   "pubDate": "2026-12-19T08:50:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑",
+    "폭설"
+   ],
+   "event_score": 3,
+   "regions": [
+    "강원",
+    "동장군",
+    "제주"
+   ]
+  },
+  {
+   "title": "주말 내내 강추위…20일 강원·제주 폭설",
+   "description": "빙판길·살얼음 주의…제주·경상 해안 강풍 비나 눈이 내린 지역은 빙판길과 도로 살얼음이 생길 수 있어... 이날 오후부터 제주에는 순간풍속 시속 55㎞ 안팎의 강풍이 불겠다. 20일에는 경상권 해안과 제주에...",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095142",
+   "originallink": "https://www.jnilbo.com/news/articleView.html?idxno=90000095142",
+   "pubDate": "2026-12-19T09:09:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑",
+    "폭설",
+    "교통사고",
+    "선박사고"
+   ],
+   "event_score": 3,
+   "regions": [
+    "강원",
+    "제주"
+   ]
+  },
+  {
+   "title": "주말 내내 ‘꽁꽁’···내일 아침 영하 9도까지 ‘뚝’ 강원 산지엔 2...",
+   "description": "강풍과 높은 물결에도 주의해야 한다. 이날 오후부터 제주에는 순간풍속이 시속 55㎞ 안팎에 이르는 강한 바람이 불겠다. 20일에는 경상권 해안과 제주에 순간풍속 시속 70㎞ 이상의 강한 바람이 불어 강풍특보가...",
+   "link": "https://n.news.naver.com/mnews/article/032/0003489953?sid=103",
+   "originallink": "https://www.khan.co.kr/article/202612190921001",
+   "pubDate": "2026-12-19T09:21:00+09:00",
+   "matched_keywords": [
+    "강풍"
+   ],
+   "event_score": 3,
+   "regions": [
+    "강원",
+    "제주"
+   ]
+  },
+  {
+   "title": "서대문구 화재 빌라 불법 용도 변경 적발…\"건축법 위반\"",
+   "description": "지난 16일 화재로 주민 7명이 다친 빌라의 불법 용도 변경 사실이 적발됐다. 19일 서울 서대문구청은 전날... 해당 빌라는 개별 취사 시설을 둘 수 없는 '다중주택'임에도 방마다 취사 시설을 두고 있었던 점도 적발됐다....",
+   "link": "https://n.news.naver.com/mnews/article/448/0000658392?sid=102",
+   "originallink": "https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990013.html",
+   "pubDate": "2026-12-19T09:35:00+09:00",
+   "matched_keywords": [
+    "주택화재"
+   ],
+   "event_score": 3,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "안보리, 임시 유엔사무총장으로 폴라드 사무차장 승인",
+   "description": "유엔이 사무총장 선출에 실패한 것은 1961년 다그 함마르셸드 당시 사무총장이 비행기 추락 사고로 사망한 이후 처음이다. 당시에도 후임자 선출을 둘러싼 소련과 서방의 이견으로 안보리가 합의에 실패했고, 타협책으로...",
+   "link": "https://n.news.naver.com/mnews/article/469/0000972406?sid=104",
+   "originallink": "https://www.hankookilbo.com/news/article/A2026121909320002716?did=NA",
+   "pubDate": "2026-12-19T09:38:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "주말 한파에 전국 ‘꽁꽁’…강원산지 최대 15㎝ 눈 예보",
+   "description": "해안과 제주를 중심으로 강풍도 예상된다. 이날 오후부터 제주에는 순간풍속이 시속 55㎞ 안팎에 달하는 바람이 불겠다. 20일에는 경상권 해안과 제주의 순간풍속이 시속 70㎞를 넘어서면서 강풍특보가 내려질 가능성이...",
+   "link": "https://www.viva100.com/article/20261219500034",
+   "originallink": "https://www.viva100.com/article/20261219500034",
+   "pubDate": "2026-12-19T09:52:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑",
+    "선박사고"
+   ],
+   "event_score": 3,
+   "regions": [
+    "강원",
+    "제주"
+   ]
+  },
+  {
+   "title": "하루 만에 확 추워지더니… 일요일 20㎝ 이상 눈 쌓일 수 있다는 곳",
+   "description": "많은 눈이 예보된 지역에서는 산행을 자제하는 것이 좋다.해안가 강풍과 높은 물결도 예고제주도와 경상권 해안에서는 강풍에 따른 시설물 피해와 안전사고에도 대비해야 한다.19일 제주도에는 순간풍속 시속 55...",
+   "link": "https://www.wikitree.co.kr/articles/1184588",
+   "originallink": "https://www.wikitree.co.kr/articles/1184588",
+   "pubDate": "2026-12-19T09:54:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑",
+    "한랭질환",
+    "폭설",
+    "해상사고"
+   ],
+   "event_score": 3,
+   "regions": [
+    "제주"
+   ]
+  },
+  {
+   "title": "주말 더 춥다…내일 강원 산지 또 폭설",
+   "description": "내일(20일)은 곳곳에 눈과 비도 내리는데, 강원 산지에는 또다시 폭설이 쏟아진다는 예보입니다. 김재훈... 이미 폭설이 쏟아진 강원에 또다시 많은 눈이 예상되는 만큼 비닐하우스처럼 약한 구조물은 붕괴 등에 각별한...",
+   "link": "https://n.news.naver.com/mnews/article/422/0000937869?sid=103",
+   "originallink": "http://www.yonhapnewstv.co.kr/news/MYH20261219095613GBz",
+   "pubDate": "2026-12-19T09:57:00+09:00",
+   "matched_keywords": [
+    "폭설"
+   ],
+   "event_score": 3,
+   "regions": [
+    "강원",
+    "또다시"
+   ]
+  },
+  {
+   "title": "주말 내내 영하권 강추위…강원·제주 중심 많은 눈 예보",
+   "description": "강풍과 높은 물결에도 대비가 필요합니다. 이날 오후부터 제주에는 순간풍속 시속 55㎞ 안팎의 강한 바람이 불겠습니다. 내일은 경상권 해안과 제주에 순간풍속 시속 70㎞가 넘는 강한 바람이 불면서 강풍특보가 발표될...",
+   "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125891",
+   "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125891",
+   "pubDate": "2026-12-19T10:04:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑"
+   ],
+   "event_score": 3,
+   "regions": [
+    "강원",
+    "제주"
+   ]
+  },
+  {
+   "title": "[영상] \"130m 굴러떨어져 못 움직여요\"…눈보라 뚫고 8시간 만 극적 구조",
+   "description": "폭설과 강풍이 몰아친 강원 평창군 선자령에서 산행 중 추락한 등산객이 극적으로 구조됐습니다. 어제(18일) 강원소방본부 119특수대응단에 따르면 그제(17일) 오후 1시 20분쯤 선자령에서 산행하던 55살 A 씨는 \"강풍...",
+   "link": "https://n.news.naver.com/mnews/article/057/0001983353?sid=102",
+   "originallink": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237201",
+   "pubDate": "2026-12-19T10:05:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "폭설",
+    "조난"
+   ],
+   "event_score": 3,
+   "regions": [
+    "강원",
+    "평창",
+    "평창군"
+   ]
+  },
+  {
+   "title": "주말 나들이엔 두꺼운 외투…일요일 강원·경북·제주에 많은 눈",
+   "description": "강풍에도 주의해야 한다. 20일 경상권 해안과 제주도에는 순간풍속 시속 70km 이상의 강한 바람이 불면서 강풍특보가 발표될 가능성이 있다. 기상청은 비나 눈이 내린 지역을 중심으로 빙판길과 도로 살얼음이 나타날...",
+   "link": "https://www.g-enews.com/view.php?ud=20261219100044509524debea800_1",
+   "originallink": "https://www.g-enews.com/view.php?ud=20261219100044509524debea800_1",
+   "pubDate": "2026-12-19T10:08:00+09:00",
+   "matched_keywords": [
+    "강풍"
+   ],
+   "event_score": 3,
+   "regions": [
+    "강원",
+    "경북",
+    "제주"
+   ]
+  },
+  {
+   "title": "인플루엔자 주간 입원환자, 7년 만에 ‘최다’⋯어린이•어르신 예방접...",
+   "description": "이는 지난 2020년 1월 이후 최고 수준으로 질병관리청의 ‘감염병 표본감시 주간소식지’ 49주차에 따르면 인플루엔자 양성 사망 신고 건수도 최근 가파르게 증가하고 있어 각별한 주의가 요구된다. 시는 “이번...",
+   "link": "https://www.viva100.com/article/20261219500039",
+   "originallink": "https://www.viva100.com/article/20261219500039",
+   "pubDate": "2026-12-19T10:08:00+09:00",
+   "matched_keywords": [
+    "감염병"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "“두 달에 한 번만 외출” 아들 10년 가까이 학대한 친모, 2심도 실형",
+   "description": "A씨는 자신이 낸 교통사고 피해자를 무고한 혐의도 받는다. 2023년 3월 교통사고 피해자가 보험금을 받자 앙심을 품고 피해자가 스스로 다친 뒤 허위 진단서를 제출해 보험금을 타냈다고 거짓 고소했다. A씨는 1심에 이어...",
+   "link": "https://n.news.naver.com/mnews/article/018/0006427942?sid=102",
+   "originallink": "https://www.edaily.co.kr/News/Read?newsId=01856486645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "pubDate": "2026-12-19T10:18:00+09:00",
+   "matched_keywords": [
+    "교통사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "윤호중, 행안부 떠나 정치 현장으로…\"국민 안전 책무는 내려놓지 않을...",
+   "description": "또 선제적인 재난 대응을 통해 올여름 풍수해로 인한 인명피해를 지난해보다 96% 줄였으며, 올해 산불과 다중운집행사로 인한 인명피해는 한 명도 없었다고 밝혔다. 그는 \"한 사람의 생명이라도 더 지키기 위해 밤낮없이...",
+   "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751217",
+   "originallink": "https://www.polinews.co.kr/news/articleView.html?idxno=751217",
+   "pubDate": "2026-12-19T10:21:00+09:00",
+   "matched_keywords": [
+    "산불"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "폭우로 침수된 자동차 꺼내려는 주민들",
+   "description": "18일(현지 시간) 에콰도르 만타에 엘니뇨 폭우가 내린 뒤 침수된 도로에서 주민들이 물에 잠겨 멈춰 선 자동차를 밀고 있다. 2026.12.19.",
+   "link": "https://n.news.naver.com/mnews/article/003/0014393787?sid=104",
+   "originallink": "https://www.newsis.com/view/NISI20261219_0002324470",
+   "pubDate": "2026-12-19T10:38:00+09:00",
+   "matched_keywords": [
+    "도로침수"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "'서대문구 담뱃불 화재' 발생 사흘 만에… 안타까운 소식 전해졌다",
+   "description": "서울 서대문구의 한 빌라에서 난 불로 심정지 상태에 빠졌던 20대 여성 2명 가운데 1명이 숨졌다.16일 새벽 화재가 발생해 2시간 19분 만에 불이 꺼진 서울 서대문구 남가좌동 주택에서 소방대원들이 정리 작업을 하고...",
+   "link": "https://www.wikitree.co.kr/articles/1184598",
+   "originallink": "https://www.wikitree.co.kr/articles/1184598",
+   "pubDate": "2026-12-19T10:42:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 3,
+   "regions": [
+    "서울"
+   ],
+   "casualty_hints": {
+    "dead": 1
+   }
+  },
+  {
+   "title": "경북 투자유치 12조9656억 '실제 투자'로 이어진 성과 …자화전자㈜ 대...",
+   "description": "안동 주식회사 제이오푸드는 대형 산불로 제조공장이 전소된 뒤 다른 지역으로 이전하는 대신 안동 재투자를 선택했다. 경북바이오2차일반산업단지에 100억원 이상을 투입해 지난 11월 기존 공장보다 5배 큰 규모의 새...",
+   "link": "https://www.bzeronews.com/news/articleView.html?idxno=826966",
+   "originallink": "https://www.bzeronews.com/news/articleView.html?idxno=826966",
+   "pubDate": "2026-12-19T10:54:00+09:00",
+   "matched_keywords": [
+    "산불"
+   ],
+   "event_score": 3,
+   "regions": [
+    "경북",
+    "안동"
+   ]
+  },
+  {
+   "title": "유엔 사무총장 선출 실패…65년 만에 대행",
+   "description": "1961년 9월 2대 사무총장 함마르셸드가 비행기 추락 사고로 숨진 뒤에는 같은 해 11월 버마(현 미얀마) 출신 외교관 우 탄트가 대행에 임명됐다. 우 탄트는 이듬해 11월 정식 사무총장으로 선출될 때까지 1년간 대행...",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095176",
+   "originallink": "https://www.jnilbo.com/news/articleView.html?idxno=90000095176",
+   "pubDate": "2026-12-19T11:40:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "유엔, 65년 만에 사무총장 임시 대행 체제…상임이사국 이견에 후임 선...",
+   "description": "1961년 9월에는 2대 사무총장인 함마르셸드가 비행기 추락 사고로 숨진 뒤, 같은 해 11월 당시 버마 출신 외교관 우 탄트가 사무총장 대행으로 임명됐습니다. 이후 우 탄트가 이듬해 11월 정식 사무총장으로 선출되기까지...",
+   "link": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125917",
+   "originallink": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125917",
+   "pubDate": "2026-12-19T11:46:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "이 시각 주요뉴스 (26. 12. 19. 12시)",
+   "description": "평택 위험물 창고 선반 붕괴···2명 모두 숨진 채 발견 위험물 보관 선반이 무너져내린 평택 물류창고에 고립됐던 작업자 두 명이 숨진채 발견됐습니다. 경찰은 수사를 통해 정확한 사고 경위를 조사하고 있습니다. 6....",
+   "link": "https://www.ktv.go.kr/content/view?content_id=765873",
+   "originallink": "https://www.ktv.go.kr/content/view?content_id=765873",
+   "pubDate": "2026-12-19T11:50:00+09:00",
+   "matched_keywords": [
+    "붕괴사고"
+   ],
+   "event_score": 3,
+   "regions": [
+    "평택"
+   ]
+  },
+  {
+   "title": "사무총장 선출 실패한 유엔…‘65년 만’ 임시 대행 체제",
+   "description": "1945년 10월 유엔헌장 제정 이후 이듬해 2월 초대 사무총장이 선출될 때까지 4개월간 영국 외교관 출신인 글래드윈 젭이 사무총장 대행을 맡았고, 1961년 9월에는 2대 사무총장인 함마르셸드가 비행기 추락사고로 숨진 뒤...",
+   "link": "https://n.news.naver.com/mnews/article/056/0012316599?sid=104",
+   "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743253&ref=A",
+   "pubDate": "2026-12-19T11:51:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "“근육량 5kg 늘었다”… 이청아가 공들여 ‘잠을 잔’ 이유",
+   "description": "앞서 이청아는 지난해 8월 교통사고로 고관절을 다친 데 이어 지난 8월에도 차기작 촬영을 위해 이동하던 중 교통사고를 당해 허리 부상이 악화했다. 이후 출연 예정이던 드라마 ‘고분고분한 킬러’에서 하차하고...",
+   "link": "https://n.news.naver.com/mnews/article/346/0000120624?sid=103",
+   "originallink": "https://health.chosun.com/site/data/html_dir/2026/12/18/2026121801652.html",
+   "pubDate": "2026-12-19T12:01:00+09:00",
+   "matched_keywords": [
+    "교통사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "유엔 사무총장 선출 못 했다…65년 만에 임시 대행 체제",
+   "description": "1961년 9월에는 2대 사무총장인 함마르셸드가 비행기 추락사고로 숨진 뒤 같은 해 11월 당시 버마 출신 외교관 우 탄트가 사무총장 대행으로 임명됐고 이듬해 11월 정식 사무총장으로 선출되기까지 1년간 대행 체제를...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002739235?sid=104",
+   "originallink": "https://biz.heraldcorp.com/article/10974673?ref=naver",
+   "pubDate": "2026-12-19T12:05:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "주말 대구·경북도 눈 소식…강원권 30㎝ 이상 폭설",
+   "description": "20일인 일요일부터 강원권과 경상권, 제주도 등에 최대 30㎝이상의 눈이 쌓이겠다. 특히 평소 눈이 자주 내리지 않던 대구나 경북내륙, 경남서부내륙 등에도 상당한 눈이 쌓일 것으로 예상된다. 지난 16일 강원도 평창군...",
+   "link": "https://n.news.naver.com/mnews/article/018/0006427981?sid=103",
+   "originallink": "https://www.edaily.co.kr/News/Read?newsId=02010646645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "pubDate": "2026-12-19T12:08:00+09:00",
+   "matched_keywords": [
+    "폭설"
+   ],
+   "event_score": 3,
+   "regions": [
+    "강원",
+    "경남",
+    "경북",
+    "대구",
+    "제주",
+    "평창",
+    "평창군"
+   ]
+  },
+  {
+   "title": "유엔, 65년 만에 사무총장 ‘임시 대행 체제’… 상임이사국 갈등에 선...",
+   "description": "1945년 10월 유엔헌장 제정 직후 초대 사무총장 선출 전까지 4개월간 영국 외교관 글래드윈 젭이 대행을 맡았고, 1961년 9월 함마르셸드 2대 총장이 비행기 추락사고로 별세한 뒤에는 같은 해 11월부터 버마 출신 외교관 우...",
+   "link": "https://n.news.naver.com/mnews/article/029/0003065269?sid=104",
+   "originallink": "https://www.dt.co.kr/article/12101407?ref=naver",
+   "pubDate": "2026-12-19T12:14:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "뉴포트비치, 크리스마스 주간 8피트 넘는 만조에 모래주머니 배부·주차...",
+   "description": "침수된 도로로 차를 몰면 물결이 인근 집으로 물을 밀어 넣어 피해를 키울 수 있다. 자세한 수위와 대비 안내는 NewportBeachCA.gov/ElNino와 시 안내 전화 949-644-3620에서 확인할 수 있다.",
+   "link": "https://www.radiokorea.com/news/article.php?uid=513151",
+   "originallink": "https://www.radiokorea.com/news/article.php?uid=513151",
+   "pubDate": "2026-12-19T12:16:00+09:00",
+   "matched_keywords": [
+    "도로침수"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "대구시, LPG용기 재검사비 지원···안전관리 사각지대 해소",
+   "description": "특히 장기간 검사를 받지 않았거나 사용 연한이 오래된 용기는 부식과 손상 등으로 가스 누출 위험이 있어 철저한 관리가 요구된다. 하지만 도시가스 보급 확대에 따른 LPG사용 감소와 경영 여건 악화로 판매사업자들의...",
+   "link": "https://www.gasnews.com/news/articleView.html?idxno=128281",
+   "originallink": "https://www.gasnews.com/news/articleView.html?idxno=128281",
+   "pubDate": "2026-12-19T12:16:00+09:00",
+   "matched_keywords": [
+    "가스누출"
+   ],
+   "event_score": 3,
+   "regions": [
+    "대구",
+    "대구시"
+   ]
+  },
+  {
+   "title": "미 홍역 확진자 9,210명·사망 22명으로 급증…가주는 60명, 연말 여행 전...",
+   "description": "가주 최근 감염은 10월 초가 마지막이라, 이번 급증은 주로 다른 주 집단 감염에서 나왔다. 홍역·볼거리·풍진 혼합 백신(MMR)은 두 번 맞으면 97% 예방 효과가 있지만, 면역이 생기기까지 2~3주가 걸린다. 연말 여행을...",
+   "link": "https://www.radiokorea.com/news/article.php?uid=513152",
+   "originallink": "https://www.radiokorea.com/news/article.php?uid=513152",
+   "pubDate": "2026-12-19T12:16:00+09:00",
+   "matched_keywords": [
+    "집단감염"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "유엔 사무총장 선출 실패...65년 만에 임시 대행 체제",
+   "description": "1961년 9월에는 2대 사무총장인 함마르셸드가 비행기 추락사고로 숨진 뒤 같은 해 11월 당시 버마 출신 외교관 우 탄트가 사무총장 대행으로 임명됐고 이듬해 11월 정식 사무총장으로 선출되기까지 1년간 대행 체제를...",
+   "link": "https://n.news.naver.com/mnews/article/052/0002449105?sid=104",
+   "originallink": "https://www.ytn.co.kr/_ln/0104_202612191217594566",
+   "pubDate": "2026-12-19T12:17:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "대한적십자사 서울지사, 도심 재난 대비 '서울형 구호세트' 200개 제작",
+   "description": "재난 이후 민간 숙박시설 등에서 단기간 생활하는 이재민에게 필요한 물품을 제공하는 데 초점을 맞췄다.... 갑작스러운 재난으로 심리적 어려움을 겪는 이재민이 전문적인 도움을 받을 수 있도록 재난심리회복지원센터...",
+   "link": "https://www.ngonews.kr/news/articleView.html?idxno=246549",
+   "originallink": "https://www.ngonews.kr/news/articleView.html?idxno=246549",
+   "pubDate": "2026-12-19T12:20:00+09:00",
+   "matched_keywords": [
+    "이재민"
+   ],
+   "event_score": 3,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "美 펜실베이니아 홍역 확진 2000명 육박…백신 미접종자 2명 추가 사망",
+   "description": "홍역은 감염자가 기침이나 재채기를 하거나 호흡하는 과정에서 배출되는 바이러스를 통해 전파되는 전염성이 매우 높은 감염병이다. 감염자가 자리를 떠난 뒤에도 공기 중이나 주변 표면에서 최대 2시간 동안...",
+   "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632691",
+   "originallink": "https://www.mdtoday.co.kr/news/articleView.html?idxno=632691",
+   "pubDate": "2026-12-19T12:38:00+09:00",
+   "matched_keywords": [
+    "감염병"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "고령층 노리는 겨울 한랭질환, 해법은 '스마트 온열'",
+   "description": "한랭질환자 364명 중 65세 이상 고령층은 209명으로 57.4%를 차지해 절반을 훌쩍 넘겼다. 추정 사망자 14명... 본격적인 겨울 한파에 최근 효도 가전 시장에서는 단순 안마 기능을 넘어 '온열 케어'를 전면에 내세운 헬스케어...",
+   "link": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81325",
+   "originallink": "https://www.mkhealth.co.kr/news/articleView.html?idxno=81325",
+   "pubDate": "2026-12-19T12:48:00+09:00",
+   "matched_keywords": [
+    "온열질환자",
+    "한랭질환"
+   ],
+   "event_score": 3,
+   "regions": [
+    "고령"
+   ]
+  },
+  {
+   "title": "장교를 위한 내란 가이드: 일단 따르고, 실패하면 몰랐다고 하라",
+   "description": "지휘 차량에 박스째로 봉인하여 보관하도록 한 후 중앙선거관리위원회 선거연수원으로 출동할 것을... 윤석열은 “체제 전복을 노리는 반국가 세력의 준동으로부터 국민의 자유와 안전”을 지키기 위한 조치라고...",
+   "link": "https://slownews.kr/170658",
+   "originallink": "https://slownews.kr/170658",
+   "pubDate": "2026-12-19T13:40:00+09:00",
+   "matched_keywords": [
+    "차량전복"
+   ],
+   "event_score": 3,
+   "regions": [
+    "수원"
+   ]
+  },
+  {
+   "title": "강남구, 17일 강남구청과 강남역에 '기후위기시계' 2대 설치",
+   "description": "한편, 탄소중립이란 대기 중에 배출·방출 또는 누출되는 온실가스 양에서 온실가스 흡수량을 상쇄하여 순배출량이 0이 되는 상태를 의미하며, 넷제로(Net‑Zero)라고도 한다. 지구 평균기온 상승을 산업화 이전 대비 1.5...",
+   "link": "https://www.cnbizm.com/news/articleView.html?idxno=325390",
+   "originallink": "https://www.cnbizm.com/news/articleView.html?idxno=325390",
+   "pubDate": "2026-12-19T13:42:00+09:00",
+   "matched_keywords": [
+    "가스누출"
+   ],
+   "event_score": 3,
+   "regions": [
+    "강남구"
+   ]
+  },
+  {
+   "title": "올해도 더워 죽는 줄 알았는데...내년엔 177년 관측 역사상 가장 더운 해...",
+   "description": "이미 피해가 나타나고 있다\"고 경고했다.세계 곳곳에서는 이미 극단적인 기상 현상으로 인한 피해가 잇따르고 있다.이달 초 미국 캘리포니아주에서는 겨울철 폭우로 하천이 범람하면서 주민들이 고립되는 사고가...",
+   "link": "https://www.insight.co.kr/news/586780",
+   "originallink": "https://www.insight.co.kr/news/586780",
+   "pubDate": "2026-12-19T13:46:00+09:00",
+   "matched_keywords": [
+    "하천범람",
+    "가뭄",
+    "산불"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "\"울릉도 주민도 대한민국 국민입니다\"…송영길, 6년째 이어진 울릉도 사...",
+   "description": "당시 울릉도는 사동항 방파제 약 200m가 전도되고 항에 정박 중이던 여객선 돌핀호와 예인선 아세아5호가 침수되는 등 항만시설 피해가 컸다. 서면 남양항 방파제 약 100m가 유실됐으며, 주택 25채가 파손되고 어선과 보트...",
+   "link": "https://n.news.naver.com/mnews/article/629/0000563417?sid=102",
+   "originallink": "https://news.tf.co.kr/read/national/2403198.htm",
+   "pubDate": "2026-12-19T14:18:00+09:00",
+   "matched_keywords": [
+    "주택침수",
+    "도로침수",
+    "태풍",
+    "강풍"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "울릉도 뱃길 마비 장기화…대체 여객선도 사흘째 결항",
+   "description": "앞서 대형 여객선 뉴씨다오펄호는 지난 14일 포항 영일만항에 정박하던 중 너울과 강풍으로 부두에 충돌해 선체 일부가 파손됐다. 현재 수리 중이며 오는 31일 운항 재개를 목표로 하고 있다. 또 다른 대형 여객선인...",
+   "link": "https://www.kbmaeil.com/article/20261219500163",
+   "originallink": "https://www.kbmaeil.com/article/20261219500163",
+   "pubDate": "2026-12-19T14:54:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑"
+   ],
+   "event_score": 3,
+   "regions": [
+    "포항"
+   ]
+  },
+  {
+   "title": "\"하시나 귀국 임박\" 방글라데시 유혈 충돌…전국서 1만1000명 체포",
+   "description": "국제위기그룹은 지난달 중순 이후 20곳이 넘는 지역에서 폭발과 방화, 거리 충돌이 이어져 최소 20명이 목숨을 잃었다고 분석했다. 경찰 집계로도 11월 한 달 동안 폭탄 공격 179건과 차량 방화 125건이 일어났으며, 정부는...",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=853245",
+   "originallink": "https://www.jemin.com/news/articleView.html?idxno=853245",
+   "pubDate": "2026-12-19T15:04:00+09:00",
+   "matched_keywords": [
+    "방화",
+    "가스폭발"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "유엔 차기 사무총장 선출 난항…65년 만에 임시 수장 체제 눈앞(종합)",
+   "description": "당시 다그 함마르셸드 사무총장이 콩고 내전 휴전을 중재하러 가던 중 비행기 추락 사고로 사망해 미얀마 출신 우 탄트가 사무총장 직무대행에 올랐다. 그는 이듬해 11월 정식 사무총장에 임명됐다. 파이낸셜타임스(FT)에...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354357?sid=104",
+   "originallink": "https://www.news1.kr/world/usa-canada/6392418",
+   "pubDate": "2026-12-19T15:25:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "모든 것을 볼 수 있다는 착각-<유 캔 씨 에브리씽>을 본 사람들을 위한...",
+   "description": "시즌 2에서는 항공 사고의 원인이 된 조종실 소통 문제를 다루다가, 끝내 필더 자신이 여객기 조종석에... [7] 그의 붕괴 조짐은 예민한 관객이 아니면 무심코 흘려보낼 수도 있는 다음 세 장면에서 드러난다. 첫째는...",
+   "link": "https://www.ilemonde.com/news/articleView.html?idxno=31227",
+   "originallink": "https://www.ilemonde.com/news/articleView.html?idxno=31227",
+   "pubDate": "2026-12-19T15:44:00+09:00",
+   "matched_keywords": [
+    "붕괴사고",
+    "항공사고",
+    "여객기사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "유엔, 차기 사무총장 선출 실패...65년 만에 임시 대행 체제",
+   "description": "유엔이 사무총장 대행 체제로 운영되는 것은 다그 함마르셸드 전 사무총장이 비행기 추락사고로 숨진 1961년 이후 65년 만이다. 임시 사무총장 후보로는 가이아나 출신 캐서린 폴라드(66) 유엔 사무차장이 유력하게...",
+   "link": "https://www.m-economynews.com/news/article.html?no=74611",
+   "originallink": "https://www.m-economynews.com/news/article.html?no=74611",
+   "pubDate": "2026-12-19T16:12:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "'원전 폭발 40분 전 탈출' HL 안양, 합병으로 사라지는 아시아나항공에...",
+   "description": "2011년 동일본 대지진 때 후쿠시마 공항까지 전세기 투입…안양 한라 선수단 무사 귀환 도운 아시아나.... 구단은 동일본 대지진 당시 위험한 상황에서 선수단의 귀국을 도왔던 인연을 다시 떠올렸다. HL 안양은 19일...",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304867",
+   "originallink": "https://www.topstarnews.net/news/articleView.html?idxno=16304867",
+   "pubDate": "2026-12-19T16:16:00+09:00",
+   "matched_keywords": [
+    "지진",
+    "도로침수"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "뱃길 끊긴 울릉 주민…정기 여객선 수리에 기상악화로 대체선마저 발 묶...",
+   "description": "앞서 포항~울릉 정기 여객선 뉴씨다오펄호는 지난 14일 너울과 강풍으로 부두와 충돌해 선체 일부가 파손돼 수리 중이다. 또 다른 여객선 엘도라도 익스프레스호는 지난 9일부터 정기 선박점검으로 내년 2월 4일까지...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354424?sid=102",
+   "originallink": "https://www.news1.kr/local/daegu-gyeongbuk/6392440",
+   "pubDate": "2026-12-19T16:22:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑"
+   ],
+   "event_score": 3,
+   "regions": [
+    "포항"
+   ]
+  },
+  {
+   "title": "후쿠시마 원전 폭발 40분 전 극적 이륙···“정말 감사했습니다” HL ...",
+   "description": "HL 안양은 19일 구단 인스타그램에 아시아나항공 여객기 이미지와 함께 “2011년 일본 동북부 대지진 당시... 대지진이 덮쳤다. 센다이 공항은 쓰나미로 침수됐고, 아키타 출발 항공편을 급히 수배했으나 고속도로가...",
+   "link": "https://n.news.naver.com/mnews/article/032/0003489987?sid=105",
+   "originallink": "https://www.khan.co.kr/article/202612191628001",
+   "pubDate": "2026-12-19T16:28:00+09:00",
+   "matched_keywords": [
+    "지진",
+    "도로침수"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "홍성서 도시가스 배관 손상…미래엔서해에너지 긴급 복구 나서",
+   "description": "충남 홍성군에서 하천 보수공사 중 도시가스 배관이 손상돼 가스가 누출됐다. 미래엔서해에너지는 비상 대응체계를 가동하고 긴급 복구에 나섰다. 19일 미래엔서해에너지에 따르면 이날 오전 9시께 홍성군 홍성읍...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261219025295673",
+   "originallink": "https://www.ekn.kr/web/view.php?key=20261219025295673",
+   "pubDate": "2026-12-19T16:52:00+09:00",
+   "matched_keywords": [
+    "가스누출",
+    "긴급재난문자"
+   ],
+   "event_score": 3,
+   "regions": [
+    "충남",
+    "홍성",
+    "홍성군"
+   ]
+  },
+  {
+   "title": "원전 폭발 40분 전 이륙…HL 안양, 아시아나에 마지막 감사 인사",
+   "description": "대지진 당시 일본에 고립됐던 선수단의 귀국을 도운 일을 잊지 않고 다시 한번 고마움을 표했다. HL 안양은 19일 구단 공식 사회관계망서비스(SNS)에 아시아나항공 여객기 이미지를 올리고 “2011년 일본 동북부 대지진...",
+   "link": "https://n.news.naver.com/mnews/article/658/0000164358?sid=102",
+   "originallink": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261219.99099006360",
+   "pubDate": "2026-12-19T16:58:00+09:00",
+   "matched_keywords": [
+    "지진",
+    "도로침수"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "경북도, 올해 투자유치 12조9,656억 원 달성… 잇단 착공·준공으로 실제...",
+   "description": "제이오푸드는 지난해 3월 대형 산불로 제조공장이 전소된 이후 다른 지역으로 이전하는 대신 안동 재투자를 결정했다. 경북바이오2차일반산업단지에 100억 원 이상을 투자해 올해 11월 기존 공장보다 5배 큰 규모의 새...",
+   "link": "https://www.polinews.co.kr/news/articleView.html?idxno=751220",
+   "originallink": "https://www.polinews.co.kr/news/articleView.html?idxno=751220",
+   "pubDate": "2026-12-19T17:14:00+09:00",
+   "matched_keywords": [
+    "산불"
+   ],
+   "event_score": 3,
+   "regions": [
+    "경북",
+    "안동"
+   ]
+  },
+  {
+   "title": "내일 강원 산지 최대 30㎝ 이상 폭설···충청·남부 곳곳 눈·비",
+   "description": "바람은 경상권 해안을 중심으로 차차 바람이 순간풍속 시속 70㎞ 이상으로 매우 강하게 불면서 강풍 특보를 발표할 가능성이 있겠다. 기온은 21일까지 아침 기온은 평년(아침 최저 영하 9도~2도, 낮 최고 2~10도)과...",
+   "link": "https://n.news.naver.com/mnews/article/032/0003489993?sid=103",
+   "originallink": "https://www.khan.co.kr/article/202612191721001",
+   "pubDate": "2026-12-19T17:21:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑",
+    "폭설"
+   ],
+   "event_score": 3,
+   "regions": [
+    "강원"
+   ]
+  },
+  {
+   "title": "\"울릉도 대체 여객선 마저 멈춰\"...주민 이동권 비상",
+   "description": "이번 사태는 14일 포항 영일만항에 정박 중이던 울릉크루즈 소속 대형 카페리선 뉴씨다오펄호가 너울과 강풍으로 부두에 충돌하면서 발생했다.승선 정원 1170명의 뉴씨다오펄호는 선체 일부가 파손돼 수리에 들어갔으며...",
+   "link": "https://www.kbsm.net/news/view.php?idx=546614",
+   "originallink": "https://www.kbsm.net/news/view.php?idx=546614",
+   "pubDate": "2026-12-19T18:38:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑"
+   ],
+   "event_score": 3,
+   "regions": [
+    "포항"
+   ]
+  },
+  {
+   "title": "사망자 6700명 넘은 민주콩고 에볼라…IMF, 7억5500만달러 긴급 지원",
+   "description": "알자지라방송에 따르면 국경없는의사회(MSF)는 동부 베니의 에볼라 치료센터가 지난 16일 두 차례 방화 공격을 받았다고 밝혔다. 세 번째로 민주콩고를 찾은 테드로스 사무총장은 앞서 유엔 안전보장이사회에 최소...",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=853300",
+   "originallink": "https://www.jemin.com/news/articleView.html?idxno=853300",
+   "pubDate": "2026-12-19T19:04:00+09:00",
+   "matched_keywords": [
+    "방화",
+    "감염병"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "오피스텔 1층 상가서 \"불이야\"...50여명 대피 소동",
+   "description": "서울 구로구의 한 오피스텔 상가에서 화재가 발생해 사람들이 대피하는 소동이 빚어졌다. 19일 오후 5시 48분께 서울 구로구 신도림동 한 오피스텔 건물 1층 상가에서 불이 났다. 이 사고로 50여명이 스스로 대피했다....",
+   "link": "https://n.news.naver.com/mnews/article/215/0001276818?sid=102",
+   "originallink": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190052&t=NN",
+   "pubDate": "2026-12-19T19:28:00+09:00",
+   "matched_keywords": [
+    "상가화재"
+   ],
+   "event_score": 3,
+   "regions": [
+    "구로구",
+    "서울"
+   ],
+   "casualty_hints": {
+    "evacuated": 50
+   }
+  },
+  {
+   "title": "日 아키하바라 신사, 쇼핑 영수증 모아 불태웠다…뽑기 경품은 값 오른...",
+   "description": "현재 본전은 1923년 지진으로 이전 목조 건물이 무너진 뒤 1934년 철근콘크리트로 지었으며, 2003년 유형문화재로 등록됐다. 제신은 오나무치(다이코쿠), 스쿠나히코나(에비스), 다이라노 마사카도 세 신이다. 신사 입구...",
+   "link": "https://www.wikitree.co.kr/articles/1184668",
+   "originallink": "https://www.wikitree.co.kr/articles/1184668",
+   "pubDate": "2026-12-19T19:36:00+09:00",
+   "matched_keywords": [
+    "지진"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "투숙객 퇴실한 뒤 무슨 일…모텔·아파트 잇단 화재",
+   "description": "또, 경기 시흥시 주상복합 아파트에서도 불이 나면서 230여 명이 대피했습니다. 화재가 잇따랐던 주말 사건 사고 소식, 조승현 기자가 보도합니다. [기자] 창문 밖으로 연기가 뿜어져 나옵니다. 건물 앞 도로도 점점...",
+   "link": "https://n.news.naver.com/mnews/article/437/0000526419?sid=102",
+   "originallink": "https://news.jtbc.co.kr/article/NB12333831?influxDiv=NAVER",
+   "pubDate": "2026-12-19T19:47:00+09:00",
+   "matched_keywords": [
+    "아파트화재"
+   ],
+   "event_score": 3,
+   "regions": [
+    "경기",
+    "시흥",
+    "시흥시"
+   ],
+   "casualty_hints": {
+    "evacuated": 230
+   }
+  },
+  {
+   "title": "유엔, 차기 총장 못 뽑았다…65년 만에 대행 체제",
+   "description": "캐서린 폴라드 유엔 사무차장이 임시로 직무를 맡게 될 걸로 보입니다. 유엔 대행 체제는 초대 사무총장이 오기 전 1945년과 현직 사무총장이 추락 사고로 숨진 1961년, 두 번뿐입니다. [화면출처 유튜브 'unitednations']",
+   "link": "https://n.news.naver.com/mnews/article/437/0000526423?sid=104",
+   "originallink": "https://news.jtbc.co.kr/article/NB12333838?influxDiv=NAVER",
+   "pubDate": "2026-12-19T19:58:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "검은여서 홀로 물질하던 80대 해녀 구조",
+   "description": "서귀포 검은여 해상에서 물질에 나섰다가 돌아오지 않은 80대 해녀가 무사히 구조됐다. 19일... 서귀포해경 관계자는 \"겨울철 낮은 수온으로 인해 장시간 물질 작업 시 저체온증이나 탈진 등 안전사고 위험이 높다\"며...",
+   "link": "https://www.jejumaeil.net/news/articleView.html?idxno=407923",
+   "originallink": "https://www.jejumaeil.net/news/articleView.html?idxno=407923",
+   "pubDate": "2026-12-19T20:12:00+09:00",
+   "matched_keywords": [
+    "해상사고"
+   ],
+   "event_score": 3,
+   "regions": [
+    "서귀포"
+   ]
+  },
+  {
+   "title": "호르무즈해협서 유조선 2척, 기뢰 충돌해 화재 목발…IRGC",
+   "description": "폭발, 화재가 발생했다고 이란 이슬람혁명수비대(IRGC)가 밝혔다. IRGC 해군은 공식 세파 뉴스를 통해 발표한 성명에서 선박 중 1척은 오만의 알가남 섬 북쪽에서, 다른 1척은 호르무즈 해협 동쪽 해역에서 폭발했다고...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014394204?sid=104",
+   "originallink": "https://www.newsis.com/view/NISX20261219_0003916080",
+   "pubDate": "2026-12-19T20:44:00+09:00",
+   "matched_keywords": [
+    "선박화재"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "대구보건대, 노인복지관 5곳과 평생직업교육 협력 강화",
+   "description": "모두 130명의 어르신이 참여했으며, 교육 만족도는 기관별 5점 만점에 4.7~4.9점으로 나타났다.간담회에서는 푸드테라피를 활용한 스트레스 예방교육과 스포츠테이핑 건강증진교육, 심폐소생술·자동심장충격기 사용법을...",
+   "link": "https://www.kbsm.net/news/view.php?idx=546626",
+   "originallink": "https://www.kbsm.net/news/view.php?idx=546626",
+   "pubDate": "2026-12-19T20:58:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 3,
+   "regions": [
+    "대구"
+   ]
+  },
+  {
+   "title": "정목 스님 '작은사랑' 30년…나눔 지평 넓힌다",
+   "description": "활동 영역도 국내외 재난 피해 이재민과 이주노동자부터 시각장애인 마라톤 모임 'VMK', 독립운동가 활동을 기록하는 사진가 등으로 넓어졌다. 정목 스님은 작은사랑이 30년간 이어질 수 있도록 힘을 모아준 후원자와...",
+   "link": "https://www.hyunbulnews.com/news/articleView.html?idxno=507021",
+   "originallink": "https://www.hyunbulnews.com/news/articleView.html?idxno=507021",
+   "pubDate": "2026-12-19T21:04:00+09:00",
+   "matched_keywords": [
+    "이재민"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "“작은 건물도 묵직하게”…붕괴 장면을 고속 촬영하는 이유",
+   "description": "붕괴 장면에서는 건물뿐 아니라 떨어지는 파편의 속도도 화면의 규모감을 좌우한다. 프레임 수를 높여 잔해가 떨어지는 시간을 늘리면 움직임이 더 천천히 읽히고, 장면에 무게감이 더해질 수 있다. 실제 건물의 무게가...",
+   "link": "https://www.vegannews.co.kr/news/article.html?no=425747",
+   "originallink": "https://www.vegannews.co.kr/news/article.html?no=425747",
+   "pubDate": "2026-12-19T21:08:00+09:00",
+   "matched_keywords": [
+    "건물붕괴"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "11차례 투표했지만 선출 실패...유엔, 65년 만에 사무총장 대행 체제",
+   "description": "유엔이 사무총장 임시 대행 체제로 운영되는 것은 2대 사무총장인 다그 함마르셸드가 1961년 비행기 추락사고로 숨진 이후 65년 만이다. AP는 익명의 관계자 2명을 인용해 중남미 가이아나 출신 캐서린 폴라드(66) 유엔...",
+   "link": "https://n.news.naver.com/mnews/article/009/0005780144?sid=104",
+   "originallink": "https://www.mk.co.kr/article/12238448",
+   "pubDate": "2026-12-19T21:09:00+09:00",
+   "matched_keywords": [
+    "추락사고"
+   ],
+   "event_score": 3,
+   "regions": []
+  },
+  {
+   "title": "창원시, 현장 목소리로 시정 혁신…기업·보육·행정 변화 가속",
+   "description": "공장 진출입로 반사경과 과속방지턱 설치, 도로 파손 정비 등은 관계부서와 연계해 신속하게 처리했다.... 노후 교량 재가설과 상습정체 교차로 개선, 집중호우에 대비한 공장 침수 예방사업 등 산업현장 기반시설...",
+   "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91864",
+   "originallink": "https://www.industrynews.co.kr/news/articleView.html?idxno=91864",
+   "pubDate": "2026-12-19T23:30:00+09:00",
+   "matched_keywords": [
+    "도로침수"
+   ],
+   "event_score": 3,
+   "regions": [
+    "창원",
+    "창원시"
+   ]
+  },
+  {
+   "title": "[패트롤] 해남군-완도군-진도군",
+   "description": "농업인 농기계 활용 능력 향상·안전사고 예방 교육 성과 인정 완도=에너지경제신문 백준기자 완도군이... 약산~금일 연륙교가 건설되면 기상 여건에 따라 해상교통 이용이 제한됐던 도서지역 주민들의 이동 불편이 크게...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261219024405408",
+   "originallink": "https://www.ekn.kr/web/view.php?key=20261219024405408",
+   "pubDate": "2026-12-19T00:10:00+09:00",
+   "matched_keywords": [
+    "해상사고",
+    "낙상사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "완도",
+    "완도군",
+    "진도",
+    "진도군",
+    "해남",
+    "해남군"
+   ]
+  },
+  {
+   "title": "대책 없는 지역균형 청구서에… 한전 노조 “정부 지갑이냐”",
+   "description": "내부가 폭발한 것이다. ◇지방 전기요금 인하로 매출 2조8000억 감소 기후에너지환경부와 한전은 지난 8월... 더구나 중동 전쟁 여파로 이달 발전용 천연가스 요금이 올 1월보다 57% 비싸졌다. 가스 발전 비용이 뛰면서...",
+   "link": "https://n.news.naver.com/mnews/article/023/0004016297?sid=101",
+   "originallink": "https://www.chosun.com/economy/economy_general/2026/12/19/QPEI6NCPFFFQTC3Q45AYUN3U3Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "pubDate": "2026-12-19T00:36:00+09:00",
+   "matched_keywords": [
+    "가스폭발"
+   ],
+   "event_score": 2,
+   "regions": []
+  },
+  {
+   "title": "[금주의 화성시] 화성시 4개 구 보건소, 정부24 잠복결핵 검진 서류 발급...",
+   "description": "▶ 화성시 4개 구 보건소, 정부24 잠복결핵 검진 서류 발급 조건 안내 정부24 감염병 신고내역 조회 절차... 본인의 감염병 신고 기록은 25종을 대상으로 볼 수 있다. 병점구보건소장은 의료기관을 거치지 않고 확인하게...",
+   "link": "https://www.joongboo.com/news/articleView.html?idxno=363745682",
+   "originallink": "https://www.joongboo.com/news/articleView.html?idxno=363745682",
+   "pubDate": "2026-12-19T01:46:00+09:00",
+   "matched_keywords": [
+    "감염병"
+   ],
+   "event_score": 2,
+   "regions": [
+    "화성",
+    "화성시"
+   ]
+  },
+  {
+   "title": "심정지 환자 살린 운전학원 강사...소중한 생명 구해",
+   "description": "심정지 상태로 쓰러진 운전면허학원 수강생을 심폐소생술로 살린 영상이 뒤늦게 공개돼 훈훈한 감동이 일고 있습니다. 생명을 잃을 뻔한 긴박했던 순간에 학원 강사와 구급대원의 빠른 대처가 소중한 생명을 구했습니다....",
+   "link": "https://n.news.naver.com/mnews/article/052/0002448990?sid=102",
+   "originallink": "https://www.ytn.co.kr/_ln/0115_202612190228036014",
+   "pubDate": "2026-12-19T02:28:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 2,
+   "regions": []
+  },
+  {
+   "title": "KCC, 포항 지진 피해지역 주거환경 개선…고기능성 도료로 폭염 대응까...",
+   "description": "협력해 지진 피해 지역의 주거환경 개선과 공공시설 정비에 나선다. 고기능성 도료를 활용해 여름철 폭염에 대응하는 등 지역사회 생활환경 개선 사업도 추진한다. KCC는 지난 17일 포항시청에서 포항시와 '지진피해...",
+   "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065550043731804",
+   "originallink": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065550043731804",
+   "pubDate": "2026-12-19T03:10:00+09:00",
+   "matched_keywords": [
+    "지진"
+   ],
+   "event_score": 2,
+   "regions": [
+    "포항"
+   ]
+  },
+  {
+   "title": "영탁앤블루스 안동지킴이, 길안면에 따뜻한 겨울나기 후원물품 전달",
+   "description": "안동 출신으로 큰 사랑을 받고 있는 가수 영탁의 팬클럽 ‘영탁앤블루스 안동지킴이’는 이날 산불피해... 특히 산불피해로 어려움을 겪은 주민들에게도 따뜻한 위로와 희망을 전하는 의미를 더했다. 영탁앤블루스...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002739127?sid=103",
+   "originallink": "https://biz.heraldcorp.com/article/10974495?ref=naver",
+   "pubDate": "2026-12-19T03:29:00+09:00",
+   "matched_keywords": [
+    "산불"
+   ],
+   "event_score": 2,
+   "regions": [
+    "안동"
+   ]
+  },
+  {
+   "title": "부산시, 서부산스마트밸리 통합관제센터 구축",
+   "description": "사진=부산시 부산 최초의 산업단지인 서부산스마트밸리(옛 신평·장림산단)에 인공지능(AI)을 활용해 화재와 침수 등 위험 징후를 실시간으로 감지하고 대응할 수 있는 통합 안전관리 체계가 마련됐다. 부산시는...",
+   "link": "http://www.bizwnews.com/news/articleView.html?idxno=155837",
+   "originallink": "http://www.bizwnews.com/news/articleView.html?idxno=155837",
+   "pubDate": "2026-12-19T04:54:00+09:00",
+   "matched_keywords": [
+    "산업단지화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "부산",
+    "부산시"
+   ]
+  },
+  {
+   "title": "루돌프 운전하는 산타 기사님…제주 설경 누비는 버스 정체",
+   "description": "“눈길 운전, 주차 걱정 없이...교통편 관리 만전” 강민철 제주도 교통항공국장은 “폭설이나 도로 결빙으로 교통이 통제되면 운행이 제한될 수 있어 방문 전 제주버스정보시스템과 제주경찰청의 도로 통제...",
+   "link": "https://n.news.naver.com/mnews/article/025/0003573705?sid=102",
+   "originallink": "https://www.joongang.co.kr/article/25488997",
+   "pubDate": "2026-12-19T06:00:00+09:00",
+   "matched_keywords": [
+    "폭설"
+   ],
+   "event_score": 2,
+   "regions": [
+    "제주"
+   ]
+  },
+  {
+   "title": "용인 양돈농장서 화재…돈사 6개동 불타",
+   "description": "1단계(차량 31~50대 동원)를 발령하고 장비 39대와 인력 81명을 투입해 오전 4시 38분께 불을 모두 껐다. 이 불로 인명 피해는 없었으나 농장 내 돈사 10개 동 중 6개 동이 탔다. 경찰과 소방 당국은 자세한 화재 원인과...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016508582?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219012600061?input=1195m",
+   "pubDate": "2026-12-19T06:43:00+09:00",
+   "matched_keywords": [
+    "차량화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "용인"
+   ]
+  },
+  {
+   "title": "등하굣길 안전 지킴이 된 서울 어린이 525명…‘안전히어로즈’ 됐다",
+   "description": "이번 성과보고회는 지난 1년간 어린이들이 직접 발굴한 생활 속 위험요소와 사고 예방 활동을 공유, 참여... 어린이들의 작은 관심과 신고가 실제 생활환경 개선과 사고 예방으로 이어질 수 있다는 점에서 의미가 크다고...",
+   "link": "https://n.news.naver.com/mnews/article/016/0002739144?sid=102",
+   "originallink": "https://biz.heraldcorp.com/article/10973193?ref=naver",
+   "pubDate": "2026-12-19T06:44:00+09:00",
+   "matched_keywords": [
+    "공사장사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "정창희 대덕구의원, 대덕구 화재 예방 및 대형 재난 대응체계 개선 촉구",
+   "description": "정창희 의원은 실효성 있는 재난안전 시스템 구축을 위해 ▲ 공장 및 산업시설 화재 취약성 점검 강화 ▲ 관계기관 통합 재난안전 대응체계 구축 ▲ 주민 대피 및 재난정보 전달체계 개선 ▲ 화재 이후 환경오염 대응 및...",
+   "link": "https://www.newstnt.com/news/articleView.html?idxno=735002",
+   "originallink": "https://www.newstnt.com/news/articleView.html?idxno=735002",
+   "pubDate": "2026-12-19T07:00:00+09:00",
+   "matched_keywords": [
+    "공장화재",
+    "산업단지화재",
+    "대형화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "대덕구"
+   ]
+  },
+  {
+   "title": "'트럼프 사저' 마러라고서 한미정상회담...핵심 의제는? [한미정상회담...",
+   "description": "마지막으로 550억 달러짜리 알레스카 가스관 발전소죠. 트럼프 대통령이 지난 11월 중간선거 전에 알레스카의... 개인정보 누출로 인해서 공정위에서 6000억 원 정도 과징금이 부과돼 있는데 이게 또 미국 워싱턴의 정가에서...",
+   "link": "https://n.news.naver.com/mnews/article/052/0002449022?sid=100",
+   "originallink": "https://www.ytn.co.kr/_ln/0101_202612190718396246",
+   "pubDate": "2026-12-19T07:18:00+09:00",
+   "matched_keywords": [
+    "가스누출",
+    "선박사고",
+    "해상사고"
+   ],
+   "event_score": 2,
+   "regions": []
+  },
+  {
+   "title": "김포서 음주운전하다 연석 들이받은 50대 운전자 입건",
+   "description": "경기 김포경찰서는 술을 마신 상태로 차량을 몰다가 사고를 낸 혐의(도로교통법상 음주운전)로 50대 남성 A씨를 불구속 입건했다고 19일 밝혔다. A씨는 전날 오후 9시 31분께 김포시 통진읍 1차로 도로에서 음주 상태로...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016508674?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219015300065?input=1195m",
+   "pubDate": "2026-12-19T07:18:00+09:00",
+   "matched_keywords": [
+    "음주운전사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경기",
+    "김포",
+    "김포시"
+   ]
+  },
+  {
+   "title": "원주서 화물차-오토바이 정면충돌…80대 심정지",
+   "description": "18일 오후 5시 5분께 강원 원주시 부론면 법천리 부귀로 사거리에서 화물차와 오토바이가 정면충돌했다. 이 사고로 80대 오토바이 운전자가 심정지 상태로 병원으로 옮겨졌다. 화물차 60대 운전자 또한 가슴 통증을...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014393616?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261219_0003915821",
+   "pubDate": "2026-12-19T07:30:00+09:00",
+   "matched_keywords": [
+    "화물차사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원",
+    "원주",
+    "원주시"
+   ]
+  },
+  {
+   "title": "창원서 법인차로 택시 들이받고 달아난 30대…이튿날 자수",
+   "description": "창원서부경찰서는 도로교통법상 사고 후 미조치 혐의로 B씨를 불구속 입건해 조사하고 있다. 경찰은 B씨를 상대로 추가 혐의가 있는지 등 정확한 사고 경위를 조사하고 있다.",
+   "link": "https://n.news.naver.com/mnews/article/001/0016508724?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261218121800052?input=1195m",
+   "pubDate": "2026-12-19T07:45:00+09:00",
+   "matched_keywords": [
+    "교통사고",
+    "음주운전사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "창원"
+   ]
+  },
+  {
+   "title": "[오늘의 신문] 한미 정상회담 개최·고려대 이어 서울대도 학생총회 소...",
+   "description": "국내 반도체 산업 생태계와 투자에 미칠 영향에도 관심이 모인다.원전 공론화위원회, 2040년 발전 비중 30~50... 금융기관의 정보보호 체계와 사고 발생 시 피해자 보호 대책에 대한 관심이 높아지고 있다.독감 환자...",
+   "link": "http://kor.theasian.asia/archives/426422",
+   "originallink": "http://kor.theasian.asia/archives/426422",
+   "pubDate": "2026-12-19T07:52:00+09:00",
+   "matched_keywords": [
+    "원전사고",
+    "버스사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "[NC박스오피스] '어벤져스: 둠스데이' 하루 42만, 3일 연속 압도적 1위",
+   "description": "'폭설'이 4위다. 하루 5122명을 모았으며 누적 관객수는 136만5783명이 됐다. '폭설'은 폭설로 고립된 시골 기차역, 퇴직을 앞둔 역장 갑수(김윤석)와 새로 온 후임 현택(구교환) 앞에 의문의 시신이 발견되며 벌어지는...",
+   "link": "https://www.nc.press/news/articleView.html?idxno=633640",
+   "originallink": "https://www.nc.press/news/articleView.html?idxno=633640",
+   "pubDate": "2026-12-19T08:01:00+09:00",
+   "matched_keywords": [
+    "폭설"
+   ],
+   "event_score": 2,
+   "regions": []
+  },
+  {
+   "title": "간절곶 하늘에 ‘명화’ 뜬다…드론 1800대로 2027년 첫 해 맞이[울산톡...",
+   "description": "임시주차장과 행사장 사이에는 셔틀버스가 다닌다. 교통통제도 강화한다. 주요 진입로와 교차로에는... 인파 밀집에 따른 사고를 막기 위해서다. 이춘근 울주문화재단 대표이사는 “방문객들이 안전하고 편안하게...",
+   "link": "https://n.news.naver.com/mnews/article/011/0004694527?sid=102",
+   "originallink": "https://www.sedaily.com/article/20128503?ref=naver",
+   "pubDate": "2026-12-19T08:01:00+09:00",
+   "matched_keywords": [
+    "버스사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "울산"
+   ]
+  },
+  {
+   "title": "“LNG 공급망 전반서 새는 메탄, 체계적 모니터링으로 잡아야”",
+   "description": "천연가스 기업들이 탄소 감축의 첫발을 내딛을 것을 주문했다. LNG 배관이나 발전설비 등의 파이프 이음새나 밸브 등에서 누출되는 메탄은 대기 중에 머무는 기간이 이산화탄소보다 짧은 20년이지만, 온난화 효과는...",
+   "link": "https://www.ekn.kr/web/view.php?key=20261219027175488",
+   "originallink": "https://www.ekn.kr/web/view.php?key=20261219027175488",
+   "pubDate": "2026-12-19T08:22:00+09:00",
+   "matched_keywords": [
+    "가스누출"
+   ],
+   "event_score": 2,
+   "regions": []
+  },
+  {
+   "title": "시흥 주상복합아파트서 한밤중 불…230여명 대피",
+   "description": "19일 오전 0시 25분께 경기 시흥시 신천동의 한 주상복합아파트 3층에서 불이 났다. 불은 외부로 개방된... 스스로 대피해 인명 피해는 없었다. 경찰과 소방 당국은 자세한 화재 원인과 피해 규모를 조사 중이다.",
+   "link": "https://n.news.naver.com/mnews/article/001/0016508782?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219023100061?input=1195m",
+   "pubDate": "2026-12-19T08:45:00+09:00",
+   "matched_keywords": [
+    "아파트화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경기",
+    "시흥",
+    "시흥시"
+   ],
+   "casualty_hints": {
+    "evacuated": 230
+   }
+  },
+  {
+   "title": "교통사고 당한 캄보디아 계절근로자…춘천시·지역사회 도움으로 귀국",
+   "description": "강원 춘천에서 교통사고로 3개월여간 입원 치료를 받은 캄보디아 계절근로자가 춘천시와 지역사회, 캄보디아 정부의 도움으로 고국으로 돌아갔다. 춘천시에 따르면 북산면의 한 농가에서 일하던 캄보디아 계절근로자 A...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354095?sid=102",
+   "originallink": "https://www.news1.kr/local/kangwon/6392267",
+   "pubDate": "2026-12-19T08:46:00+09:00",
+   "matched_keywords": [
+    "교통사고",
+    "항공사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원",
+    "춘천",
+    "춘천시"
+   ]
+  },
+  {
+   "title": "인생 2막 시작하려다 쓰러진 60대... 다시 숨 쉬게 한 손길 [자막뉴스]",
+   "description": "그 안에 목격자분께서 심폐소생술을 해주셔서 환자가 회복될 수 있었던 것 같습니다.] 60대 수강생은 퇴직 이후 운송업에 종사하기 위해 운전면허학원을 찾았던 것으로 전해졌습니다. 당시 쓰러진 수강생은 이곳에서 2주...",
+   "link": "https://n.news.naver.com/mnews/article/052/0002449054?sid=102",
+   "originallink": "https://www.ytn.co.kr/_ln/0134_202612190857276640",
+   "pubDate": "2026-12-19T08:57:00+09:00",
+   "matched_keywords": [
+    "심폐소생술"
+   ],
+   "event_score": 2,
+   "regions": []
+  },
+  {
+   "title": "세종대 학술정보원, AI 시대 창의적 연구 사고법 주제로 학정포럼 개최",
+   "description": "적외선 영상으로 야간 태풍을 시각화하고 과거와 미래의 기상·대기질 데이터를 추정하는 연구를 비롯해 위성 관측 자료와 지상 레이더 자료를 결합하는 사례 등을 설명했다. AI를 서로 다른 데이터 사이의 연결 수단으로...",
+   "link": "https://www.thepublic.kr/news/articleView.html?idxno=332209",
+   "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=332209",
+   "pubDate": "2026-12-19T09:00:00+09:00",
+   "matched_keywords": [
+    "태풍",
+    "기름유출",
+    "해상사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "세종"
+   ]
+  },
+  {
+   "title": "[AI프리뷰] 19일 KBL KT-LG전, '절정의 슛 감각' 베스 '4연승 도전' LG 막...",
+   "description": "패리스 배스의 폭발적인 득점력을 앞세워 서울 SK를 제압한 수원 KT가 연승에 도전한다. 주축 선수들의... com -창원 LG (11승 10패, 3연승) 조상현 감독이 이끄는 LG는 지난 5일 대구 한국가스공사에 58-73으로 패했으나...",
+   "link": "https://www.newspim.com/news/view/20261218001097",
+   "originallink": "https://www.newspim.com/news/view/20261218001097",
+   "pubDate": "2026-12-19T09:00:00+09:00",
+   "matched_keywords": [
+    "가스폭발"
+   ],
+   "event_score": 2,
+   "regions": [
+    "대구",
+    "서울",
+    "수원",
+    "창원"
+   ]
+  },
+  {
+   "title": "용인 양돈농장서 불…돼지 6천700여마리 폐사(종합)",
+   "description": "1단계(차량 31∼50대 동원)를 발령했다. 이어 장비 31대와 인력 93명을 투입해 진화 작업을 벌여 오전 2시... 동(6천㎡)이 모두 탔으며 돼지 6천780여 마리가 폐사했다. 경찰과 소방 당국은 자세한 화재 원인을 조사 중이다.",
+   "link": "https://n.news.naver.com/mnews/article/001/0016508823?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219012651061?input=1195m",
+   "pubDate": "2026-12-19T09:09:00+09:00",
+   "matched_keywords": [
+    "차량화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "용인"
+   ]
+  },
+  {
+   "title": "시흥 아파트 필로티 화재…새벽에 231명 구조·대피",
+   "description": "19일 경기도소방재난본부에 따르면 오전 0시25분께 시흥시 신천동의 한 아파트 3층 필로티 천장에서 불이 났다. 다수의 신고를 받고 출동한 소방당국은 장비 18대와 인력 46명을 동원해 화재 발생 1시간47분 만인 오전...",
+   "link": "https://n.news.naver.com/mnews/article/666/0000137376?sid=102",
+   "originallink": "https://www.kyeonggi.com/article/20261219580022",
+   "pubDate": "2026-12-19T09:16:00+09:00",
+   "matched_keywords": [
+    "아파트화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경기",
+    "시흥",
+    "시흥시"
+   ]
+  },
+  {
+   "title": "시흥 33층 주상복합아파트 3층서 불…한밤 주민 230여명 대피",
+   "description": "19일 0시 25분쯤 경기 시흥시 신천동의 지상 33층짜리 주상복합아파트에서 불이 나 주민 230여 명이 긴급... 또 개방공간 필로티 천장 130㎡가량이 불에 탔다. 경찰과 소방 당국은 화재 원인을 조사하고 있다.",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354109?sid=102",
+   "originallink": "https://www.news1.kr/local/gyeonggi/6392276",
+   "pubDate": "2026-12-19T09:25:00+09:00",
+   "matched_keywords": [
+    "아파트화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경기",
+    "시흥",
+    "시흥시"
+   ],
+   "casualty_hints": {
+    "evacuated": 230
+   }
+  },
+  {
+   "title": "남원 산동면 주택서 화재…6800만원 재산피해",
+   "description": "전북 남원시의 한 주택에서 불이 나 6800만 원 상당의 재산 피해가 발생했다. 19일 전북소방에 따르면 전날... 연기를 흡입했으나 병원으로 이송되지는 않았다. 경찰과 소방 당국은 정확한 화재 원인을 조사하고 있다.",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354114?sid=102",
+   "originallink": "https://www.news1.kr/local/jeonbuk/6392278",
+   "pubDate": "2026-12-19T09:32:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "창고화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "남원",
+    "전북"
+   ]
+  },
+  {
+   "title": "시흥 아파트서 불…한밤중 주민 230명 대피·구조",
+   "description": "19일 오전 0시25분께 경기 시흥시 신천동의 한 주상복합아파트에서 불이 났다. 필로티 천장에 불이 났다는... 별도 인명 피해는 발생하지 않았다. 경찰과 소방당국은 정확한 화재 원인 등을 조사할 예정이다．",
+   "link": "https://n.news.naver.com/mnews/article/003/0014393738?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261219_0003915870",
+   "pubDate": "2026-12-19T09:39:00+09:00",
+   "matched_keywords": [
+    "아파트화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경기",
+    "시흥",
+    "시흥시"
+   ],
+   "casualty_hints": {
+    "evacuated": 230
+   }
+  },
+  {
+   "title": "시흥 아파트서 한밤중 불…230여 명 대피",
+   "description": "오늘(19일) 새벽 0시 반쯤 경기 시흥시 신천동의 한 주상복합아파트 3층에서 불이 났습니다. 소방은 장비... 소방 당국은 1층 필로티 천장에서 불이 시작된 것으로 보고 정확한 화재 원인을 조사하고 있습니다. [사진...",
+   "link": "https://n.news.naver.com/mnews/article/056/0012316582?sid=102",
+   "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743234&ref=A",
+   "pubDate": "2026-12-19T09:46:00+09:00",
+   "matched_keywords": [
+    "아파트화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경기",
+    "시흥",
+    "시흥시"
+   ],
+   "casualty_hints": {
+    "evacuated": 230
+   }
+  },
+  {
+   "title": "제주 당정, 농업재해 피해 복구·경제 현안 해결에 공조",
+   "description": "제주도와 지역 국회의원, 도의회가 우박과 겨울장마 피해 농가의 조기 경영 안정과 기업 투자 여건 개선을... 당정은 이날 공동입장문을 통해 한국마사회 본사의 제주 이전과 우박·겨울장마 피해 농가에 대한 정부 차원의...",
+   "link": "https://www.newsjeju.net/news/articleView.html?idxno=430068",
+   "originallink": "https://www.newsjeju.net/news/articleView.html?idxno=430068",
+   "pubDate": "2026-12-19T09:58:00+09:00",
+   "matched_keywords": [
+    "우박"
+   ],
+   "event_score": 2,
+   "regions": [
+    "제주"
+   ]
+  },
+  {
+   "title": "\"만취 상태로 화물차 운전\"…경기남부청, 음주 27건 적발",
+   "description": "2023년부터 2025년까지 최근 3년간 경기남부 지역의 음주운전 교통사고 19.1%(1364건)가 12~1월 사이 발생한 것으로 집계됐다. 송년회와 신년회 등 술자리가 잦아지면서 음주운전이 늘고, 사고 또한 집중된 셈이다....",
+   "link": "https://n.news.naver.com/mnews/article/003/0014393758?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261219_0003915875",
+   "pubDate": "2026-12-19T10:00:00+09:00",
+   "matched_keywords": [
+    "교통사고",
+    "화물차사고",
+    "음주운전사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경기"
+   ]
+  },
+  {
+   "title": "서울 서대문구 ‘담뱃불 화재’로 심정지 상태에 빠졌던 20대 여성 끝내...",
+   "description": "속보=서울 서대문구의 한 빌라에서 담뱃불로 발생한 화재로 심정지 상태에 빠졌던 20대 여성 2명 중 1명이... 앞서 지난 16일 오전 3시29분께 서대문구 남가좌동의 한 빌라형 주택 2층에서 불이 나 여성 2명이 심정지...",
+   "link": "https://n.news.naver.com/mnews/article/087/0001239012?sid=102",
+   "originallink": "https://www.kwnews.co.kr/article/20261219500020",
+   "pubDate": "2026-12-19T10:02:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "심폐소생술"
+   ],
+   "event_score": 2,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "주말 새벽 경기 곳곳 화재… 용인 돈사 불로 돼지 6천780두 소실",
+   "description": "소방당국 대응 1단계 발령해 진화 시흥 신천동 아파트 화재선 223명 대피 19일 새벽 경기 지역 곳곳에서 화재가 발생했다. 이날 오전 0시 25분께 시흥시 신천동 일대 아파트 3층 천장에서 불이 났다. 3층 천장에서 불이...",
+   "link": "https://www.kyeongin.com/article/1777095",
+   "originallink": "https://www.kyeongin.com/article/1777095",
+   "pubDate": "2026-12-19T10:12:00+09:00",
+   "matched_keywords": [
+    "아파트화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경기",
+    "시흥",
+    "시흥시",
+    "용인"
+   ],
+   "casualty_hints": {
+    "evacuated": 223
+   }
+  },
+  {
+   "title": "경기남부 연말연시 음주운전 집중단속…숙취·반주운전도",
+   "description": "최근 3년간(2023∼2025년) 경기남부 지역에서 발생한 음주운전 교통사고의 19.1%(1,364건)는 12월과 1월 두 달 사이에 발생했습니다. 경찰은 어젯밤 10시부터 자정까지 두 시간 동안 벌인 전국 동시 단속에서 음주운전...",
+   "link": "https://n.news.naver.com/mnews/article/056/0012316585?sid=102",
+   "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743238&ref=A",
+   "pubDate": "2026-12-19T10:14:00+09:00",
+   "matched_keywords": [
+    "교통사고",
+    "화물차사고",
+    "음주운전사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경기"
+   ]
+  },
+  {
+   "title": "韓총리, 대전 숙박시설 화재에 \"소방력 총동원\" 긴급지시",
+   "description": "나서라고 긴급 지시했다. 총리실에 따르면 한 총리는 소방청에 “마지막까지 인명구조에 최선을 다하라”... 대덕구는 오전 9시 46분께 재난문자를 보내 화재 발생 사실을 알리고 인근 주민에게 안전사고에 유의해...",
+   "link": "https://www.ajunews.com/view/20261219101449186",
+   "originallink": "https://www.ajunews.com/view/20261219101449186",
+   "pubDate": "2026-12-19T10:18:00+09:00",
+   "matched_keywords": [
+    "긴급재난문자"
+   ],
+   "event_score": 2,
+   "regions": [
+    "대전"
+   ]
+  },
+  {
+   "title": "시흥 신천동 아파트 화재 … 8명 구조·223명 대피",
+   "description": "30여 분 만에 큰 불길을 잡고, 1시간 30여 분 만에 불을 완전히 껐습니다. 다행히 인명 피해는 없었지만, 아파트 3층 필로티 천장 40여 평이 불에 탔습니다. 경찰과 소방당국은 정확한 화재 원인을 조사하고 있습니다.",
+   "link": "https://news.skbroadband.com/news/articleView.html?idxno=246468",
+   "originallink": "https://news.skbroadband.com/news/articleView.html?idxno=246468",
+   "pubDate": "2026-12-19T10:24:00+09:00",
+   "matched_keywords": [
+    "아파트화재",
+    "차량화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "시흥"
+   ],
+   "casualty_hints": {
+    "evacuated": 223
+   }
+  },
+  {
+   "title": "\"여행의 안전을 설계하다\"…제주관광의 새로운 서비스 산업",
+   "description": "2025년 10월 제주에서는 수학여행단을 태운 관광버스 사고가 잇따라 발생했고, 같은 해 11월에는 수학여행을 온 고등학생이 숙박시설에서 추락해 숨지는 사고가 발생했다. 안전사고에 대한 우려는 수학여행 취소와 축소로...",
+   "link": "https://www.jejusori.net/news/articleView.html?idxno=509445",
+   "originallink": "https://www.jejusori.net/news/articleView.html?idxno=509445",
+   "pubDate": "2026-12-19T10:26:00+09:00",
+   "matched_keywords": [
+    "버스사고",
+    "추락사고",
+    "승강기사고",
+    "사망사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "제주"
+   ]
+  },
+  {
+   "title": "광주경찰, 연말연시 전남광주 전역 야간 일제 음주단속 실시",
+   "description": "이번 단속은 연말연시 모임 증가에 따른 음주운전 사고를 예방하기 위해 20~30분 간격으로 장소를 옮기는 '스팟 이동식' 방식으로 진행됐다. 광주경찰 관계자는 \"연말연시 음주운전 사고 예방을 위해 단속을 더욱 강화할...",
+   "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000095163",
+   "originallink": "https://www.jnilbo.com/news/articleView.html?idxno=90000095163",
+   "pubDate": "2026-12-19T10:31:00+09:00",
+   "matched_keywords": [
+    "음주운전사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "광주",
+    "전남"
+   ]
+  },
+  {
+   "title": "강기윤 창원시장 “서마산IC 지하고속도로 조기 추진…기업 애로 직접 ...",
+   "description": "진해해양공원 해맞이 행사와 공동주택 화재 초기 대응, 공사현장 중대재해 예방 대책도 점검했다. 강 시장은 전 직원에게 “공직자는 시민 입장에서 무엇이...",
+   "link": "http://www.breaknews.com/1261876",
+   "originallink": "http://www.breaknews.com/1261876",
+   "pubDate": "2026-12-19T10:32:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "공장화재",
+    "산업단지화재",
+    "중대재해"
+   ],
+   "event_score": 2,
+   "regions": [
+    "창원"
+   ]
+  },
+  {
+   "title": "함양군, ‘죽죽선 농어촌도로 확포장 공사’ 준공식 개최",
+   "description": "이로 인해 차량 통행이 원활해지고 교통사고 위험이 줄어들어 지역 주민과 도로 이용객의 교통 여건이 크게 개선될 것으로 기대된다. 진병영 군수는 “이번 사업을 통해 주민들의 오랜 통행 불편을 해소할 수 있게 돼...",
+   "link": "https://www.viva100.com/article/20261219500063",
+   "originallink": "https://www.viva100.com/article/20261219500063",
+   "pubDate": "2026-12-19T10:36:00+09:00",
+   "matched_keywords": [
+    "교통사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "함양",
+    "함양군"
+   ]
+  },
+  {
+   "title": "침수 차량 구하려 안간힘 쓰는 에콰도르 주민들",
+   "description": "18일(현지 시간) 에콰도르 만타에 엘니뇨 폭우가 내린 뒤 침수된 도로에서 주민들이 물에 잠겨 멈춰 선 자동차를 밀고 있다. 2026.12.19.",
+   "link": "https://n.news.naver.com/mnews/article/003/0014393786?sid=104",
+   "originallink": "https://www.newsis.com/view/NISI20261219_0002324471",
+   "pubDate": "2026-12-19T10:38:00+09:00",
+   "matched_keywords": [
+    "도로침수",
+    "차량침수"
+   ],
+   "event_score": 2,
+   "regions": []
+  },
+  {
+   "title": "만취 상태로 화물차 몰고 7㎞…경기남부서 2시간 만에 27건 적발",
+   "description": "송년회와 신년회 등 술자리가 잦은 연말연시에는 음주운전 교통사고도 집중되는 것으로 나타났다. 지난 2023년부터 지난해까지 최근 3년간 경기 남부지역에서 발생한 음주운전 교통사고 가운데 19.1%(1364건)가 12월과...",
+   "link": "https://n.news.naver.com/mnews/article/018/0006427950?sid=102",
+   "originallink": "https://www.edaily.co.kr/News/Read?newsId=01899126645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "pubDate": "2026-12-19T10:40:00+09:00",
+   "matched_keywords": [
+    "교통사고",
+    "화물차사고",
+    "음주운전사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경기"
+   ]
+  },
+  {
+   "title": "적십자사 서울지사, 남가좌동 화재 구호…대피자 19명 지원",
+   "description": "[사진제공=대한적십자사 서울지사] 대한적십자사 서울특별시지사가 지난 16일 발생한 서울 서대문구 남가좌동 다세대주택 화재와 관련해 긴급구호 및 재난심리회복지원 활동을 전개하고 있다고 18일 밝혔다. 이번 화재로...",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786990",
+   "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3786990",
+   "pubDate": "2026-12-19T10:44:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "차량화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "전국 주유소 기름값 31주째 하락…서울 5주 연속 평균 1800원대 기록",
+   "description": "겨울철에는 안전을 최우선으로 생각하면서 올바른 운전 습관과 꾸준한 차량 관리를 실천해야 한다. 작은 실천만으로도 교통사고의 위험을 줄이고 연료 소비를 절약하여 더욱 안전하고 경제적인 운전을 할 수 있다.",
+   "link": "https://www.wikitree.co.kr/articles/1184602",
+   "originallink": "https://www.wikitree.co.kr/articles/1184602",
+   "pubDate": "2026-12-19T10:46:00+09:00",
+   "matched_keywords": [
+    "교통사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "[속보] 전북 익산 오산면 폐타이어 공장서 화재 발생",
+   "description": "익산시에 따르면 19일 오전 10시 14분경 전북 익산시 오산면 신지리 일대 폐타이어 공장에서 화재가 발생했다. 신고를 접수한 소방당국이 대응에 나선 가운데, 시는 오전 10시 42분경 안전안내문자를 통해 오산면 일대...",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787038",
+   "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3787038",
+   "pubDate": "2026-12-19T10:50:00+09:00",
+   "matched_keywords": [
+    "공장화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "오산",
+    "익산",
+    "익산시",
+    "전북"
+   ]
+  },
+  {
+   "title": "이번 주 볼만한 영화 [인포그래픽]",
+   "description": "폭설 장르 – 미스터리, 드라마 / 대한민국 / 88분 출연진 – 김윤석, 구교환, 박수영, 노윤서 줄거리 – \"눈 설... 하지만 하필 폭설이 쏟아지며 후임의 도착이 늦어지고, 설오역은 눈 속에 고립되고 만다. \"저 선배님이랑...",
+   "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251897",
+   "originallink": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251897",
+   "pubDate": "2026-12-19T11:00:00+09:00",
+   "matched_keywords": [
+    "폭설"
+   ],
+   "event_score": 2,
+   "regions": []
+  },
+  {
+   "title": "독감인 줄 알았더니 'RSV'…영유아 모세기관지염·고령층 폐렴으로 악화",
+   "description": "산후조리원, 어린이집 등 영유아가 함께 생활하는 시설에서는 집단감염이 발생하기 쉽다. 가톨릭대학교 인천성모병원 소아청소년과 박유미 교수는 \"영유아는 성인보다 기도가 좁고 면역체계가 충분히 발달하지 않아 RSV...",
+   "link": "https://n.news.naver.com/mnews/article/076/0004476413?sid=103",
+   "originallink": "https://www.sportschosun.com/life/2026-12-19/202612190100110740008499",
+   "pubDate": "2026-12-19T11:00:00+09:00",
+   "matched_keywords": [
+    "집단감염"
+   ],
+   "event_score": 2,
+   "regions": [
+    "고령",
+    "인천"
+   ]
+  },
+  {
+   "title": "“2시간 만에 27건”...경기남부경찰청, 연말 음주운전 첫 일제단속",
+   "description": "연말연시는 음주사고가 집중되는 시기로 최근 3년간(2023~2025년) 경기남부 내 음주운전 교통사고의 19.1%(1천364건)가 12월과 1월에 집중됐다. 송·신년회 등 술자리가 잦아지면서 음주운전에 대한 경각심이 느슨해질...",
+   "link": "https://n.news.naver.com/mnews/article/666/0000137387?sid=102",
+   "originallink": "https://www.kyeonggi.com/article/20261219580061",
+   "pubDate": "2026-12-19T11:17:00+09:00",
+   "matched_keywords": [
+    "교통사고",
+    "음주운전사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경기"
+   ]
+  },
+  {
+   "title": "충북 청주·충주 돼지농장서 3년 7개월 만에 구제역 확진",
+   "description": "구제역 소독 장면 18일 충북도 구제역 방역대책본부에 따르면 청주시 옥산면과 충주시 산척면 소재 돼지농장 2곳이 정밀검사 끝에 전날 오후 9시 50분 구제역 양성 판정을 받았다. 충북 지역에서 구제역이 발생한 것은...",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787065",
+   "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3787065",
+   "pubDate": "2026-12-19T11:36:00+09:00",
+   "matched_keywords": [
+    "구제역",
+    "매몰사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "청주",
+    "청주시",
+    "충북",
+    "충주",
+    "충주시"
+   ]
+  },
+  {
+   "title": "부산시, 서부산스마트밸리 통합관제센터 구축 완료… 스마트 안전 산단...",
+   "description": "재난 대응 분야에서는 영상식·적외선식 화재 감지, 강우량·하수도 유량·빗물받이 수위 기반 침수 감지, 진동·토양수분·비탈면 기울기 기반 산사태(낙석) 감지 시스템과 드론 모니터링을 통해 재난 위험 징후를...",
+   "link": "https://www.mtnews.net/news/articleView.html?idxno=26880",
+   "originallink": "https://www.mtnews.net/news/articleView.html?idxno=26880",
+   "pubDate": "2026-12-19T11:42:00+09:00",
+   "matched_keywords": [
+    "산사태",
+    "산업단지화재",
+    "대형화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "부산",
+    "부산시"
+   ]
+  },
+  {
+   "title": "제주주민자치연대 \"민생은 위기인데...도의원들은 해외출장\"",
+   "description": "이 단체는 \"최근 제주지역에 우박과 겨울장마, 이상고온 등 기후재난으로 인한 농작물 피해가 속출하면서 농가들의 시름이 깊어지고 있다\"며 \"여기에 지속되는 경기침체와 소비 위축으로 지역경제마저 어려움을 겪고 있다...",
+   "link": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604117",
+   "originallink": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=604117",
+   "pubDate": "2026-12-19T12:00:00+09:00",
+   "matched_keywords": [
+    "우박"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경기",
+    "제주"
+   ]
+  },
+  {
+   "title": "수원남부소방서, 17일 키르기스스탄 정부 대표단 현장 견학 방문",
+   "description": "키르기스스탄 비상사태부 장관을 비롯한 대표단은 수원남부소방서의 주요 업무와 운영 현황에 대해 설명을 들은 뒤 권선119안전센터로 이동해 현장 활동에 활용되는 소방차량과 각종 소방장비를 둘러봤다. 특히 화재...",
+   "link": "https://n.news.naver.com/mnews/article/277/0005858588?sid=102",
+   "originallink": "https://view.asiae.co.kr/article/2026121912045036657",
+   "pubDate": "2026-12-19T12:04:00+09:00",
+   "matched_keywords": [
+    "차량화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "동해",
+    "수원"
+   ]
+  },
+  {
+   "title": "함양 죽죽선 농어촌도로 1.06㎞ 확장…33억원 투입해 준공",
+   "description": "도로 확장으로 차량 교행이 원활해지고 교통사고 위험도 줄어들 것으로 군은 기대하고 있다. 진병영 함양군수는 “주민들의 오랜 통행 불편을 해소하게 돼...",
+   "link": "http://www.breaknews.com/1261888",
+   "originallink": "http://www.breaknews.com/1261888",
+   "pubDate": "2026-12-19T12:14:00+09:00",
+   "matched_keywords": [
+    "교통사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "함양"
+   ]
+  },
+  {
+   "title": "부산 중부소방서 '더 안전(SAFE) 경연대회' 2년 연속 1위",
+   "description": "이번 대회는 지난달 9일부터 20일까지 부산지역 대형 피해 우려 시설 12곳을 대상으로 진행됐다. 실제 화재 상황을 가정해 시설 관계자의 초기 대응 능력과 단계별 대응 절차 등을 종합적으로 평가했다....",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787073",
+   "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3787073",
+   "pubDate": "2026-12-19T12:38:00+09:00",
+   "matched_keywords": [
+    "대형화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "부산"
+   ]
+  },
+  {
+   "title": "양승조 한국수자원공사 사장, 충남서부권 광역상수도 현장 점검…\"안전...",
+   "description": "이날 양 사장은 최근 슈퍼 엘니뇨 등 기상이변으로 이례적인 겨울비와 기습 폭설 등 날씨 변화가 심해지는 상황을 고려해 현장 곳곳을 살폈다. 빙판길 미끄러짐, 난방기구로 인한 화재, 임시 구조물 무너짐 등 겨울철 취약...",
+   "link": "https://www.cstimes.com/news/articleView.html?idxno=732619",
+   "originallink": "https://www.cstimes.com/news/articleView.html?idxno=732619",
+   "pubDate": "2026-12-19T12:46:00+09:00",
+   "matched_keywords": [
+    "폭설",
+    "가뭄"
+   ],
+   "event_score": 2,
+   "regions": [
+    "충남"
+   ]
+  },
+  {
+   "title": "제임스웹 우주 최초 별 찾았다, 헤베 은하 태양 100배 무거운 별 절반 이...",
+   "description": "산소나 탄소처럼 무거운 원소는 별 내부에서 만들어져 초신성 폭발로 흩어진 뒤에야 다음 세대 별의 재료가... 헤베가 늦게까지 순수한 가스를 간직할 수 있었던 배경도 관심거리다. 초기 은하들이 모든 원시 가스를...",
+   "link": "https://www.jemin.com/news/articleView.html?idxno=853205",
+   "originallink": "https://www.jemin.com/news/articleView.html?idxno=853205",
+   "pubDate": "2026-12-19T12:58:00+09:00",
+   "matched_keywords": [
+    "가스폭발"
+   ],
+   "event_score": 2,
+   "regions": []
+  },
+  {
+   "title": "산단·항만·공항 맞물린 인천의 연쇄 리스크...‘재난 경고등’ 켜졌다",
+   "description": "17일 인천연구원이 2015~2024년 인천의 자연·사회재난과 안전사고 발생 현황을 분석한 결과, 10년간 태풍·호우·대설·강풍 등 자연재난에 따른 재산 피해액은 약 209억1천만원에 이른다. 이 가운데 태풍이 60.3%, 호우가 29.9...",
+   "link": "https://n.news.naver.com/mnews/article/666/0000137393?sid=102",
+   "originallink": "https://www.kyeonggi.com/article/20261217580476",
+   "pubDate": "2026-12-19T13:02:00+09:00",
+   "matched_keywords": [
+    "태풍",
+    "강풍",
+    "산불",
+    "산업단지화재",
+    "교통사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "인천"
+   ]
+  },
+  {
+   "title": "전기요금 최대 8.2% 아낀 경기도 아파트…비결은 '데이터·형평성·참여...",
+   "description": "도 '에너지 위기대응 우수아파트 선발대회' 시상…총상금 3000만원 수여 이로운넷 = 강우석 기자 아파트... 고독사와 화재 예방까지 챙겼다. 평택 송탄역서희스타힐스는 '형평성'에 집중했다. 경기기후플랫폼 진단 결과...",
+   "link": "https://www.eroun.net/news/articleView.html?idxno=99705",
+   "originallink": "https://www.eroun.net/news/articleView.html?idxno=99705",
+   "pubDate": "2026-12-19T13:14:00+09:00",
+   "matched_keywords": [
+    "아파트화재",
+    "주택화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경기",
+    "평택"
+   ]
+  },
+  {
+   "title": "\"정서와 관계까지 고려\"…인천 첫 공립 치매요양원 개원",
+   "description": "<박현주 / 인천 시립 치매요양원 원장> \"신체적 돌봄뿐만 아니라 정서적 안정과 사회적 관계 형성까지 고려한 통합적인 돌봄 서비스를 제공하는 치매 요양원입니다.\" 치매 환자의 낙상 사고를 막는 건 로봇이 맡습니다....",
+   "link": "https://n.news.naver.com/mnews/article/422/0000937919?sid=102",
+   "originallink": "http://www.yonhapnewstv.co.kr/news/MYH20261219131343yFt",
+   "pubDate": "2026-12-19T13:14:00+09:00",
+   "matched_keywords": [
+    "낙상사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "인천"
+   ]
+  },
+  {
+   "title": "송영길, 연수갑 특별교부세 44억원 확보…동춘 인라인경기장 현대화에 ...",
+   "description": "초등학교 주변 통학로와 교통안전시설을 정비해 어린이들의 등하굣길 안전을 강화하고, 연수구 노인복지관 주변 보도에는 열선시스템을 설치해 겨울철 결빙으로 인한 낙상사고를 예방한다. 집중호우에 대비한 빗물받이...",
+   "link": "https://www.viva100.com/article/20261219500130",
+   "originallink": "https://www.viva100.com/article/20261219500130",
+   "pubDate": "2026-12-19T13:16:00+09:00",
+   "matched_keywords": [
+    "낙상사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경기",
+    "연수구"
+   ]
+  },
+  {
+   "title": "시흥 주상복합아파트, 한밤에 불…230여명 대피",
+   "description": "오늘 오전 0시 25분쯤 경기 시흥시 신천동의 한 주상복합아파트 3층에서 불이 났습니다. 외부로 개방된... 47분 만인 오전 2시12분쯤 모두 꺼졌습니다. 경찰과 소방 당국은 자세한 화재 원인과 피해 규모를 조사 중입니다.",
+   "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547689",
+   "originallink": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547689",
+   "pubDate": "2026-12-19T13:18:00+09:00",
+   "matched_keywords": [
+    "아파트화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경기",
+    "시흥",
+    "시흥시"
+   ],
+   "casualty_hints": {
+    "evacuated": 230
+   }
+  },
+  {
+   "title": "영천 원로대학 졸업생부터 부녀회까지 후학위해 쾌척",
+   "description": "지난해 경북지역 산불 피해 복구 성금으로 200만 원을 내놓기도 했습니다. 중앙동새마을부녀회는 매년... 영천시 제공 금호읍주민자치위원회 역시 지난해 산불 복구 성금 200만 원을 기탁한 데 이어, 2009년부터...",
+   "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087722",
+   "originallink": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087722",
+   "pubDate": "2026-12-19T13:26:00+09:00",
+   "matched_keywords": [
+    "산불"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경북",
+    "영천",
+    "영천시"
+   ]
+  },
+  {
+   "title": "부산해경, 내일 연안 안전사고 위험예보 '관심' 발령",
+   "description": "부산 앞바다에는 오는 20일 오전 풍랑주의보와 강풍주의보, 부산 연안 너울 '경계' 단계가 발효된 상태다. 이번 발령은 기상특보가 해제될 때까지 유지된다. 해경은 연안 위험구역과 항·포구를 중심으로 해상 및 육상...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016509046?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219041500051?input=1195m",
+   "pubDate": "2026-12-19T13:44:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑",
+    "자연재해",
+    "선박화재",
+    "선박사고",
+    "해상사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "부산"
+   ]
+  },
+  {
+   "title": "전북 익산 폐타이어 창고서 불…30여 분 만에 초진",
+   "description": "이 불로 창고 건물과 안에 보관하던 폐타이어 등이 탔습니다. 경찰과 소방 당국은 30여 분 만에 초진을 완료하고 정확한 화재 원인을 조사하고 있습니다. [사진 출처 : 전북소방본부 제공]",
+   "link": "https://n.news.naver.com/mnews/article/056/0012316615?sid=102",
+   "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743271&ref=A",
+   "pubDate": "2026-12-19T13:49:00+09:00",
+   "matched_keywords": [
+    "창고화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "익산",
+    "전북"
+   ]
+  },
+  {
+   "title": "안병구 밀양시장, 강우·일조 부족 겪는 딸기 재배 농가 방문",
+   "description": "안병구 시장은 \"여름철 폭염과 가뭄에 이어 겨울철에도 지속적인 강우로 어려움을 겪고 있는 농업인들을 생각하면 안타까운 마음이 크다\" 며 \"이상기후로 인한 농업 피해를 최소화하고 농가 경영 안정을 도울 수 있는...",
+   "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330636",
+   "originallink": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330636",
+   "pubDate": "2026-12-19T13:56:00+09:00",
+   "matched_keywords": [
+    "가뭄"
+   ],
+   "event_score": 2,
+   "regions": [
+    "밀양",
+    "안병구"
+   ]
+  },
+  {
+   "title": "원주서 화물차 오토바이 충돌…80대 심정지",
+   "description": "지난 18일 오후 5시 5분쯤 강원 원주시 부론면 법천리 부귀로 사거리에서 화물차와 오토바이가 정면충돌했다. 이 사고로 80대 오토바이 운전자가 심정지 상태로 병원으로 옮겨졌다. 화물차 60대 운전자 또한 가슴 통증을...",
+   "link": "https://n.news.naver.com/mnews/article/448/0000658418?sid=102",
+   "originallink": "https://news.tvchosun.com/site/data/html_dir/2026/12/19/2026121990042.html",
+   "pubDate": "2026-12-19T13:59:00+09:00",
+   "matched_keywords": [
+    "화물차사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원",
+    "원주",
+    "원주시"
+   ]
+  },
+  {
+   "title": "[서울, 언박싱] 기후위기 시대, 지하수부터 폐열까지…진화하는 제설작...",
+   "description": "실제로 올해 8월 폭염중대경보가 내렸을 때에 지하수를 살포한 결과, 지면 온도가 약 20도 정도 낮아졌다고 합니다. 제설제 대체가 아닌 보완수단으로 사용하면서 여름철에는 기온을 낮추는 효과까지 있어서 주목을 받고...",
+   "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=5&idx_800=3539026&seq_800=20531918",
+   "originallink": "http://tbs.seoul.kr/news/newsView.do?typ_800=5&idx_800=3539026&seq_800=20531918",
+   "pubDate": "2026-12-19T14:00:00+09:00",
+   "matched_keywords": [
+    "폭염중대경보",
+    "한파경보",
+    "폭설",
+    "대설경보"
+   ],
+   "event_score": 2,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "[서울, 언박싱] 김병민 서울관광재단 대표 \"서울의 관광 지도 넓힌다\"",
+   "description": "그래서 누구나 갖고 싶고 소장하고 싶은 지도, 혹은 돈을 내고 사고 싶을 정도의 퀄리티가 높은 지도를 만들어 보자 이렇게 지도 개편 작업도 진행 중에 있고요. 버스조합도 얘기를 잠깐 주셨는데 요즘에는 지하철을 타고...",
+   "link": "http://tbs.seoul.kr/news/newsView.do?typ_800=5&idx_800=3539008&seq_800=20531900",
+   "originallink": "http://tbs.seoul.kr/news/newsView.do?typ_800=5&idx_800=3539008&seq_800=20531900",
+   "pubDate": "2026-12-19T14:00:00+09:00",
+   "matched_keywords": [
+    "버스사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "전북 익산시 폐타이어 저장창고 불…인명 피해 없어",
+   "description": "발생하면서 익산시는 주민에게 재난문자를 발송하고 외출을 자제 등을 요청했습니다. 인명 피해는 없는 것으로 파악됐으면 소방당국은 정확한 피해 규모 등을 조사할 예정입니다. #전북_익산 #폐타이어 #저장창고_화재",
+   "link": "https://n.news.naver.com/mnews/article/422/0000937939?sid=102",
+   "originallink": "http://www.yonhapnewstv.co.kr/news/AKR20261219141629usd",
+   "pubDate": "2026-12-19T14:17:00+09:00",
+   "matched_keywords": [
+    "창고화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "익산",
+    "익산시",
+    "전북"
+   ]
+  },
+  {
+   "title": "\"탄소 줄이자면서 달집엔 예산\"…이순천 양산시의원, 정월대보름 행사 ...",
+   "description": "곳곳에서 대형 달집이 불타고 있다고 꼬집었다. 이 과정에서 이산화탄소와 미세먼지가 나오고, 비닐이나... 이 의원은 이 사례들이 전통의 의미를 살리면서도 환경오염과 화재 위험을 줄일 수 있다는 점을 보여준다고...",
+   "link": "https://www.tournews21.com/news/articleView.html?idxno=150815",
+   "originallink": "https://www.tournews21.com/news/articleView.html?idxno=150815",
+   "pubDate": "2026-12-19T14:24:00+09:00",
+   "matched_keywords": [
+    "대형화재",
+    "폭발사고",
+    "가스폭발"
+   ],
+   "event_score": 2,
+   "regions": [
+    "순천",
+    "양산",
+    "예산"
+   ]
+  },
+  {
+   "title": "광주경찰, 연말연시 음주 운전 집중단속…교통위반 36건 적발",
+   "description": "광주경찰청과 광주자치경찰위원회는 연말연시 음주 운전 근절과 교통사고 예방을 위해 지난 18일 광주 전역에서 야간 일제 음주 운전 단속 등을 벌여 모두 36건을 적발했다고 19일 밝혔다. 구체적 단속 사항은 음주 운전이...",
+   "link": "https://n.news.naver.com/mnews/article/079/0004222015?sid=102",
+   "originallink": "https://www.nocutnews.co.kr/news/6624389?utm_source=naver&utm_medium=article&utm_campaign=20261219142714",
+   "pubDate": "2026-12-19T14:28:00+09:00",
+   "matched_keywords": [
+    "교통사고",
+    "음주운전사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "광주"
+   ]
+  },
+  {
+   "title": "주말 강추위 속 곳곳 폭설…성탄절에도 찬바람 '쌩쌩'",
+   "description": "강풍과 풍랑에도 유의해야 한다. 이날 오후부터 제주에는 순간풍속 시속 55㎞ 안팎의 강풍이 불겠다. 20일에는 경상권해안과 제주에 순간풍속 시속 70㎞가 넘는 강한 바람이 불어 강풍특보가 발표될 가능성이 있다....",
+   "link": "https://n.news.naver.com/mnews/article/215/0001276803?sid=103",
+   "originallink": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190036&t=NN",
+   "pubDate": "2026-12-19T14:31:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑",
+    "폭설"
+   ],
+   "event_score": 2,
+   "regions": [
+    "제주"
+   ]
+  },
+  {
+   "title": "완도읍 어판장 인근 해상 선박서 화재…검은 연기 확산 중",
+   "description": "이에 완도군은 강풍으로 인해 연기가 확산하며 피해를 입을 우려가 있는 인근 주민과 시민들에게 대피할 것을 권고했다. 아울러 화재가 난 어판장 주변에 있는 다른 선박들 역시 안전한 곳으로 대피해 달라고 당부했다....",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787142",
+   "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3787142",
+   "pubDate": "2026-12-19T14:36:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "선박화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "완도"
+   ]
+  },
+  {
+   "title": "창원서 법인차로 택시 들이받고 달아난 30대 하루 만에 자수",
+   "description": "최근 창원에서는 교통사고를 낸 뒤 현장을 떠났다가 뒤늦게 경찰에 자수하는 사례가 잇따르고 있다. 지난 1일 창원시 의창구에서 지인 부모의 포르쉐 승용차를 몰다 보행자 안전 펜스를 들이받고 달아난 20대가 사고...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354308?sid=102",
+   "originallink": "https://www.news1.kr/local/busan-gyeongnam/6392401",
+   "pubDate": "2026-12-19T14:38:00+09:00",
+   "matched_keywords": [
+    "교통사고",
+    "음주운전사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "창원",
+    "창원시"
+   ]
+  },
+  {
+   "title": "남원 한 주택서 불, 7천만원 상당 피해",
+   "description": "남원 한 주택에서 불이 나 수천만원 상당의 재산피해가 발생했다. 19일 전북특별자치도소방본부 등에... 흡입했으나 병원에 이송되지는 않은 것으로 파악됐다. 경찰과 소방당국은 정확한 화재 원인을 조사 중이다.",
+   "link": "https://www.domin.co.kr/news/articleView.html?idxno=1579347",
+   "originallink": "https://www.domin.co.kr/news/articleView.html?idxno=1579347",
+   "pubDate": "2026-12-19T14:52:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "창고화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "남원",
+    "전북"
+   ]
+  },
+  {
+   "title": "익산 폐타이어 보관창고서 불…1500만원 재산피해(종합)",
+   "description": "가재도구 등이 소실돼 소방서 추산 1500여만 원 상당의 재산피해가 발생했다. 경찰과 소방당국은 창고 내부 주거공간에서 최초 불꽃이 목격됐다는 신고자 진술 등을 토대로 정확한 화재 원인을 조사하고 있다.",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354340?sid=102",
+   "originallink": "https://www.news1.kr/local/jeonbuk/6392411",
+   "pubDate": "2026-12-19T15:08:00+09:00",
+   "matched_keywords": [
+    "창고화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "익산"
+   ]
+  },
+  {
+   "title": "창원서 사고 내고 도주했다 자수…잇단 교통사고",
+   "description": "경남 창원에서 교통사고를 낸 뒤 현장을 떠났다가 뒤늦게 경찰에 자수하는 사건이 잇따라 발생했다. 창원 진해경찰서는 회사 차량으로 택시를 들이받고 달아난 혐의(특정범죄가중처벌법상 도주치상)로 30대 남성 A씨를...",
+   "link": "https://n.news.naver.com/mnews/article/003/0014394020?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261219_0003915987",
+   "pubDate": "2026-12-19T15:20:00+09:00",
+   "matched_keywords": [
+    "교통사고",
+    "음주운전사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경남",
+    "창원"
+   ]
+  },
+  {
+   "title": "[속보] 천안논산고속도로 정우터널 교통사고 '극심한 정체'",
+   "description": "천안논산고속도로 정우터널 교통사고 실시간 현장 [사진=국토교통부 제공] 충남 공주시 정안면 천안논산고속도로 터널 내부에서 교통사고가 발생해 극심한 정체가 빚어지고 있다. 공주시는 19일 오후 3시 21분...",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787158",
+   "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3787158",
+   "pubDate": "2026-12-19T15:26:00+09:00",
+   "matched_keywords": [
+    "교통사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "공주",
+    "공주시",
+    "논산",
+    "천안",
+    "충남"
+   ]
+  },
+  {
+   "title": "부산해경, 20일 연안 안전사고위험 '관심' 발령…강풍·너울 주의",
+   "description": "기상청은 이날 오전 4시 부산 전역에 강풍 예비특보를, 부산 앞바다에 풍랑 예비특보를 발표했다. 특보 발효 예정 시각은 20일 오전 6시부터 낮 12시 사이다. 부산 연안에도 너울 '경계' 단계가 발효될 예정으로, 해경의...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354378?sid=102",
+   "originallink": "https://www.news1.kr/local/busan-gyeongnam/6392421",
+   "pubDate": "2026-12-19T15:33:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑",
+    "자연재해",
+    "선박화재",
+    "선박사고",
+    "해상사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "부산"
+   ]
+  },
+  {
+   "title": "익산시 폐타이어 저장창고 불...2시간 반만에 진화",
+   "description": "어제(19일) 오전 10시 10분쯤 전북 익산시 오산면 신지리에 있는 한 폐타이어 저장 창고에서 불이 나... 이 불로 인명 피해는 없는 것으로 파악됐습니다. 소방당국은 정확한 화재 원인을 조사하고 있습니다.",
+   "link": "https://n.news.naver.com/mnews/article/052/0002449158?sid=102",
+   "originallink": "https://www.ytn.co.kr/_ln/0115_202612191541178275",
+   "pubDate": "2026-12-19T15:41:00+09:00",
+   "matched_keywords": [
+    "창고화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "오산",
+    "익산",
+    "익산시",
+    "전북"
+   ]
+  },
+  {
+   "title": "울산 북구, 노후 하수관로 주변 도로 밑 빈 공간 16곳 발견",
+   "description": "북구청 제공 울산 북구는 지반침하(싱크홀) 사고 예방을 위해 노후 하수관로 주변 지반을 탐사한 결과 도로 아래에서 공동(空洞·빈 공간) 16곳을 발견했다고 19일 밝혔다. 북구는 지난 5월 11일부터 이달 11일까지 지역...",
+   "link": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075645",
+   "originallink": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075645",
+   "pubDate": "2026-12-19T15:44:00+09:00",
+   "matched_keywords": [
+    "싱크홀",
+    "싱크홀사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "울산"
+   ]
+  },
+  {
+   "title": "\"시민의 집 걱정 덜겠다\"…조지훈, 전주형 주거복지 대전환 시동",
+   "description": "시는 생활밀착형 소규모 수선을 지원하는 '해피하우스'를 지속 운영하고 노후주택 개보수를 통해 주거 여건을 개선할 계획이다. 특히 1인가구 주거 안전 방문지킴이와 화재안전취약자 소방안전물품 지원을 병행해 범죄와...",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896288",
+   "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896288",
+   "pubDate": "2026-12-19T16:10:00+09:00",
+   "matched_keywords": [
+    "주택화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "대전",
+    "인가구",
+    "전주"
+   ]
+  },
+  {
+   "title": "피해 복구 일손 부족 심화.. 제주도 \"집중 투입 검토\"",
+   "description": "위성곤 제주지사와 공무원, 농협 임직원들은 오늘(19일) 서귀포시 남원읍의 우박 피해 감귤 농장에서 복구 작업을 벌였습니다. 본격적인 감귤 수확 시기와 우박, 겨울 장마 피해까지 겹치면서 농가마다 인력이 부족한...",
+   "link": "https://n.news.naver.com/mnews/article/661/0000088323?sid=100",
+   "originallink": "https://www.jibs.co.kr/news/articles/articlesDetail/68881?feed=na",
+   "pubDate": "2026-12-19T16:12:00+09:00",
+   "matched_keywords": [
+    "우박"
+   ],
+   "event_score": 2,
+   "regions": [
+    "남원",
+    "서귀포",
+    "제주"
+   ]
+  },
+  {
+   "title": "완도항 계류 선박서 불…인명 피해 없어",
+   "description": "신고를 받고 출동한 완도해경은 인근 선박으로 불길이 번지는 것을 차단하는 한편, 선박 내 연료 유출을 대비해 오일 펜스 설치 작업을 했다. 당국은 정확한 화재 원인과 피해 규모를 조사 중이다.",
+   "link": "https://n.news.naver.com/mnews/article/003/0014394096?sid=102",
+   "originallink": "https://www.newsis.com/view/NISX20261219_0003916014",
+   "pubDate": "2026-12-19T16:16:00+09:00",
+   "matched_keywords": [
+    "선박화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "완도"
+   ]
+  },
+  {
+   "title": "국도 48호선 태리IC 교통체계 개선...김포 동남부권 교통난 해소 기대",
+   "description": "본선 합류 구간에서 차량 간 엇갈림이 줄어 교통사고 위험도 낮아질 전망이다. 이기형 김포시장은 \"이번 태리IC 개량사업의 국가계획 반영은 김포 동남부권의 고질적인 교통문제를 해소하기 위한 중요한 전환점\"이라며...",
+   "link": "https://www.kmaeil.com/news/articleView.html?idxno=662826",
+   "originallink": "https://www.kmaeil.com/news/articleView.html?idxno=662826",
+   "pubDate": "2026-12-19T16:22:00+09:00",
+   "matched_keywords": [
+    "교통사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "김포"
+   ]
+  },
+  {
+   "title": "[경남 주간 스케치] 한눈에 보는 경남 소식",
+   "description": "육성, 산불 대응까지 녹지·산림 분야 평가에서 5개 부문 수상했다. 시는 산림청과 경남도가 주관한 2026년... 경남 18개 시·군이 참가한 산불지상진화 경연대회에서는 시부 최우수상을 차지했다. 박동식 사천시장은...",
+   "link": "https://www.joongangenews.com/news/articleView.html?idxno=572320",
+   "originallink": "https://www.joongangenews.com/news/articleView.html?idxno=572320",
+   "pubDate": "2026-12-19T16:26:00+09:00",
+   "matched_keywords": [
+    "산불"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경남",
+    "사천"
+   ]
+  },
+  {
+   "title": "'우박 피해' 제주 감귤 부패 비상품 처리도 골머리…농가 일손도 부족",
+   "description": "수확철 우박 피해를 본 제주 감귤이 부패해도 이를 보관할 공간마저 부족한 것으로 나타났다. 상인들의... 감귤 농가에서는 수확과 우박 피해 복구가 겹치면서 일손이 부족하다. 이에 제주도와 농협중앙회 제주본부는...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354425?sid=102",
+   "originallink": "https://www.news1.kr/local/jeju/6392443",
+   "pubDate": "2026-12-19T16:27:00+09:00",
+   "matched_keywords": [
+    "우박"
+   ],
+   "event_score": 2,
+   "regions": [
+    "제주"
+   ]
+  },
+  {
+   "title": "527시간 봉사·AI 소방 앱…강원 자치행정 빛낸 ‘45건의 주역들’",
+   "description": "혁신 실행과제 분야에서는 산불방지센터 등 6개 부서가 우수 부서로 뽑혔다. 8개 부서가 선정된 도정 협업과제 맞손잡기 부문에서는 자율주행차 평가·검증 기반을 구축한 전략산업과가 최우수 부서에 올랐다. 적극행정...",
+   "link": "https://n.news.naver.com/mnews/article/002/0002471269?sid=102",
+   "originallink": "https://www.pressian.com/pages/articles/2026121916044595154?utm_source=naver&utm_medium=search",
+   "pubDate": "2026-12-19T16:42:00+09:00",
+   "matched_keywords": [
+    "산불"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원"
+   ]
+  },
+  {
+   "title": "화천 제설기지 찾은 김영수 행정부지사 \"블랙아이스 선제 대응\"",
+   "description": "김영수 부지사는 최근 도내에서 블랙아이스 교통사고가 잇따르는 점을 언급했다. 기온이 떨어지는 밤·새벽 시간대 결빙 취약 구간에 제설제를 선제적으로 살포하고 연말연시에도 단계별 비상근무 체계를 빈틈없이...",
+   "link": "https://n.news.naver.com/mnews/article/002/0002471270?sid=102",
+   "originallink": "https://www.pressian.com/pages/articles/2026121916165418854?utm_source=naver&utm_medium=search",
+   "pubDate": "2026-12-19T16:42:00+09:00",
+   "matched_keywords": [
+    "교통사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "화천"
+   ]
+  },
+  {
+   "title": "\"안전하고 따뜻한 겨울나기\"…충북도, 취약계층 보호대책 추진",
+   "description": "폭설과 한파를 대비하여 거리 노숙인을 위한 응급 잠자리를 마련하고 방한 물품을 제공해 드리고 있습니다. 특보 시에는 주야간으로 순찰을 강화하고 응급 의료, 식사 등 안전사고가 발생하지 않도록 필요한 서비스를...",
+   "link": "https://n.news.naver.com/mnews/article/079/0004222026?sid=102",
+   "originallink": "https://www.nocutnews.co.kr/news/6624404?utm_source=naver&utm_medium=article&utm_campaign=20261219164215",
+   "pubDate": "2026-12-19T16:43:00+09:00",
+   "matched_keywords": [
+    "폭설",
+    "주택화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "충북"
+   ]
+  },
+  {
+   "title": "청주·충주 돼지농장 2곳서 구제역 양성",
+   "description": "감염 돼지 49마리 확인…충북에서 3년 7개월 만 충북 청주시와 충주시 돼지농장 2곳에서 구제역 양성 판정이 나왔다. 충북 지역에서 구제역이 발생한 것은 2023년 5월 이후 3년 7개월 만이다. 충북도 구제역...",
+   "link": "https://www.vegannews.co.kr/news/article.html?no=425684",
+   "originallink": "https://www.vegannews.co.kr/news/article.html?no=425684",
+   "pubDate": "2026-12-19T16:48:00+09:00",
+   "matched_keywords": [
+    "구제역"
+   ],
+   "event_score": 2,
+   "regions": [
+    "청주",
+    "충북",
+    "충주",
+    "충주시"
+   ]
+  },
+  {
+   "title": "완도읍 정박 24t 어선 불…1시간여 만에 진화",
+   "description": "해상 선박 1척에 불이 나 검은 연기가 많이 발생하고 있다고 알렸다. 강풍으로 연기 피해가 우려되는 주민에게 대피를 권고하고, 어판장 인근 선박에도 대피를 당부했다. 소방 당국은 정확한 화재 경위를 조사하고 있다.",
+   "link": "https://www.vegannews.co.kr/news/article.html?no=425685",
+   "originallink": "https://www.vegannews.co.kr/news/article.html?no=425685",
+   "pubDate": "2026-12-19T16:50:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "선박화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "완도"
+   ]
+  },
+  {
+   "title": "최정호 \"익산을 자율항공로봇 산업 중심으로\"…5000억 국가산업 밑그림",
+   "description": "태풍급 강풍과 폭우 등 실제 운용 환경에서 발생할 수 있는 조건을 실내에 구현해 항공로봇 기체와 국내 부품의 성능을 반복적으로 검증한다. 이후 야외 비행 및 실제 기상환경과 연계해 기술 신뢰성을 높이는 체계를...",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896299",
+   "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896299",
+   "pubDate": "2026-12-19T17:06:00+09:00",
+   "matched_keywords": [
+    "태풍",
+    "강풍",
+    "산불"
+   ],
+   "event_score": 2,
+   "regions": [
+    "익산"
+   ]
+  },
+  {
+   "title": "5·18민주유공자유족회 제4기 회장에 양관석 전 전남지부장 당선",
+   "description": "완도군 약산면 항일운동 추모탑 건립 기념사업회 위원장, 네팔 지진 피해 학교 건립 지원 등 대내외적인 사회공헌 활동을 펼쳐왔으며, 2024년 전남보훈대상 특별부문과 해양수산부 장관상을 수상한 바 있다. 양 회장은...",
+   "link": "https://n.news.naver.com/mnews/article/002/0002471277?sid=102",
+   "originallink": "https://www.pressian.com/pages/articles/2026121916080918335?utm_source=naver&utm_medium=search",
+   "pubDate": "2026-12-19T17:17:00+09:00",
+   "matched_keywords": [
+    "지진"
+   ],
+   "event_score": 2,
+   "regions": [
+    "완도",
+    "완도군",
+    "전남"
+   ]
+  },
+  {
+   "title": "대구한의대 영덕지역돌봄학과, 영덕과 함께 배우고 성장하는 대학의 아...",
+   "description": "특히 영덕지역돌봄학과 학생들은 지난해 대형 산불로 영덕이 큰 아픔을 겪었을 당시에도 피해 현장에서 봉사활동에 참여하며 주민들의 아픔을 함께했다. 산불 피해 현장에서 내밀었던 따뜻한 손길이 연말 이웃돕기로...",
+   "link": "https://www.metroseoul.co.kr/article/20261218500356",
+   "originallink": "https://www.metroseoul.co.kr/article/20261218500356",
+   "pubDate": "2026-12-19T17:30:00+09:00",
+   "matched_keywords": [
+    "산불"
+   ],
+   "event_score": 2,
+   "regions": [
+    "대구",
+    "영덕"
+   ]
+  },
+  {
+   "title": "'칠하는 복구' 나선 KCC···포항 지진 피해 지역에 차열·방수 도료 지...",
+   "description": "KCC가 건축용 도료 기술을 활용해 포항 지진 피해 지역의 생활환경 개선에 나선다. 피해 지역의 주거시설과... 18일 KCC에 따르면 회사는 전날 포항시청 중회의실에서 포항시와 '지진피해 지역 주거 및 공공시설 환경...",
+   "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262513",
+   "originallink": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262513",
+   "pubDate": "2026-12-19T17:34:00+09:00",
+   "matched_keywords": [
+    "지진"
+   ],
+   "event_score": 2,
+   "regions": [
+    "포항"
+   ]
+  },
+  {
+   "title": "부산해경, 안전사고 위험 예보 1단계 ′관심′ 발령",
+   "description": "부산MBC)부산해양경찰서는 내일(20일) 새벽 0시부터 부산 연안에 안전사고 위험예보 1단계인 ′관심′ 단계를 발령합니다.해경은 내일 오전 6시부터 낮 12시 사이 부산 앞바다에 풍랑주의보와 강풍주의보가 발효될...",
+   "link": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=292134",
+   "originallink": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=292134",
+   "pubDate": "2026-12-19T17:52:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑"
+   ],
+   "event_score": 2,
+   "regions": [
+    "부산"
+   ]
+  },
+  {
+   "title": "전남광주 완도 한 위판장서 정박 어선 화재",
+   "description": "특히 화재로 인한 선박 내 연료유 유출 가능성에 대비해 오일펜스를 설치하는 등 추가 피해와 해양오염 예방 조치도 실시했다. 당국은 정확한 화재 원인을 조사 중이다.",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354467?sid=102",
+   "originallink": "https://www.news1.kr/local/gwangju-jeonnam/6392491",
+   "pubDate": "2026-12-19T17:54:00+09:00",
+   "matched_keywords": [
+    "선박화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "광주",
+    "완도",
+    "전남"
+   ]
+  },
+  {
+   "title": "2013년 8월 6일, 서울의 대낮이 밤으로 변했다…왜 기억하지 못할까",
+   "description": "한국기상학회가 2016년 발표한 연구논문에는 2013년 8월 6일 발생한 집중호우와 낙뢰 현상을 분석한 내용이... 특히 이례적인 것은 낙뢰 발생 횟수였다. 이날 하루 전국에서 관측된 낙뢰는 4만7833회였다. 2013년 8월 전체...",
+   "link": "https://n.news.naver.com/mnews/article/033/0000054176?sid=103",
+   "originallink": "https://weekly.khan.co.kr/article/202612191759001",
+   "pubDate": "2026-12-19T17:59:00+09:00",
+   "matched_keywords": [
+    "낙뢰"
+   ],
+   "event_score": 2,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "일요일 많은 눈·비…산지 최대 30㎝ 예보",
+   "description": "강원산지에 30㎝가 넘는 폭설이 예보된 가운데 강원동해안과 경상권을 중심으로 주말 사이 많은 눈과 비가 내리겠다. 19일 기상청에 따르면 이날 밤 제주에서 시작된 비나 눈은 일요일인 20일 새벽 동해안으로...",
+   "link": "https://n.news.naver.com/mnews/article/654/0000218019?sid=103",
+   "originallink": "https://www.kado.net/news/articleView.html?idxno=2092525",
+   "pubDate": "2026-12-19T18:21:00+09:00",
+   "matched_keywords": [
+    "폭설"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원",
+    "동해",
+    "제주"
+   ]
+  },
+  {
+   "title": "산불의 아픔을 시로, 어르신 삶을 예술로…의성군립도서관 경북 대상",
+   "description": "대형산불의 아픔을 문학으로 기록하고 주민들이 예술을 통해 서로의 삶을 나누도록 한 의성군립도서관이... 특히 산불 피해 주민들이 재난 경험과 감정을 글로 표현하고 이를 시집으로 펴낸 치유문학 프로그램이 지역...",
+   "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094851",
+   "originallink": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094851",
+   "pubDate": "2026-12-19T18:26:00+09:00",
+   "matched_keywords": [
+    "산불"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경북",
+    "의성"
+   ]
+  },
+  {
+   "title": "경북 산불 추가지원 신청 55.6%가 신규 항목…피해구제 확대 촉구",
+   "description": "안동시의회가 2025년 경북권 초대형산불 피해지역인 안동·의성·청송·영양·영덕 등 5개 시·군 주민들의 온전한 일상 회복과 실질적인 피해구제를 위해 정부의 책임 있는 지원을 촉구하고 나섰다. 안동시의회 산불피해...",
+   "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094857",
+   "originallink": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094857",
+   "pubDate": "2026-12-19T18:26:00+09:00",
+   "matched_keywords": [
+    "산불"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경북",
+    "안동",
+    "영덕",
+    "영양",
+    "의성",
+    "청송"
+   ]
+  },
+  {
+   "title": "산불·수해에도 멈추지 않은 의료 돌봄…의성 구계보건진료소 전국 우수",
+   "description": "대형산불로 삶의 터전을 잃고 이듬해 집중호우까지 겪은 농촌 주민들의 곁을 지킨 의성군 구계보건진료소가 전국 일차의료 우수기관으로 선정됐다. 산불 피해 임시주택을 찾아 주민들의 건강을 살피고 집중호우로 마을...",
+   "link": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094854",
+   "originallink": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094854",
+   "pubDate": "2026-12-19T18:26:00+09:00",
+   "matched_keywords": [
+    "산불"
+   ],
+   "event_score": 2,
+   "regions": [
+    "의성",
+    "의성군"
+   ]
+  },
+  {
+   "title": "내일 서울 ‘체감 -9도’…강원 또 폭설",
+   "description": "강원 지역엔 최대 30cm의 폭설이 쏟아질 것으로 보이는데, 물기를 가득 머금은 이른바 습설로 인한 사고에 특히 유의해야겠습니다. 다음 주 초반엔 잠시 평년 기온을 회복하다 성탄절인 25일 금요일 오후부터 찬 공기가...",
+   "link": "https://n.news.naver.com/mnews/article/449/0000371323?sid=102",
+   "originallink": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000565303",
+   "pubDate": "2026-12-19T19:05:00+09:00",
+   "matched_keywords": [
+    "폭설"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원",
+    "서울"
+   ]
+  },
+  {
+   "title": "강원 양양군 동남동쪽 해역에서 규모 2.4 지진…기상청 \"피해 없을 것으...",
+   "description": "19일 오후 6시 58분 강원 양양 앞바다서 최대진도 Ⅱ 지진 발생. (사진=기상청) 19일 오후 강원 동해상에서 소규모 지진이 발생했다. 기상청은 이번 지진이 규모가 작고 진동이 약해 지진피해는 없을 것으로 예상된다고...",
+   "link": "https://www.topstarnews.net/news/articleView.html?idxno=16304939",
+   "originallink": "https://www.topstarnews.net/news/articleView.html?idxno=16304939",
+   "pubDate": "2026-12-19T19:06:00+09:00",
+   "matched_keywords": [
+    "지진",
+    "지진해일"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원",
+    "동해",
+    "양양",
+    "양양군",
+    "진도"
+   ]
+  },
+  {
+   "title": "강원 양양군 부근 해역에서 규모 2.4 지진",
+   "description": "오늘(19일) 저녁 6시 58분에 강원 양양군 부근 해역에서 규모 2.4의 지진이 발생했습니다. 지진의 진앙은 강원 양양군에서 동남동쪽으로 17km 떨어진 해역으로 분석됐습니다. 진앙의 상세 주소는 강원 양양군 현북면...",
+   "link": "https://n.news.naver.com/mnews/article/056/0012316650?sid=102",
+   "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743319&ref=A",
+   "pubDate": "2026-12-19T19:06:00+09:00",
+   "matched_keywords": [
+    "지진",
+    "지진해일"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원",
+    "양양",
+    "양양군"
+   ]
+  },
+  {
+   "title": "기상청 \"양양군 동남동쪽 바다서 규모 2.4 지진…피해 없을 듯\"",
+   "description": "19일 오후 6시 58분 0초 강원 양양군 동남동쪽 17km 해역에서 규모 2.4의 지진이 발생했다고 기상청이 밝혔다. 진앙은 북위 38.04도, 동경 128.81도이며 지진 발생 깊이는 12km이다. 기상청은 \"지진피해는 없을 것...",
+   "link": "https://n.news.naver.com/mnews/article/001/0016509222?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219057900530?input=1195m",
+   "pubDate": "2026-12-19T19:09:00+09:00",
+   "matched_keywords": [
+    "지진"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원",
+    "양양",
+    "양양군"
+   ]
+  },
+  {
+   "title": "\"이제 겨울답네\" 서울 체감 -9℃...내일은 추위 속 많은 눈",
+   "description": "기상청은 눈비와 더불어 강한 바람이 불고 풍랑특보 속에 해안가에는 너울이 밀려올 수 있다며 피해 입지 않도록 조심하라고 당부했습니다. YTN 박소정입니다. 영상편집 : 이은경 디자인 : 김도윤",
+   "link": "https://n.news.naver.com/mnews/article/052/0002449221?sid=103",
+   "originallink": "https://www.ytn.co.kr/_ln/0108_202612191911288806",
+   "pubDate": "2026-12-19T19:11:00+09:00",
+   "matched_keywords": [
+    "풍랑",
+    "교통사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "민주당, 이남오 함평군수 '해외 골프 여행' 감찰 지시…李 군수 \"골프채...",
+   "description": "이에 이 군수는 골프를 칠 목적이었다면 골프채를 가져갔을 것이라며, 우박 피해 발생 이전부터 예정돼 있던... 앞서 한 언론은 이 군수가 우박 피해 농가를 방문한 지 이틀 만에 베트남으로 골프 여행을 떠났다가 지난 14일...",
+   "link": "https://www.namdonews.com/news/articleView.html?idxno=932742",
+   "originallink": "https://www.namdonews.com/news/articleView.html?idxno=932742",
+   "pubDate": "2026-12-19T19:22:00+09:00",
+   "matched_keywords": [
+    "우박"
+   ],
+   "event_score": 2,
+   "regions": [
+    "함평"
+   ]
+  },
+  {
+   "title": "강원 양양군 동남동쪽 17㎞ 해역서 규모 2.4 지진",
+   "description": "기상청에 따르면 19일 오후 6시 58분께 강원 양양군 동남동쪽 17㎞ 해역에서 규모 2.4의 지진이 관측됐다. 진앙은 북위 38.04도, 동경 128.81도이며 발생 깊이는 12㎞다. 기상청은 이번 지진으로 인한 피해는 없을...",
+   "link": "https://n.news.naver.com/mnews/article/658/0000164363?sid=103",
+   "originallink": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261219.99099006366",
+   "pubDate": "2026-12-19T19:24:00+09:00",
+   "matched_keywords": [
+    "지진"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원",
+    "양양",
+    "양양군"
+   ]
+  },
+  {
+   "title": "태풍도 알아서 피하는 '바다 위 스마트 목장'…中, 199조원 해양산업 육...",
+   "description": "특히 태풍 경보가 발령되면 스스로 안전한 해역으로 이동하는 자동 대피 기능을 갖췄다. 자연재해에 따른 양식시설과 수산물의 피해를 줄일 수 있다는 장점이 있다. 양식 작업의 무인화와 자동화도 추진되고 있다....",
+   "link": "https://www.the-today.com/news/articleView.html?idxno=95414",
+   "originallink": "https://www.the-today.com/news/articleView.html?idxno=95414",
+   "pubDate": "2026-12-19T19:24:00+09:00",
+   "matched_keywords": [
+    "태풍",
+    "자연재해"
+   ],
+   "event_score": 2,
+   "regions": [
+    "양산"
+   ]
+  },
+  {
+   "title": "강원 양양군 동남동쪽 해역서 규모 2.4 지진…기상청 \"피해 없을 듯\"",
+   "description": "19일 오후 6시 58분 0초 강원 양양군 동남동쪽 17㎞ 해역에서 규모 2.4의 지진이 발생했다. 기상청에 따르면 진앙은 북위 38.04도, 동경 128.81도이며 지진 발생 깊이는 12㎞다. 기상청 관계자는 \"지진피해는 없을 것...",
+   "link": "https://n.news.naver.com/mnews/article/656/0000195989?sid=102",
+   "originallink": "https://www.daejonilbo.com/news/articleView.html?idxno=2321768",
+   "pubDate": "2026-12-19T19:25:00+09:00",
+   "matched_keywords": [
+    "지진"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원",
+    "양양",
+    "양양군"
+   ]
+  },
+  {
+   "title": "[Opinion] 그들은 왜 건물 밖으로 향하지 않는가 - 델리카트슨 사람들 [...",
+   "description": "영화의 마지막에 이르러 델리카트슨 건물의 계단은 물바다가 되고, 바닥이 붕괴하면서 층의 구분도 사라진다. 하지만 쥴리와 뤼종, 그리고 아이들은 여전히 건물 위에 머무른다. 지하인간들은 다시 지하 세계로 돌아가고...",
+   "link": "https://www.artinsight.co.kr/news/view.php?no=83812",
+   "originallink": "https://www.artinsight.co.kr/news/view.php?no=83812",
+   "pubDate": "2026-12-19T19:26:00+09:00",
+   "matched_keywords": [
+    "건물붕괴"
+   ],
+   "event_score": 2,
+   "regions": []
+  },
+  {
+   "title": "강원 양양군 동남동쪽 17㎞ 해역서 규모 2.4 지진…\"피해 없을 듯\"",
+   "description": "19일 오후 6시 58분쯤 강원 양양군 동남동쪽 17㎞ 해역에서 규모 2.4의 지진이 발생했다. 기상청에 따르면 지진 발생 위치는 북위 38.04도, 동경 128.81도다. 발생 깊이는 12㎞이다. 최대 진도는 Ⅱ(2)로 조용한 상태나...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354485?sid=103",
+   "originallink": "https://www.news1.kr/society/weather-disaster/6392517",
+   "pubDate": "2026-12-19T19:31:00+09:00",
+   "matched_keywords": [
+    "지진"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원",
+    "양양",
+    "양양군",
+    "진도"
+   ]
+  },
+  {
+   "title": "양양군 동남동쪽 바다서 규모 2.4 지진···“피해 없을 듯”",
+   "description": "9일 오후 6시58분 0초 강원 양양군 동남동쪽 17km 해역에서 규모 2.4의 지진이 발생했다고 기상청이 밝혔다. 진앙은 북위 38.04도, 동경 128.81도이며 지진 발생 깊이는 12km다. 기상청은 “지진피해는 없을 것”...",
+   "link": "https://n.news.naver.com/mnews/article/032/0003489997?sid=102",
+   "originallink": "https://www.khan.co.kr/article/202612191933001",
+   "pubDate": "2026-12-19T19:33:00+09:00",
+   "matched_keywords": [
+    "지진"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원",
+    "양양",
+    "양양군"
+   ]
+  },
+  {
+   "title": "서울 신도림동 오피스텔 1층 상가서 불…50분만에 꺼져(종합)",
+   "description": "소방 당국은 인력 52명과 장비 16대를 투입해 화재 발생 50분 만인 오후 6시 38분께 불을 완전히 껐다. 불은 상가 1층에 있는 한 식당에서 시작된 것으로 확인됐다. 당국은 정확한 화재 원인과 피해 규모를 파악 중이다....",
+   "link": "https://n.news.naver.com/mnews/article/001/0016509227?sid=102",
+   "originallink": "https://www.yna.co.kr/view/AKR20261219057651004?input=1195m",
+   "pubDate": "2026-12-19T19:38:00+09:00",
+   "matched_keywords": [
+    "상가화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "서울"
+   ]
+  },
+  {
+   "title": "강원 양양 해역서 지진…기상청 \"피해 없을 듯\"",
+   "description": "아주경제=이건희 기자 topkeontop12@ajunews.com 강원 양양군 해역에서 규모 2.4의 지진이 발생했다. [사진=기상청] 강원 양양군 해역에서 규모 2.4의 지진이 발생했다. 기상청은 19일 오후 6시 58분께 강원 양양군...",
+   "link": "https://www.ajunews.com/view/20261219193728503",
+   "originallink": "https://www.ajunews.com/view/20261219193728503",
+   "pubDate": "2026-12-19T19:42:00+09:00",
+   "matched_keywords": [
+    "지진"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원",
+    "양양",
+    "양양군"
+   ]
+  },
+  {
+   "title": "목포, AI 인재 양성에서 일자리까지…데이터센터 건립에 거는 기대",
+   "description": "산업단지 입주기업에는 문서 작성과 자료 정리 등 업무에 필요한 AI 교육을, 주민에게는 생활정보 검색과... 소음과 전자파, 냉각시설의 열 배출, 전력 사용과 화재 위험 등 주민들이 제기한 문제에 대해서는 객관적인...",
+   "link": "https://www.geconomy.co.kr/news/article.html?no=327061",
+   "originallink": "https://www.geconomy.co.kr/news/article.html?no=327061",
+   "pubDate": "2026-12-19T19:56:00+09:00",
+   "matched_keywords": [
+    "산업단지화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "목포"
+   ]
+  },
+  {
+   "title": "내일 더 춥다, 서울 아침 영하 6도…강원·경북에는 눈·비",
+   "description": "비나 눈이 내리는 지역은 가시거리가 짧아지고 빙판길과 도로 살얼음이 발생할 수 있어 교통안전에 유의해야 한다. 바다에서도 바람이 강하게 불고 물결이 최고 5m로 높게 일겠으니 강풍과 풍랑, 너울에 주의해야 한다.",
+   "link": "https://n.news.naver.com/mnews/article/028/0002837629?sid=102",
+   "originallink": "https://www.hani.co.kr/arti/area/area_general/1292749.html",
+   "pubDate": "2026-12-19T19:58:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원",
+    "경북",
+    "서울"
+   ]
+  },
+  {
+   "title": "[AI프리뷰] 20일 KBL 잠실 삼성-KT전, 주말 연전 KT 상대 삼성 5연패 벗어...",
+   "description": "지난 4일 부산 KCC전에서 94-93으로 승리한 뒤 한국가스공사, KCC, 원주 DB, 창원 LG, 고양 소노에 연달아... 삼성은 앞선 두 차례 맞대결에서 배스의 폭발적인 득점에도 불구하고 승리하는 방법을 찾았다. 다만...",
+   "link": "https://www.newspim.com/news/view/20261219000147",
+   "originallink": "https://www.newspim.com/news/view/20261219000147",
+   "pubDate": "2026-12-19T20:47:00+09:00",
+   "matched_keywords": [
+    "가스폭발"
+   ],
+   "event_score": 2,
+   "regions": [
+    "고양",
+    "부산",
+    "원주",
+    "창원"
+   ]
+  },
+  {
+   "title": "부산경찰청, 내년 1월까지 고속도로 음주운전 집중단속",
+   "description": "각종 모임과 술자리가 늘어나는 시기에 음주운전 사고를 예방하기 위한 조치다. 부산경찰청 고속도로순찰대는 내년 1월 31일까지 고속도로 음주운전 집중단속을 실시한다고 밝혔다. 앞서 경찰은 지난 18일 오후 8시부터...",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612190023",
+   "originallink": "https://www.sentv.co.kr/article/view/sentv202612190023",
+   "pubDate": "2026-12-19T21:06:00+09:00",
+   "matched_keywords": [
+    "음주운전사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "부산"
+   ]
+  },
+  {
+   "title": "서귀포 해상서 물질 중 사라진 80대 해녀, 무사히 구조",
+   "description": "서귀포해양경찰서는 19일 오후 2시 44분쯤 서귀포시 검은여해안 인근 해상에서 물질을 하던 해녀 A 씨(80대)... 서귀포해경 관계자는 \"겨울철 낮은 수온으로 인해 장시간 물질 작업 시 저체온증이나 탈진 등 안전사고...",
+   "link": "https://n.news.naver.com/mnews/article/421/0009354516?sid=102",
+   "originallink": "https://www.news1.kr/local/jeju/6392534",
+   "pubDate": "2026-12-19T21:17:00+09:00",
+   "matched_keywords": [
+    "해상사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "서귀포"
+   ]
+  },
+  {
+   "title": "익산 폐타이어 창고 화재…2시간 반만에 진화",
+   "description": "보관물품과 가전제품 등이 소실되며 소방서 추산 1470만원 상당의 재산피해가 났다. 경찰은 보관창고 내 주거공간에서 최초 불꽃을 목격했다는 신고자 등을 대상으로 정확한 화재원인을 조사 중이다.",
+   "link": "https://n.news.naver.com/mnews/article/021/0002841227?sid=102",
+   "originallink": "https://www.munhwa.com/article/11639923?ref=naver",
+   "pubDate": "2026-12-19T21:18:00+09:00",
+   "matched_keywords": [
+    "창고화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "익산"
+   ]
+  },
+  {
+   "title": "찬공기 남하...제주 산간에 눈",
+   "description": "모레(21일) 새벽까지 제주 산간에는 1에서 3센티미터의 눈이 쌓인 것으로 예상돼 교통 안전에 주의가 요구됩니다. 기상청은 제주 일부 해상에 내려진 풍랑특보가 확대되겠다며 해양 사고 예방에 주의를 당부했습니다.",
+   "link": "https://n.news.naver.com/mnews/article/661/0000088328?sid=102",
+   "originallink": "https://www.jibs.co.kr/news/replay/viewNewsReplayDetail/2026121920481303260?feed=na",
+   "pubDate": "2026-12-19T21:20:00+09:00",
+   "matched_keywords": [
+    "풍랑",
+    "해상사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "제주"
+   ]
+  },
+  {
+   "title": "우박 피해 농가 지원 대책 시급…“제주도, 21일 발표”",
+   "description": "앞서 보셨듯 우박 피해 농가의 일손부족과 경영지원을 위한 대책이 시급합니다. 이를 위해 제주도는 월요일인 오는 21일 농가의 경영 안정 내용을 담은 우박 피해 종합 지원 대책을 발표한다고 밝혔습니다. 대책 마련에...",
+   "link": "https://n.news.naver.com/mnews/article/056/0012316689?sid=101",
+   "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743360&ref=A",
+   "pubDate": "2026-12-19T21:21:00+09:00",
+   "matched_keywords": [
+    "우박"
+   ],
+   "event_score": 2,
+   "regions": [
+    "제주"
+   ]
+  },
+  {
+   "title": "제주 늦은 밤~새벽 비 5~10mm, 산지 눈 1~5cm…“강풍·눈 대비”",
+   "description": "1~5cm, 중산간에는 1cm 안팎의 눈이 내려 쌓이겠습니다. 강풍과 눈 피해 없도록 대비가 필요합니다. 제주도 남서쪽 먼바다 발효 중인 풍랑특보는 확대될 수 있어 항해와 조업하는 선박은 안전에 주의가 필요합니다.",
+   "link": "https://n.news.naver.com/mnews/article/056/0012316690?sid=103",
+   "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743363&ref=A",
+   "pubDate": "2026-12-19T21:22:00+09:00",
+   "matched_keywords": [
+    "강풍",
+    "풍랑"
+   ],
+   "event_score": 2,
+   "regions": [
+    "제주"
+   ]
+  },
+  {
+   "title": "제주항공 참사 유가족, 항철위 조사 자료 보완 요청",
+   "description": "유가족협의회는 항공철도사고조사위가 지난 7일 사고 조사 과정에서 확인한 사실 정보 자료의 내용이 작년과 큰 차이가 없고 뒷받침할 구체적 근거도 부족하다고 판단했습니다. 특히 그동안 요구해 온 미국...",
+   "link": "https://n.news.naver.com/mnews/article/660/0000123979?sid=102",
+   "originallink": "https://www.ikbc.co.kr/article/view/kbc202612190033",
+   "pubDate": "2026-12-19T21:23:00+09:00",
+   "matched_keywords": [
+    "항공사고",
+    "여객기사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "제주"
+   ]
+  },
+  {
+   "title": "완도항 정박 24톤급 어선서 불...인명 피해 없어",
+   "description": "조업선에서 불이 나 완도해경 구조정과 정비함정, 소방당국이 1시간 10분여 만에 진화해 인근 선박으로 불길이 번지지는 않았습니다. 인명 피해는 없었고 소방과 해경이 정확한 화재 원인과 피해 규모를 조사 중입니다.",
+   "link": "https://n.news.naver.com/mnews/article/660/0000123981?sid=102",
+   "originallink": "https://www.ikbc.co.kr/article/view/kbc202612190036",
+   "pubDate": "2026-12-19T21:24:00+09:00",
+   "matched_keywords": [
+    "선박화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "완도"
+   ]
+  },
+  {
+   "title": "서울 신도림동 오피스텔 상가서 화재…50여명 대피",
+   "description": "19일 오후 서울 구로구 신도림동의 한 오피스텔 상가에서 화재가 발생해 주민과 상가 이용객 등 50여명이 대피하는 소동이 빚어졌다. 소방 당국에 따르면 이날 오후 5시 48분께 660여 세대 규모의 오피스텔 건물 1층에...",
+   "link": "https://www.mediafine.co.kr/news/articleView.html?idxno=97141",
+   "originallink": "https://www.mediafine.co.kr/news/articleView.html?idxno=97141",
+   "pubDate": "2026-12-19T21:28:00+09:00",
+   "matched_keywords": [
+    "상가화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "구로구",
+    "서울"
+   ],
+   "casualty_hints": {
+    "evacuated": 50
+   }
+  },
+  {
+   "title": "충남소방 '가치가유 충남119' 성금 전달…화재피해주민 등 35곳 지원",
+   "description": "화재피해주민 11가구에 6700만원, 경제취약계층 21가구에 1억2300만원, 중증장애인 3가구에 2000만원이... 도민과 함께하는 나눔 문화가 지역사회 전반으로 확산될 수 있도록 노력하겠다\"고 말했다 민영뉴스통신사 국제뉴스",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3786655",
+   "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3786655",
+   "pubDate": "2026-12-19T21:36:00+09:00",
+   "matched_keywords": [
+    "통신장애"
+   ],
+   "event_score": 2,
+   "regions": [
+    "충남"
+   ]
+  },
+  {
+   "title": "동해안~수도권 HVDC 사업, 마지막 관문서 '난항'",
+   "description": "공동주택 단지 중 17개 단지의 개표를 마친 시점에서 찬성 42.7%, 반대 57.3%로 협의안 부결이 사실상 확정됐다. 투표율은 60.7%였다. 그동안 감일지구 주민들은 전자파와 소음, 화재 위험, 경관 훼손 등 주거환경에 미칠 영향을...",
+   "link": "https://www.energy-news.co.kr/news/articleView.html?idxno=230774",
+   "originallink": "https://www.energy-news.co.kr/news/articleView.html?idxno=230774",
+   "pubDate": "2026-12-19T21:52:00+09:00",
+   "matched_keywords": [
+    "주택화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "동해"
+   ]
+  },
+  {
+   "title": "충북보건환경연구원, 진드기 매개 감염병 예방 ‘우수’",
+   "description": "질병관리청이 주관하는 진드기 매개 감염병 예방 관리 사업 평가에서 충북보건환경연구원이 우수 기관으로 꼽혀 질병청장 표창을 받았습니다. 연구원은 진드기 매개 감염병인 중증열성혈소판감소증후군 발생에 대비해...",
+   "link": "https://n.news.naver.com/mnews/article/056/0012316717?sid=102",
+   "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743413&ref=A",
+   "pubDate": "2026-12-19T21:59:00+09:00",
+   "matched_keywords": [
+    "감염병"
+   ],
+   "event_score": 2,
+   "regions": [
+    "충북"
+   ]
+  },
+  {
+   "title": "전북서 창고·주택 화재 잇따라",
+   "description": "앞서 어제(18일) 오후 3시 반쯤에는 남원시 산동면 한 주택에서 불이 나 소방서 추산 6천여만 원의 재산 피해가 났습니다. 경찰과 소방당국은 두 화재 모두 정확한 원인을 조사하고 있습니다.",
+   "link": "https://n.news.naver.com/mnews/article/056/0012316731?sid=102",
+   "originallink": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743418&ref=A",
+   "pubDate": "2026-12-19T22:05:00+09:00",
+   "matched_keywords": [
+    "주택화재",
+    "창고화재"
+   ],
+   "event_score": 2,
+   "regions": [
+    "남원",
+    "남원시",
+    "전북"
+   ]
+  },
+  {
+   "title": "강원도 양양 앞바다 지진2.4 규모 \"최대진도 Ⅱ\"",
+   "description": "강원도 양양 앞바다 지진 (사진=기상청 제공) 19일 18시 58분 00초 강원 양양군 동남동쪽 17km 해역에서 규모 2.4 지진이 발생했다. 발생위치는 위도: 38.04 N, 경도: 128.81 E, ± 1.1km이며, 깊이는 12 km이다....",
+   "link": "https://www.gukjenews.com/news/articleView.html?idxno=3787229",
+   "originallink": "https://www.gukjenews.com/news/articleView.html?idxno=3787229",
+   "pubDate": "2026-12-19T22:10:00+09:00",
+   "matched_keywords": [
+    "지진"
+   ],
+   "event_score": 2,
+   "regions": [
+    "강원",
+    "양양",
+    "양양군",
+    "진도"
+   ]
+  },
+  {
+   "title": "태백국유림관리소, 산림사업 우수사례 평가서 성과",
+   "description": "태백국유림관리소(소장 최영균)는 올해 임도사업과 산사태방지사업 분야에서 각각 1위라는 우수한 성과를... 산사태방지사업 분야에서는 산림재해 예방과 피해 저감을 위한 적극적인 사업 추진과 함께 자연환경과...",
+   "link": "https://www.youngnong.co.kr/news/articleView.html?idxno=72931",
+   "originallink": "https://www.youngnong.co.kr/news/articleView.html?idxno=72931",
+   "pubDate": "2026-12-19T23:14:00+09:00",
+   "matched_keywords": [
+    "산사태"
+   ],
+   "event_score": 2,
+   "regions": [
+    "태백"
+   ]
+  },
+  {
+   "title": "경남도, 미래항공 날개 달고 안전·상생 기반 다진다",
+   "description": "특히 도로 살얼음 발생 위험이 높은 야간과 새벽 시간대 집중 예찰을 통해 교통사고 예방에 나설 방침이다. 박 행정부지사는 도로관리기관과 유관기관의 긴밀한 협력을 강조하며 강설 예보 시 대중교통 이용과...",
+   "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91869",
+   "originallink": "https://www.industrynews.co.kr/news/articleView.html?idxno=91869",
+   "pubDate": "2026-12-19T23:26:00+09:00",
+   "matched_keywords": [
+    "교통사고",
+    "항공사고"
+   ],
+   "event_score": 2,
+   "regions": [
+    "경남"
+   ]
+  },
+  {
+   "title": "제주 덮친 이상기후…당정협의회, 피해 농가 지원방안 모색",
+   "description": "겨울장마와 우박 등으로 제주지역 농작물 피해가 확산하는 가운데 당정협의회에서 피해 농가를 위한... 이날 회의에서는 우박과 겨울장마에 따른 농업재해 대응 방안을 비롯해 제주지역 주요 현안에 대한 논의가...",
+   "link": "https://www.jejumaeil.net/news/articleView.html?idxno=407924",
+   "originallink": "https://www.jejumaeil.net/news/articleView.html?idxno=407924",
+   "pubDate": "2026-12-19T23:40:00+09:00",
+   "matched_keywords": [
+    "우박"
+   ],
+   "event_score": 2,
+   "regions": [
+    "제주"
+   ]
+  }
+ ]
+}
